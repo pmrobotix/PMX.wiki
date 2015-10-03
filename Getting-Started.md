@@ -1,3 +1,4 @@
 
 Installation de l'environnement de développement.
-* [Arduino](/pmrobotix/00-main-project/wiki/Getting-Started-with-Arduino)
+* [La machine virtuelle Ubuntu](/pmrobotix/PMX/wiki/Getting-Started-with-Arduino)
+* [Arduino](/pmrobotix/PMX/wiki/Getting-Started-with-Arduino)
