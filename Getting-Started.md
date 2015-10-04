@@ -1,9 +1,9 @@
 # Environnement de développement
 Description de l'installation de l'environnement de développement pour nos robots:
 * Ubuntu dans une machine virtuelle via VirtualBox
-* pour utiliser nos cartes [Arduino](DevEnv-How-to-use-Arduino)
-* pour la carte linux [Armadeus 9328](DevEnv-How-to-use-Armadeus)
-* pour nos [LEGO Mindstorm EV3 avec EV3dev (EV3 software)](DevEnv-How-to-use-Mindstorm-EV3)
+* pour utiliser nos cartes [Arduino](DevEnv-Arduino-Configuration)
+* pour la carte linux [Armadeus 9328](DevEnv-Armadeus-Configuration)
+* pour nos [LEGO Mindstorm EV3 et NXT](DevEnv-EV3-Configuration)
 * _ensuite il y en aura d'autres à venir..._
 
 # L'électronique utilisée dans nos robots
@@ -16,6 +16,5 @@ Description de l'installation de l'environnement de développement pour nos robo
 
 # Impression 3D
 [Retrouver toute les informations sur l'impression 3D avec nos PrintrBot sur le projet dédié](/pmrobotix/PrintrBot/wiki).
-
 
 
