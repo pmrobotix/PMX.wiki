@@ -1,6 +1,6 @@
-Bienvenue sur le wiki PM-ROBOTIX !
+Bienvenue sur le [wiki PM-ROBOTIX](/pmrobotix/PMX/wiki/Getting-Started) !
 
-[Retrouvez nous sur notre site web !](https://sites.google.com/site/pmrobotix/) pour toute information...
+[Retrouvez nous sur notre site web](https://sites.google.com/site/pmrobotix/) pour toute information...
 
 Le règlement pour 2016 est sorti, c'est année c'est BeachBots !
 ![](https://sites.google.com/site/pmrobotix/_/rsrc/1443968832339/All-Projects/2016---the-beachbots/2016-Beach-Bots-plateau.PNG)
@@ -15,4 +15,4 @@ Les missions :
 * **Les coquillages** : Les robots improvisent une collecte de coquillages.
 * **Se mettre à l’ombre** : A la fin du match, les robots peuvent ouvrir leur parasol embarqué. (Funny Action)
 
-Let's start with [Getting started](/pmrobotix/PMX/wiki/Getting-Started).
+Let's start with **[Getting started](/pmrobotix/PMX/wiki/Getting-Started)**.
