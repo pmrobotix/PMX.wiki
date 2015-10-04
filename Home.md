@@ -1,4 +1,4 @@
-Bienvenue sur le [wiki PM-ROBOTIX](/pmrobotix/PMX/wiki/Getting-Started) !
+Bienvenue sur le [wiki PM-ROBOTIX](/pmrobotix/PMX/wiki/Getting-Started) ! -->[Pour commencer...](/pmrobotix/PMX/wiki/Getting-Started)
 
 [Retrouvez nous sur notre site web](https://sites.google.com/site/pmrobotix/) pour toute information...
 
