@@ -1,9 +1,9 @@
 # Environnement de développement
 Description de l'installation de l'environnement de développement pour nos robots:
-* Ubuntu dans une machine virtuelle via VirtualBox
-* pour utiliser nos cartes [Arduino](DevEnv-Arduino-Configuration)
-* pour la carte linux [Armadeus 9328](DevEnv-Armadeus-Configuration)
-* pour nos [LEGO Mindstorm EV3](DevEnv-EV3-Configuration) et [LEGO Mindstorm NXT](DevEnv-NXT-Configuration)
+* [L'environnement de développement sur Ubuntu](Development-environment)
+ * pour utiliser nos cartes [Arduino](DevEnv-Arduino-Configuration)
+ * pour la carte linux [Armadeus 9328](DevEnv-Armadeus-Configuration)
+ * pour nos [LEGO Mindstorm EV3](DevEnv-EV3-Configuration) et [LEGO Mindstorm NXT](DevEnv-NXT-Configuration)
 * _ensuite il y en aura d'autres à venir..._
 
 # L'électronique utilisée dans nos robots
