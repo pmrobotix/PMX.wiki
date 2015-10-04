@@ -1,7 +1,18 @@
 Bienvenue sur le wiki PM-ROBOTIX !
 
-TODO : presentation
+[Retrouvez nous sur notre site web !](https://sites.google.com/site/pmrobotix/) pour toute information...
 
+Le règlement pour 2016 est sorti, c'est année c'est BeachBots !
+![](https://sites.google.com/site/pmrobotix/_/rsrc/1443968832339/All-Projects/2016---the-beachbots/2016-Beach-Bots-plateau.PNG)
 
+Au programme:
+Cette année, les robots vont à la plage ! Dans cet univers, ils vont devoir user de stratégie et de courage pour mener à bien les missions qui les attendent…
+
+Les missions :
+* **Les drapeaux** : Arrivé sur la plage, les drapeaux peuvent être hissés.
+* **La pêche en mer** : Pour assurer le repas du soir, les robots partent à la pêche. Combien de poissons attraperont-ils dans leur filet ?
+* **Le château de sable** : Qui dit plage, dit château de sable ! À vos pelles !
+* **Les coquillages** : Les robots improvisent une collecte de coquillages.
+* **Se mettre à l’ombre** : A la fin du match, les robots peuvent ouvrir leur parasol embarqué. (Funny Action)
 
 Let's start with [Getting started](/pmrobotix/PMX/wiki/Getting-Started).
