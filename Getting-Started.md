@@ -1,5 +1,5 @@
 # L'électronique utilisée dans nos robots
-* Une carte [Armadeus 9328](Armadeus-APF9328)
+* Une carte [Armadeus APF9328](Armadeus-APF9328)
 * La carte Shield pour Armadeus9328 (faite maison)
 * Motorisation et base roulante (moteurs, codeurs, carte d'asservissement, etc.)
 * Les servomoteurs (standards, Robotis AX-12, etc.)
@@ -12,7 +12,7 @@
 Description de l'installation de l'environnement de développement pour nos robots:
 * [L'environnement de développement sur Ubuntu](Development-environment)
  * pour utiliser nos cartes [Arduino](DevEnv-Arduino-Configuration)
- * pour la carte linux [Armadeus 9328](DevEnv-Armadeus-Configuration)
+ * pour la carte linux [Armadeus APF9328](DevEnv-Armadeus-Configuration)
  * pour nos [LEGO Mindstorm EV3](DevEnv-EV3-Configuration) et [LEGO Mindstorm NXT](DevEnv-NXT-Configuration)
 * _ensuite il y en aura d'autres à venir..._
 
