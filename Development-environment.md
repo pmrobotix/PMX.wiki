@@ -56,17 +56,19 @@ Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fon
 
 # Installation des packages nécessaires
 
-    $ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext 
-    $ sudo apt-get install patch subversion texinfo wget git-core
-    $ sudo apt-get install libncurses5 libncurses5-dev
-    $ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
-    $ sudo apt-get install libacl1 libacl1-dev
-    $ sudo apt-get install uuid-dev
-    $ sudo apt-get install ckermit
-    $ sudo apt-get install tftpd xinetd
-    $ sudo apt-get install lrzsz
-    $ sudo apt-get install expect
-    $ sudo apt-get install default-jre`
+```sh
+$ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext     
+$ sudo apt-get install patch subversion texinfo wget git-core
+$ sudo apt-get install libncurses5 libncurses5-dev
+$ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
+$ sudo apt-get install libacl1 libacl1-dev
+$ sudo apt-get install uuid-dev
+$ sudo apt-get install ckermit
+$ sudo apt-get install tftpd xinetd
+$ sudo apt-get install lrzsz
+$ sudo apt-get install expect
+$ sudo apt-get install default-jre`
+```
 
 # Virtualbox shared folder
 
