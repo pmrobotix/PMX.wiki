@@ -15,6 +15,8 @@
 
 Le lien vers l'association qui en découle [Armadeus Project Wiki](http://www.armadeus.org)
 
+## Les spécifications 
+
 | **Processor** | **ADC** |
 |:--------------|:--------|
 |    MC9328L(i.MXL) ARM920T 200MHz (Freescale)| 8 channels 10bits 10MHz with internal fifo (can be removed on demand)|
@@ -40,15 +42,17 @@ Le lien vers l'association qui en découle [Armadeus Project Wiki](http://www.ar
 |    97 total I/O pins multiplexed with most dedicated functions for pin efficiency (GPIO)|
 |    JTAG (Debug (ICE) and test)|
 
+## La documentation
 
-# Les spécifications #
-
-Le kernel actuel (uname -a) : Linux armadeus Linux-2.6.29.6
-
-Dernière version du kernel installé et [configuration de la carte linux](DevEnv-Armadeus-Configuration)
-
-Spécifications:
   * [DataSheet DevLightv2](http://www.armadeus.com/_downloads/apf9328DevLight/)
   * [DataSheet APF9328](http://www.armadeus.com/_downloads/apf9328/documentation/dataSheet_APF9328.pdf)
   * [System Processor MC9328MX1 DataSheet: Technical Data](http://www.freescale.com/files/32bit/doc/data_sheet/MC9328MX1.pdf)
   * [System Processor MC9328MX1 DataSheet: Reference Manual](http://www.freescale.com/files/32bit/doc/ref_manual/MC9328MX1RM.pdf?fpsp=1&WT_TYPE=Reference%20Manuals&WT_VENDOR=FREESCALE&WT_FILE_FORMAT=pdf&WT_ASSET=Documentation)
+
+## Kernel
+
+Le kernel actuel (uname -a) : Linux armadeus Linux-2.6.29.6
+
+***
+
+Cliquer ici pour retrouver la [dernière version du kernel installé et la configuration de la carte linux](DevEnv-Armadeus-Configuration)
