@@ -1,3 +1,13 @@
+# L'électronique utilisée dans nos robots
+* Une carte [Armadeus 9328](Armadeus9328)
+* La carte Shield pour Armadeus9328 (faite maison)
+* Motorisation et base roulante (moteurs, codeurs, carte d'asservissement, etc.)
+* Les servomoteurs (standards, Robotis AX-12, etc.)
+* Les batteries (Plomb, Lipo, etc.)
+* Les cartes électroniques achetées (GPIO, etc.)
+* Le système de détection adverse par laser classe 1
+
+
 # Environnement de développement
 Description de l'installation de l'environnement de développement pour nos robots:
 * [L'environnement de développement sur Ubuntu](Development-environment)
@@ -5,14 +15,6 @@ Description de l'installation de l'environnement de développement pour nos robo
  * pour la carte linux [Armadeus 9328](DevEnv-Armadeus-Configuration)
  * pour nos [LEGO Mindstorm EV3](DevEnv-EV3-Configuration) et [LEGO Mindstorm NXT](DevEnv-NXT-Configuration)
 * _ensuite il y en aura d'autres à venir..._
-
-# L'électronique utilisée dans nos robots
-* La carte Shield pour Armadeus9328 (faite maison)
-* Motorisation et base roulante (moteurs, codeurs, carte d'asservissement, etc.)
-* Les servomoteurs (standards, Robotis AX-12, etc.)
-* Les batteries (Plomb, Lipo, etc.)
-* Les cartes électroniques achetées (GPIO, etc.)
-* Le système de détection adverse par laser classe 1
 
 
 # Impression 3D
