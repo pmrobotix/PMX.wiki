@@ -49,6 +49,14 @@ Le lien vers l'association qui en découle [Armadeus Project Wiki](http://www.ar
   * [System Processor MC9328MX1 DataSheet: Technical Data](http://www.freescale.com/files/32bit/doc/data_sheet/MC9328MX1.pdf)
   * [System Processor MC9328MX1 DataSheet: Reference Manual](http://www.freescale.com/files/32bit/doc/ref_manual/MC9328MX1RM.pdf?fpsp=1&WT_TYPE=Reference%20Manuals&WT_VENDOR=FREESCALE&WT_FILE_FORMAT=pdf&WT_ASSET=Documentation)
 
+## DevLightV2 - Config électronique
+  * **Pour les DAC** : DAC\_REF: corresponds to REF (pin 6) on Max5821. It's the reference voltage (max value that will be achieved by outputs). This input should be connected to a voltage reference between 0 and 3,3V.
+    * Connect DAC\_REF to 3,3V
+
+  * **Pour les ADC** : Connect #EOC pin (End Of Conversion) and #CNVST pin (conversion start) to two i.MXL GPIOs. By default the driver is using:
+    * PA13 (CSI\_HSYNC) for #EOC
+    * and PA14 (CSI\_PIXCLK) for #CNVST
+
 ## Kernel
 
 Le kernel actuel (uname -a) : Linux armadeus Linux-2.6.29.6
