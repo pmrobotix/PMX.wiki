@@ -2,6 +2,9 @@
 
 ![](https://9ea1ab18-a-62cb3a1a-s-sites.googlegroups.com/site/pmrobotix/home/wiki-img/ElecArmadeus_APF9328.jpg)
 
+![](http://www.armadeus.com/wiki/images/7/7a/DevFull_Power_Supply_Connector.jpg)
+![](http://www.armadeus.com/wiki/images/c/cd/Power_Supply_Symbol.png)
+
 # 1. La carte APF9328 de chez [Armadeus Systems](http://www.armadeus.com) #
 
 Le lien vers l'association qui en découle [Armadeus Project Wiki](http://www.armadeus.org)
