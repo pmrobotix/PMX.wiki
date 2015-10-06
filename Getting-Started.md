@@ -1,5 +1,5 @@
 # L'électronique utilisée dans nos robots
-* Une carte [Armadeus 9328](Armadeus9328)
+* Une carte [Armadeus 9328](Armadeus-APF9328)
 * La carte Shield pour Armadeus9328 (faite maison)
 * Motorisation et base roulante (moteurs, codeurs, carte d'asservissement, etc.)
 * Les servomoteurs (standards, Robotis AX-12, etc.)
