@@ -94,3 +94,12 @@ Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fon
 
         /pmx
 
+
+***
+
+
+Vous pouvez maintenant accéder aux informations plus spécifiques:
+* [Configuration pour Armadeus - compilation du noyau linux](DevEnv-Armadeus-Configuration)
+* [Configuration pour Arduino](DevEnv-Arduino-Configuration)
+* [Configuration pour Lego EV3](DevEnv-EV3-Configuration)
+* [Configuration pour Lego NXT](DevEnv-NXT-Configuration)
