@@ -1,11 +1,17 @@
 # Carte Armadeus APF9328 + devLight V2.1
 
+![](http://www.armadeus.com/wiki/images/thumb/2/2f/APF-recto.jpg/300px-APF-recto.jpg)
 ![](https://9ea1ab18-a-62cb3a1a-s-sites.googlegroups.com/site/pmrobotix/home/wiki-img/ElecArmadeus_APF9328.jpg)
+
+# L'alimentation dans le bons sens
+
+  * For devLight V2 : Use +5Vdc to +7Vdc input voltage, [Pour ne pas se tromper...](http://www.armadeus.com/wiki/index.php?title=Development_boards_power_supply)
+  * For all development boards: **+ is in the middle of the connector, - on the side**
 
 ![](http://www.armadeus.com/wiki/images/7/7a/DevFull_Power_Supply_Connector.jpg)
 ![](http://www.armadeus.com/wiki/images/c/cd/Power_Supply_Symbol.png)
 
-# 1. La carte APF9328 de chez [Armadeus Systems](http://www.armadeus.com) #
+# La carte APF9328 de chez [Armadeus Systems](http://www.armadeus.com) #
 
 Le lien vers l'association qui en découle [Armadeus Project Wiki](http://www.armadeus.org)
 
@@ -35,7 +41,7 @@ Le lien vers l'association qui en découle [Armadeus Project Wiki](http://www.ar
 |    JTAG (Debug (ICE) and test)|
 
 
-# 2. Les spécifications #
+# Les spécifications #
 
 Le kernel actuel (uname -a) : Linux armadeus Linux-2.6.29.6
 
@@ -46,8 +52,3 @@ Spécifications:
   * [DataSheet APF9328](http://www.armadeus.com/_downloads/apf9328/documentation/dataSheet_APF9328.pdf)
   * [System Processor MC9328MX1 DataSheet: Technical Data](http://www.freescale.com/files/32bit/doc/data_sheet/MC9328MX1.pdf)
   * [System Processor MC9328MX1 DataSheet: Reference Manual](http://www.freescale.com/files/32bit/doc/ref_manual/MC9328MX1RM.pdf?fpsp=1&WT_TYPE=Reference%20Manuals&WT_VENDOR=FREESCALE&WT_FILE_FORMAT=pdf&WT_ASSET=Documentation)
-
-## 2.1. L'alimentation dans le bons sens ##
-
-  * For devLight V2 : Use +5Vdc to +7Vdc input voltage, [Pour ne pas se tromper...](http://www.armadeus.com/wiki/index.php?title=Development_boards_power_supply)
-  * For all development boards: **+ is in the middle of the connector, - on the side**
