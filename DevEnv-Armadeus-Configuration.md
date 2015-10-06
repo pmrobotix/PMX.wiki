@@ -1,78 +1,14 @@
+# La version Armadeus
+* Dernier Snapshot GIT
 
-# Rappel - Les chemins à utiliser
-## Sur la VM hôte
-* emplacement de compilation (attention 10 Go d'espace libre sont nécessaires)
+        $ cd /install
+        $ git clone git://git.code.sf.net/p/armadeus/code armadeus-git
 
-        /install/armadeus-git/
+* Download Armadeus 6.0
 
-* emplacement des fichiers compilés pouvant être uploadé dans la carte Armadeus
+https://sourceforge.net/projects/armadeus/files/armadeus/
 
-        /home/pmx/tftpboot/
+# Configuration du noyau linux
 
-## Sur la carte linux Armadeus embarquée:
-* emplacement SDcard où se situe le programme PMX.
-
-        /pmx
-
-# Installation des packages
-## Virtualbox tools
-* install g++
-
-        $ sudo apt-get install g++ automake
-
-* mount the media and execute
-
-        $ sudo ./VBoxLinuxAdditions.run
-
-## Autres
-* Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
-* Installer Nautilus
-
-# Créer un montage additionnel dans la VM
-## Ajout d'un disque dur dans virtualbox
-
-    $ sudo fdisk /dev/sdb
-
-* then type o press enter # creates a new table
-* then type n press enter # creates a new partition
-* then type p press enter # makes a primary partition.
-* then type 1 press enter # creates it as the 1st partition
-* finally type w #this will right any changes to disk.
-
-        $ sudo mkfs.ext4 /dev/sdb1
-        $ sudo mkdir /install
-        $ sudo chmod 777 /install
-
-* accès à la partition de compilation armadeus (ancienne VM):
-
-        $ sudo mount -t ext4 /dev/sdb1 /install
-
-* Then edit /etc/fstab
-
-        #device      mountpoint  fstype  options     dump   fsck
-        /dev/sdb1    /install    ext4    defaults    0      1
-
-# Installation des packages nécessaires
-
-    $ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext 
-    $ sudo apt-get install patch subversion texinfo wget git-core
-    $ sudo apt-get install libncurses5 libncurses5-dev
-    $ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
-    $ sudo apt-get install libacl1 libacl1-dev
-    $ sudo apt-get install uuid-dev
-    $ sudo apt-get install ckermit
-    $ sudo apt-get install tftpd xinetd
-    $ sudo apt-get install lrzsz
-    $ sudo apt-get install expect
-    $ sudo apt-get install default-jre`
-
-# Virtualbox shared folder
-
-* add user permission
-
-        $ sudo adduser pmx vboxsf
-
-* reconfigure dash
-
-        $ sudo dpkg-reconfigure -plow dash
-
+    $ cd /install/armadeus-git/
+    $ make apf9328_defconfig
