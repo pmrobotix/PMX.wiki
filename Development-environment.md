@@ -11,6 +11,7 @@ Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fon
 * [Eclipse IDE for C/C++ Developers (version Mars)](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars1)
 * Les plugins
  * [eGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
+ * [Tuto installation Egit](https://openclassrooms.com/courses/egit-quand-git-s-invite-dans-eclipse)
 * Les plugins spécifiques
  * [Arduino pour Eclipse ](http://marketplace.eclipse.org/content/arduino-eclipse-ide)
 
