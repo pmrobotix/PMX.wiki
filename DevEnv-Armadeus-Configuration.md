@@ -11,7 +11,7 @@ $ git clone git://git.code.sf.net/p/armadeus/code armadeus-git
 https://sourceforge.net/projects/armadeus/files/armadeus/
 
 # Configuration du noyau linux pour APF9328
-## Configuration initiale
+## Configuration initiale du compilateur
 
 ```sh
 $ cd /install/armadeus-git/
