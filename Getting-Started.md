@@ -22,5 +22,5 @@ Description de l'installation de l'environnement de développement pour nos robo
 
 
 # Impression 3D
-[Retrouver toute les informations sur l'impression 3D avec nos PrintrBot sur le projet dédié](/pmrobotix/PrintrBot/wiki).
+[Retrouver toute les informations sur l'impression 3D avec nos imprimantes PrintrBot sur le projet dédié](/pmrobotix/PrintrBot/wiki).
 
