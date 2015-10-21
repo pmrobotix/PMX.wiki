@@ -18,7 +18,7 @@ $ cd /install/armadeus-git/
 $ make apf9328_defconfig
 ```
 
-## Configuration pour PMX
+## Notre configuration pour PMX
 
 ```sh
 $ make menuconfig
