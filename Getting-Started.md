@@ -1,8 +1,8 @@
 # L'électronique utilisée dans nos robots
 ## Les cartes et technologies
-* Une carte [Armadeus APF9328](Armadeus-APF9328)
-* Des kits [LEGO Mindstorm EV3 et NXT](Lego-Mindstorm-EV3-et-NXT)
-* Des cartes [Arduino](Arduino)
+* Une carte [Armadeus APF9328](Board-Armadeus-APF9328)
+* Des kits [LEGO Mindstorm EV3 et NXT](Board-Lego-Mindstorm-EV3-NXT)
+* Des cartes [Arduino](Board-Arduino)
 
 ## Les cartes shield et autres composants
 * La carte Shield pour Armadeus9328 (faite maison)
