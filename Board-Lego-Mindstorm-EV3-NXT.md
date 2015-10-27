@@ -1,4 +1,7 @@
 # Lego Mindstorm EV3
+
+![](https://pmrobotix.github.io/wiki-images/ev3.png)
+
 ## Lego Mindstorm official firmware
 
 Le firmware Mindstorm EV3 : [V1.06H ](http://www.lego.com/en-us/mindstorms/mindstormservices/firmware-download-page/?assetid=%7B9C3FD4CD-42E7-4390-8298-83DDF5321F3A%7D)
