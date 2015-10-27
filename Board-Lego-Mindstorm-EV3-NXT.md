@@ -26,6 +26,8 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 
 # Lego Mindstorm NXT
 
+![](https://pmrobotix.github.io/wiki-images/nxt.jpg)
+
 * Environnement de développement en C
 
 http://www.robotc.net/
