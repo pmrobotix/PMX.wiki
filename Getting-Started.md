@@ -8,10 +8,12 @@
 * La carte Shield pour Armadeus9328 (faite maison)
 * Motorisation et base roulante (moteurs, codeurs, carte d'asservissement, etc.)
 * Les servomoteurs (standards, Robotis AX-12, etc.)
-* Les batteries (Plomb, Lipo, etc.)
 * Les cartes électroniques achetées (GPIO, etc.)
-* Le système de détection adverse par laser classe 1
+* Les batteries (Plomb, Lipo, etc.)
 
+## Autres
+* Rainbowduino + Matrix led 8x8
+* Le système de détection de l'adversaire par balise laser (classe 1)
 
 # Environnement de développement
 Description de l'installation de l'environnement de développement pour nos robots:
@@ -19,9 +21,13 @@ Description de l'installation de l'environnement de développement pour nos robo
  * pour utiliser nos cartes [Arduino](DevEnv-Arduino-Configuration)
  * pour la carte linux [Armadeus APF9328](DevEnv-Armadeus-Configuration)
  * pour nos [LEGO Mindstorm EV3](DevEnv-EV3-Configuration) et [LEGO Mindstorm NXT](DevEnv-NXT-Configuration)
-* _ensuite il y en aura d'autres à venir..._
+ * _ensuite il y en aura d'autres à venir..._
+* La technique pour utiliser Eclipse, tous les compilateurs et un seul programme C++
+
+# Les techniques utilisées en robotique
+* Asservissement
+* L'intelligence artificielle
 
 
 # Impression 3D
 [Retrouver toute les informations sur l'impression 3D avec nos imprimantes PrintrBot sur le projet dédié](/pmrobotix/PrintrBot/wiki).
-
