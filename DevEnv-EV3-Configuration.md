@@ -10,9 +10,16 @@ arm-2014.05-29-arm-none-linux-gnueabi.bin
 
 arm-2013.11-33-arm-none-linux-gnueabi.bin
 
+Nous utilisons cette version, car les développements C++ [ev3dev-lang](https://github.com/ev3dev/ev3dev-lang) demande les nouvelles possibilités de cette version au minimum.
+
 * [Tutorial d'installation Code_Sourcery_ARM_toolchain_2009q1-203](https://developer.ridgerun.com/wiki/index.php/Code_Sourcery_ARM_toolchain_2009q1-203)
 
-# Environnement de la Brick EV3
-## Dernière image ev3dev
+# Environnements de la Brick EV3
 
-* [ev3-ev3dev-jessie-2015-09-13](https://github.com/ev3dev/ev3dev/releases)
+## [ev3dev-jessie-2015-02-24](https://github.com/ev3dev/ev3dev/releases)
+(version utilisée pour la coupe de France 2015)
+
+
+## [ev3-ev3dev-jessie-2015-09-13](https://github.com/ev3dev/ev3dev/releases)
+
+
