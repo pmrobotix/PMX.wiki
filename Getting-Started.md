@@ -1,5 +1,5 @@
 # Sommaire
-1. [Link-name2](Getting-Started#Header2)
+1. [Link-name2](Getting-Started#header2)
 1. [impression-3d](Getting-Started#impression-3d)
 
 
