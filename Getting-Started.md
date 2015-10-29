@@ -1,6 +1,6 @@
 # Sommaire
-1. [Link-name2](#Header2)
-1. [impression-3d](https://github.com/pmrobotix/PMX/wiki/Getting-Started#impression-3d)
+1. [Link-name2](Getting-Started#Header2)
+1. [impression-3d](Getting-Started#impression-3d)
 
 
 
