@@ -16,10 +16,9 @@ Nous utilisons cette version, car les développements C++ [ev3dev-lang](https://
 
 # Environnements de la Brick EV3
 
-## [ev3dev-jessie-2015-02-24](https://github.com/ev3dev/ev3dev/releases)
+* [ev3dev-jessie-2015-02-24](DevEnv-EV3-ev3dev-jessie-2015-02-24)
 (version utilisée pour la coupe de France 2015)
 
-
-## [ev3-ev3dev-jessie-2015-09-13](https://github.com/ev3dev/ev3dev/releases)
+* [ev3dev-jessie-2015-09-13](DevEnv-EV3-ev3dev-jessie-2015-09-13)
 
 
