@@ -1,5 +1,5 @@
 # Sommaire
-1. [Link-name2](Link-name2)
+1. [Link-name2](Getting-Started#Header2)
 
 [Link-name2](#Header2)
 
