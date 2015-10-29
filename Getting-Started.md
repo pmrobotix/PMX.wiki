@@ -1,9 +1,11 @@
 # Sommaire
 
 1. [L'électronique utilisée dans nos robots](#l%C3%A9lectronique-utilis%C3%A9e-dans-nos-robots)
-1. [impression-3d](#impression-3d)
-
-
+1. [Les cartes shield et autres composants](#les-cartes-shield-et-autres-composants)
+1. [Autres](#autres)
+1. [Environnement de développement](#environnement-de-d%C3%A9veloppement)
+1. [Les techniques utilisées en robotique](#les-techniques-utilis%C3%A9es-en-robotique)
+1. [Impression 3D](#impression-3d)
 
 
 # L'électronique utilisée dans nos robots
