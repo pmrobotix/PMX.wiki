@@ -1,4 +1,4 @@
-# 1. EV3DEV Installation #
+# 1. EV3DEV Installation
 
   * Download the ev3dev image file : [/ev3dev-jessie-2015-02-24](https://github.com/ev3dev/ev3dev/releases/tag/ev3dev-jessie-2015-02-24)
 
@@ -10,26 +10,26 @@
 
   * Then Boot ev3dev
 
-# 2. USB Connection #
+# 2. USB Connection
   * For Windows : http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-windows
 
   * For linux : http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-linux-networkmanager
 
-## for image ev3dev-jessie-2015-02-24 ##
+## for image ev3dev-jessie-2015-02-24
   * In brickman, enable CDC driver
   * (In brickman, DON'T activate Tethering > Gadget)
   * In linux host, System Settings > Network > change the Method to **Shared to other computers**
   * In brickman, on the IPv4 tab, choose **Load Linux Defaults**
   * In brickman, tick the checkbox **Connect automatically**
 
-## for old image ev3dev-jessie-2014-12-01 ##
+## for old image ev3dev-jessie-2014-12-01
   * In brickman, enable CDC driver
   * In brickman, enable Networking > Gadget
   * In linux host, System Settings > Network > change the Method to **Shared to other computers**
   * In brickman, on the IPv4 tab, choose **Load Linux Defaults**
   * In brickman, tick the checkbox **Connect automatically**
 
-## Connection ##
+## Connection
 
 * Connect to the EV3 using ssh
 ```
@@ -37,26 +37,26 @@ user@host:~$ ssh root@10.42.0.3
 ```
 * Default password : r00tme**
 
-# 3. Grow your root file system #
+# 3. Grow your root file system
 ```
 root@ev3dev:~# lvextend --extents +100%FREE --resizefs /dev/ev3devVG/root /dev/mmcblk0p3
 ```
 then reboot ev3.
 
-# 4. Set up a new user #
+# 4. Set up a new user
 ```
 root@ev3dev:~# adduser user
 root@ev3dev:~# usermod -a -G sudo,ev3dev,plugdev,audio,video,input,bluetooth user
 ```
 
-# 5. Update system and last kernel #
+# 5. Update system and last kernel
 ```
 root@ev3dev:~$ apt-get update
 root@ev3dev:~$ apt-get upgrade
 root@ev3dev:~$ apt-get dist-upgrade
 ```
 
-# 6. Wifi using connman #
+# 6. Wifi using connman
 _Reference_ : https://wiki.archlinux.org/index.php/Connman
   * enable Wifi
 ```
@@ -126,7 +126,7 @@ IPv6.method=off
 IPv6.privacy=disabled
 ```
 
-# 7. Stop brickman on EV3 LCD #
+# 7. Stop brickman on EV3 LCD
 
   * Stop brickman
 ```
@@ -149,7 +149,7 @@ ExecStart=
 ExecStart=-/usr/bin/agetty --autologin root --noclear %I 38400 linux
 ```
 
-# 8. Launch your program / To get a program to run at boot #
+# 8. Launch your program / To get a program to run at boot
 
 ## 8.1 Using Brickman and his **file browser** ##
 Put the program into /home
@@ -177,7 +177,7 @@ systemctl daemon-reload
 systemctl enable myprogram.service
 ```
 
-# 10. Power Off and exit ssh #
+# 9. Power Off and exit ssh
 ```
 user@ev3dev:~$ poweroff & exit
 ```
