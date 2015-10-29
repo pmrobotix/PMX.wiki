@@ -1,7 +1,7 @@
 # Sommaire
 1. [Link-name2](Getting-Started#Header2)
 
-[Link-name2](#Header2)
+
 
 # L'électronique utilisée dans nos robots
 ## Les cartes et technologies
@@ -36,3 +36,5 @@ Description de l'installation de l'environnement de développement pour nos robo
 
 # Impression 3D
 [Retrouver toute les informations sur l'impression 3D avec nos imprimantes PrintrBot sur le projet dédié](/pmrobotix/PrintrBot/wiki).
+
+[Link-name2](#Header2)
