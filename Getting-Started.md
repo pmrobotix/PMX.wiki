@@ -1,6 +1,7 @@
 # Sommaire
 
 1. [L'électronique utilisée dans nos robots](#l%C3%A9lectronique-utilis%C3%A9e-dans-nos-robots)
+ 1. [Les cartes et technologies](#les-cartes-et-technologies)
  1. [Les cartes shield et autres composants](#les-cartes-shield-et-autres-composants)
  1. [Autres](#autres)
 1. [Environnement de développement](#environnement-de-d%C3%A9veloppement)
