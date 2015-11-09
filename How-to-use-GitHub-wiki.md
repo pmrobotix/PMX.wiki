@@ -9,6 +9,7 @@
 # GitHub Pages
 * [https://pages.github.com/](https://pages.github.com/)
 
-Jekyll
+## using Jekyll
 * [jekyll on ubuntu](http://sharadchhetri.com/2014/06/30/install-jekyll-on-ubuntu-14-04-lts/)
 * [jekyll 2 on ubuntu 14-04](http://michaelchelen.net/81fa/install-jekyll-2-ubuntu-14-04/)
+* [using twister theme](https://github.com/DigitalMindCH/twister-jekyll-theme)
