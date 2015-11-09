@@ -18,10 +18,14 @@ Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fon
 
 
 # Installation des packages
-## Virtualbox tools
-* install g++
+## Virtualbox tools - VBOXADDITIONS
+* Install g++
 
         $ sudo apt-get install g++ automake
+
+* The virtualbox-additions package and CD are apparently missing some pieces
+
+        $ sudo apt-get install virtualbox-guest-dkms
 
 * mount the media and execute
 
