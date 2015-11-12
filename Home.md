@@ -13,7 +13,7 @@ Cliquez sur l'image ci-dessous pour voir la vidéo du terrain.
 Au programme:
 Cette année, les robots vont à la plage ! Dans cet univers, ils vont devoir user de stratégie et de courage pour mener à bien les missions qui les attendent…
 
-Les missions :
+Les missions pour 2016:
 * **Les drapeaux** : Arrivé sur la plage, les drapeaux peuvent être hissés.
 * **La pêche en mer** : Pour assurer le repas du soir, les robots partent à la pêche. Combien de poissons attraperont-ils dans leur filet ?
 * **Le château de sable** : Qui dit plage, dit château de sable ! À vos pelles !
