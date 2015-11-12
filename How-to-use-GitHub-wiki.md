@@ -16,5 +16,5 @@
 
 ## Notre futur site github avec Jekyll ("under construction")
 
- * [https://pmrobotix.github.io/](https://pmrobotix.github.io/)
+* [https://pmrobotix.github.io/](https://pmrobotix.github.io/)
 * [pmrobotix.github.io source](https://github.com/pmrobotix/pmrobotix.github.io)
