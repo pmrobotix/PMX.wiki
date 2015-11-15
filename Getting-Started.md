@@ -33,7 +33,7 @@ Description de l'installation de l'environnement de développement pour nos robo
  * pour la carte linux [Armadeus APF9328](DevEnv-Armadeus-Configuration)
  * pour nos [LEGO Mindstorm EV3](DevEnv-EV3-Configuration) et [LEGO Mindstorm NXT](DevEnv-NXT-Configuration)
  * _ensuite il y en aura d'autres à venir..._
-* La technique pour utiliser Eclipse, tous les compilateurs et un seul programme C++
+* [Utiliser Eclipse, avec plusieurs compilateurs et un seul programme C++ pour tous nos robots](DevEnv Eclipse fusion configuration)
 
 # Les techniques utilisées en robotique
 * Asservissement
