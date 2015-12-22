@@ -2,6 +2,9 @@ Voici ce que nous avons choisi comme environnement de développement.
 
 # Utiliser un environnement virtuel VMWare Player
 
+TODO 
+
+
 # Utiliser un environnement virtuel VirtualBox
 Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
 ## Virtualbox tools - VBOXADDITIONS
@@ -16,6 +19,17 @@ Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fon
 * mount the media and execute
 
         $ sudo ./VBoxLinuxAdditions.run
+
+## Virtualbox shared folder
+* add user permission
+
+        $ sudo adduser pmx vboxsf
+
+* reconfigure dash
+
+        $ sudo dpkg-reconfigure -plow dash
+
+
 
 # Version Ubuntu utilisée
 *  Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
@@ -78,16 +92,6 @@ $ sudo apt-get install tftpd xinetd
 $ sudo apt-get install lrzsz
 $ sudo apt-get install expect
 ```
-
-# Virtualbox shared folder
-
-* add user permission
-
-        $ sudo adduser pmx vboxsf
-
-* reconfigure dash
-
-        $ sudo dpkg-reconfigure -plow dash
 
 
 # Rappel - Les chemins à utiliser
