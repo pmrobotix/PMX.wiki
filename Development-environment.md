@@ -1,7 +1,21 @@
 Voici ce que nous avons choisi comme environnement de développement.
 
-# Utiliser un environnement virtuel
+# Utiliser un environnement virtuel VMWare Player
+
+# Utiliser un environnement virtuel VirtualBox
 Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
+## Virtualbox tools - VBOXADDITIONS
+* Install g++
+
+        $ sudo apt-get install g++ automake
+
+* The virtualbox-additions package and CD are apparently missing some pieces
+
+        $ sudo apt-get install virtualbox-guest-dkms
+
+* mount the media and execute
+
+        $ sudo ./VBoxLinuxAdditions.run
 
 # Version Ubuntu utilisée
 *  Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
@@ -18,18 +32,6 @@ Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fon
 
 
 # Installation des packages
-## Virtualbox tools - VBOXADDITIONS
-* Install g++
-
-        $ sudo apt-get install g++ automake
-
-* The virtualbox-additions package and CD are apparently missing some pieces
-
-        $ sudo apt-get install virtualbox-guest-dkms
-
-* mount the media and execute
-
-        $ sudo ./VBoxLinuxAdditions.run
 
 ## Autres
 * Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
