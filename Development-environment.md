@@ -22,6 +22,9 @@ Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fon
 
 # Eclipse
 * Version Java - jre-8u45-linux-i586
+```sh
+$ sudo apt-get install default-jre
+```
 * [Eclipse IDE for C/C++ Developers (version Mars)](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars1)
 * Les plugins
  * [eGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
@@ -74,7 +77,6 @@ $ sudo apt-get install ckermit
 $ sudo apt-get install tftpd xinetd
 $ sudo apt-get install lrzsz
 $ sudo apt-get install expect
-$ sudo apt-get install default-jre`
 ```
 
 # Virtualbox shared folder
