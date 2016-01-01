@@ -31,7 +31,12 @@ Package Selection for the target  --->
         [*]   dropbear
         [*]   lrzsz
 ```
-
+```
+Target packages --->
+    [*] Networking applications  --->
+        [*]   dropbear
+        [*]   lrzsz
+```
 * As_device Armadeus:AsDevices: permet d'utiliser les librairies Asdevices C et C++, le MAX5821 (DAC) en code C, activer imxreg pour configurer la fréquence du bus I2C.
 
 ```
@@ -43,3 +48,11 @@ Package Selection for the target  --->
     [*] max5821ctrl   
 ```
 
+```
+Target packages --->
+  Armadeus specific tools/utilities  --->   
+    [*] as_devices 
+    [*] imxregs 
+    [*] max5821ctrl   
+    [*] Armadeus Test Suite 
+```
