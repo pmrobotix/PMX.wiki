@@ -37,3 +37,7 @@ robot@ev3dev:~$ sudo apt-get dist-upgrade
   * http://www.ev3dev.org/docs/tutorials/setting-up-wifi-using-the-command-line/
 
 
+# 7. Power Off and exit ssh
+```
+robot@ev3dev:~$ sudo poweroff & exit
+```
