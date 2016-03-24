@@ -11,6 +11,8 @@
 
 # 2. USB Connection (Windows or linux)
   *  http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/
+  *  ssh robot@10.42.0.71
+  * passw: maker
 
 # 3. Change password security
   * edit conf to remove complexity
@@ -23,3 +25,12 @@ to
 ```
 password    [success=1 default=ignore]  pam_unix.so sha512 minlen=3
 ```
+
+# 5. Update system and last kernel
+```
+robot@ev3dev:~$ sudo apt-get update
+robot@ev3dev:~$ sudo apt-get upgrade
+robot@ev3dev:~$ sudo apt-get dist-upgrade
+```
+
+
