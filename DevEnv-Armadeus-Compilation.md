@@ -220,7 +220,12 @@ passwd
   * follow
 ```
 BIOS> tftpboot ${loadaddr} servo_top.bit
-BIOS> fpga loadb 0 ${loadaddr} ${filesize} 
+
+for .bin binary files
+BIOS> fpga load 0 ${loadaddr} ${filesize}
+for .bit binary files
+BIOS> fpga loadb 0 ${loadaddr} ${filesize}
+
 BIOS> run flash_firmware
 BIOS> setenv firmware_autoload 1
 BIOS> saveenv
