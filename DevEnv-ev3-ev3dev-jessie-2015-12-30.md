@@ -26,11 +26,14 @@ to
 password    [success=1 default=ignore]  pam_unix.so sha512 minlen=3
 ```
 
-# 5. Update system and last kernel
+# 4. Update system and last kernel
 ```
 robot@ev3dev:~$ sudo apt-get update
 robot@ev3dev:~$ sudo apt-get upgrade
 robot@ev3dev:~$ sudo apt-get dist-upgrade
 ```
+
+# 6. Wifi using connman
+  * http://www.ev3dev.org/docs/tutorials/setting-up-wifi-using-the-command-line/
 
 
