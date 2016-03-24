@@ -40,19 +40,24 @@ Target packages --->
 * As_device Armadeus:AsDevices: permet d'utiliser les librairies Asdevices C et C++, le MAX5821 (DAC) en code C, activer imxreg pour configurer la fréquence du bus I2C.
 
 ```
-Package Selection for the target  --->
-  *** Armadeus specific packages ***
+Target packages --->
   Armadeus specific tools/utilities  --->   
     [*] as_devices 
+       [*]   as_devices test tool
+       [*]   C++ wrapper 
+       [*]     as_devices C++ wrapper test tool 
     [*] imxregs 
-    [*] max5821ctrl   
+    [*] max5821 control (setDAC)   
+    [*] Armadeus Test Suite 
 ```
 
 ```
 Target packages --->
-  Armadeus specific tools/utilities  --->   
-    [*] as_devices 
-    [*] imxregs 
-    [*] max5821ctrl   
-    [*] Armadeus Test Suite 
+  Real-Time  ---> 
+ -*- Xenomai Userspace    
+            (2.4.9) Custom Xenomai version  
+            (--enable-arm-mach=imx) Additionnal configuration options 
+ [*]   Install testsuite   
+ [*]   Native skin library  
+ [*]   POSIX skin library   
 ```
