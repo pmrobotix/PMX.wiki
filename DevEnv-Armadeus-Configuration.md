@@ -18,6 +18,13 @@ $ cd /install/armadeus-git/
 $ make apf9328_defconfig
 ```
 
+  * Xenomai [http://www.armadeus.com/wiki/index.php?title=Xenomai]
+
+Starting from armadeus-6.0, some configurations are available to build Xenomai without configuring anything:
+```sh
+ $ make apf9328xenomai_defconfig
+```
+
 ## Notre configuration pour PMX
 
 ```sh
