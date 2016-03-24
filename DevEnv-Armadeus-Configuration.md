@@ -26,16 +26,16 @@ $ make menuconfig
 
 * Transfert SSH [Armadeus:SSH](http://www.armadeus.com/wiki/index.php?title=SSH) et Transfert série [Armadeus:serial_transfer ](http://www.armadeus.com/wiki/index.php?title=Serial_Transfer)
 ```
-Package Selection for the target  --->
-    [*] Networking  --->
-        [*]   dropbear
-        [*]   lrzsz
-```
-```
 Target packages --->
     [*] Networking applications  --->
         [*]   dropbear
         [*]   lrzsz
+```
+
+```
+Target packages --->
+    Hardware handling  --->  
+         [*] i2c-tools  
 ```
 * As_device Armadeus:AsDevices: permet d'utiliser les librairies Asdevices C et C++, le MAX5821 (DAC) en code C, activer imxreg pour configurer la fréquence du bus I2C.
 
@@ -60,4 +60,41 @@ Target packages --->
  [*]   Install testsuite   
  [*]   Native skin library  
  [*]   POSIX skin library   
+```
+
+```
+Target packages --->
+ Debugging, profiling and benchmark  --->  
+ [*] gdb 
+ -*-   gdbserver 
+```
+
+```
+Target packages --->
+  Graphic libraries and applications (graphic/text)  --->
+ -*- SDL    
+ [*]   SDL framebuffer console video driver  
+ [ ]   SDL_gfx        
+ -*-   SDL_image      
+   SDL_image file format support  --->  
+       [*] enable BMP file format support
+       [ ] enable GIF file format support 
+       [ ] enable JPEG file format support 
+       [ ] enable PNG file format support  
+ [ ]   SDL_mixer    
+ [ ]   SDL_net   
+ [ ]   SDL_sound    
+ [ ]   SDL_TTF    
+*** Demos ***    
+ [ ] SDL_water         
+```
+
+```
+ Toolchain  --->  
+ [ ] Enable IPv6 support 
+```
+
+
+```sh
+$ make menuconfig
 ```
