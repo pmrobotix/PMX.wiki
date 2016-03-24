@@ -96,5 +96,37 @@ Target packages --->
 
 
 ```sh
-$ make menuconfig
+$ make uclibc-menuconfig
+```
+
+```
+General Library Settings ---> 
+   Thread support (Native POSIX Threading (NPTL))  --->
+       (X) Native POSIX Threading (NPTL) 
+   [*] Build pthreads debugging support
+```
+
+
+```sh
+$ make busybox-menuconfig
+```
+Shells ---> 
+  [*] Builtin getopt to parse positional parameters
+```
+```sh
+$ make busybox && make
+```
+
+```sh
+$ make linux26-menuconfig
+```
+```
+Kernel features --> 
+   Real-time sub-system  --->
+     [*] Xenomai 
+   Kernel Features  --->
+     [*] High resolution Timer Support
+```
+```sh
+$ make linux26 && make
 ```
