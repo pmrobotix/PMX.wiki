@@ -10,6 +10,25 @@ $ git clone git://git.code.sf.net/p/armadeus/code armadeus-git
 
 https://sourceforge.net/projects/armadeus/files/armadeus/
 
+
+# Installation des packages nécessaires (sur l'hôte en machine virtuelle)
+```
+$ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext 
+$ sudo apt-get install patch subversion texinfo wget git-core
+$ sudo apt-get install libncurses5 libncurses5-dev
+$ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
+$ sudo apt-get install libacl1 libacl1-dev
+$ sudo apt-get install uuid-dev
+
+$ sudo apt-get install ckermit
+$ sudo apt-get install tftpd xinetd
+$ sudo apt-get install lrzsz
+
+$ sudo apt-get install expect
+
+$ sudo apt-get install default-jre
+```
+
 # Configuration du noyau linux pour APF9328
 ## Configuration initiale du compilateur
 
@@ -139,8 +158,35 @@ Kernel features -->
 $ make linux26 && make
 ```
 
-# Resultat
+## Resultat
 Les fichiers générés se trouvent dans 
 ```
 /install/armadeus-git/buildroot/output/images
 ```
+
+# How to update (from U-Boot) the Flash's partitions of your APF module storing the Linux, rootfs and U-Boot software images. 
+
+## Network
+```
+dhcp
+```
+
+## Configuration :
+```
+BIOS> 
+setenv ipaddr 192.168.2.150
+setenv netmask 255.255.255.0
+setenv serverip 192.168.2.100
+setenv gatewayip 192.168.2.253
+setenv bootdelay 5
+setenv "bootcmd run unlock_regs; run jffsboot"
+saveenv 
+```
+
+## Update U-Boot
+
+```
+BIOS> run update_uboot
+```
+
+
