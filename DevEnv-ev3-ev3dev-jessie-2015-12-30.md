@@ -11,3 +11,15 @@
 
 # 2. USB Connection (Windows or linux)
   *  http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/
+
+# 3. Change password security
+  * edit conf to remove complexity
+sudo nano /etc/pam.d/common-password
+  * Change the following line
+```
+password    [success=1 default=ignore]  pam_unix.so obscure sha512 
+```
+to
+```
+password    [success=1 default=ignore]  pam_unix.so sha512 minlen=3
+```
