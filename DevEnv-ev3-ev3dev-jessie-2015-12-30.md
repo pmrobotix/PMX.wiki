@@ -35,9 +35,32 @@ robot@ev3dev:~$ sudo apt-get dist-upgrade
 
 # 6. Wifi using connman
   * http://www.ev3dev.org/docs/tutorials/setting-up-wifi-using-the-command-line/
-
+```
+robot@ev3dev:~$ sudo connmanctl
+[sudo] password for robot: 
+Error getting VPN connections: The name net.connman.vpn was not provided by any connmanctl> enable wifi
+Enabled wifi
+connmanctl> scan wifi
+Scan completed for wifi
+connmanctl> services
+*AO Wired                gadget_0216534073f8_usb
+    PMX                  wifi_XXXX_managed_psk
+connmanctl> agent on
+Agent registered
+connmanctl> connect wifi_XXXX_managed_psk
+Agent RequestInput wifi_XXXX_managed_psk
+  Passphrase = [ Type=psk, Requirement=mandatory ]
+Passphrase? ********
+Connected wifi_XXXX_managed_psk
+connmanctl> quit
+```
 
 # 7. Power Off and exit ssh
 ```
 robot@ev3dev:~$ sudo poweroff & exit
 ```
+
+# 8. CPP library
+
+ * ev3dev-lang-cpp : https://github.com/ddemidov/ev3dev-lang-cpp
+
