@@ -238,7 +238,7 @@ passwd
 
 # Update FPGA firmware APF9328 for servomotors #
   * voir [Armadeus:FPGA\_Firmware](http://www.armadeus.com/wiki/index.php?title=MotionSystem#FPGA_Firmware)
-  * et [](http://connect.ed-diamond.com/Open-Silicium/OS-003/Controleur-de-servomoteurs-FPGA-sur-plate-forme-Armadeus-partie-logicielle)
+  * et http://connect.ed-diamond.com/Open-Silicium/OS-003/Controleur-de-servomoteurs-FPGA-sur-plate-forme-Armadeus-partie-logicielle
   * follow
 ```
 BIOS> tftpboot ${loadaddr} servo_top.bit
