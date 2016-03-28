@@ -158,6 +158,25 @@ Kernel features -->
 $ make linux26 && make
 ```
 
+
+ * for SPI
+
+```
+Device Drivers  --->
+        [*] SPI support  --->
+            ...
+            <*>   Freescale iMX SPI controller 
+            ...
+```
+```
+And special user device (spidev) option must be selected too :
+    Device Drivers  --->
+        [*] SPI support  --->
+            ...
+            *** SPI Protocol Masters ***
+            <M>   User mode SPI device driver support
+            ...
+```
 ## Result
 Les fichiers générés se trouvent dans 
 ```
