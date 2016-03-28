@@ -161,6 +161,9 @@ $ make linux26 && make
 
  * for SPI
 
+```sh
+$ make linux-menuconfig
+```
 ```
 Device Drivers  --->
         [*] SPI support  --->
