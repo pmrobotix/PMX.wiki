@@ -23,6 +23,7 @@
 
 #Led configuration
 
+```
 paths[0]->openIoctl('A', 4);
 paths[1]->openIoctl('A', 5);
 paths[2]->openIoctl('A', 6);
@@ -31,4 +32,4 @@ paths[4]->openIoctl('A', 8);
 paths[5]->openIoctl('A', 7);
 paths[6]->openIoctl('A', 10);
 paths[7]->openIoctl('A', 11);
-
+```
