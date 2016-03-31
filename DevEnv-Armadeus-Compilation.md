@@ -121,15 +121,12 @@ Target packages --->
 ```
 
 
-```sh
-$ make uclibc-menuconfig
 ```
-
-```
+Toolchain ---->
 General Library Settings ---> 
-   Thread support (Native POSIX Threading (NPTL))  --->
-       (X) Native POSIX Threading (NPTL) 
-   [*] Build pthreads debugging support
+ Thread library implementation (linuxthreads (stable/old))  ---> 
+      (X) linuxthreads (stable/old)     
+ [*] Thread library debugging 
 ```
 
 
