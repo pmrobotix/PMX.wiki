@@ -6,7 +6,7 @@ $ cd /install
 $ git clone git://git.code.sf.net/p/armadeus/code armadeus-git
 ```
 
-* Download Armadeus 6.0
+* or Download Armadeus 6.0
 
 https://sourceforge.net/projects/armadeus/files/armadeus/
 
@@ -145,7 +145,7 @@ $ make busybox && make
 ```
 
 ```sh
-$ make linux26-menuconfig
+$ make linux-menuconfig
 ```
 ```
 Kernel features --> 
@@ -155,7 +155,7 @@ Kernel features -->
      [*] High resolution Timer Support
 ```
 ```sh
-$ make linux26 && make
+$ make linux && make
 ```
 
 
@@ -180,6 +180,21 @@ And special user device (spidev) option must be selected too :
             <M>   User mode SPI device driver support
             ...
 ```
+
+ * Fix FPGA / SPI CS pin on APF9328
+  * Edit the following file:
+```
+buildroot/output/build/linux-2.6.29.6/arch/arm/mach-imx/apf9328-dev.c
+```
+
+  * change with
+```
+#ifdef CONFIG_SPI_SPIDEV
+#define SPIDEV_CS_GPIOA	3
+```
+
+
+
 ## Result
 Les fichiers générés se trouvent dans 
 ```
