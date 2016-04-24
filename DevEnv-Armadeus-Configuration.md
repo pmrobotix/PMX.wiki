@@ -1,9 +1,13 @@
 # Pour compiler le noyau linux
 [DevEnv-Armadeus-Compilation](DevEnv-Armadeus-Compilation)
 
-# Se connecter par le port série
+# Se connecter 
+## par le port série
  * utiliser kermit
  * (http://www.armadeus.com/wiki/index.php?title=Kermit)
+
+## par tftp (connexion de l'APF9328 vers la VM linux)
+ * (http://www.armadeus.com/wiki/index.php?title=Communicate_with_your_board_from_a_Linux_Host_(Basics)#TFTP_server)
 
 # Configuration de la microSD (APF9328) 
 
