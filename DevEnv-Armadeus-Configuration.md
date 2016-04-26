@@ -22,6 +22,11 @@
 /dev/mmcblk0p1  /pmx       vfat     defaults          0      0
 ```
 
+# lien symbolique
+```
+$ ln -s /pmx/S60apf9328start.sh  /etc/init.d/S60apf9328start
+```
+
 # Mise à jour de la date et heure (APF9328)
 ```
 # date -s MMDDhhmm[[YY]YY][.ss] 
