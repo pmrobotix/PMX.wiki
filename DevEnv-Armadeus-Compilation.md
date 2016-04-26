@@ -126,7 +126,7 @@ Toolchain ---->
 General Library Settings ---> 
  Thread library implementation (linuxthreads (stable/old))  ---> 
       (X) linuxthreads (stable/old)     
- [*] Thread library debugging 
+ [ ] Thread library debugging 
 ```
 
 
