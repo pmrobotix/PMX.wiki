@@ -44,6 +44,13 @@ Starting from armadeus-6.0, some configurations are available to build Xenomai w
  $ make apf9328xenomai_defconfig
 ```
 
+  * Then to make with default
+
+```sh
+ $ make
+```
+
+
 ## Notre configuration pour PMX
 
 ```sh
