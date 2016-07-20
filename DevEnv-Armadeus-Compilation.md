@@ -12,21 +12,36 @@ https://sourceforge.net/projects/armadeus/files/armadeus/
 
 
 # Installation des packages nécessaires (sur l'hôte en machine virtuelle)
+
+http://www.armadeus.org/wiki/index.php?title=Ubuntu/Debian_installation_prerequisites
+
 ```
-$ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext 
-$ sudo apt-get install patch subversion texinfo wget git-core
-$ sudo apt-get install libncurses5 libncurses5-dev
-$ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
-$ sudo apt-get install libacl1 libacl1-dev
-$ sudo apt-get install uuid-dev
+ sudo apt-get install -y build-essential gcc g++ autoconf automake libtool bison flex gettext
+ sudo apt-get install -y patch subversion texinfo wget git-core
+ sudo apt-get install -y libncurses5 libncurses5-dev
+ sudo apt-get install -y zlib1g-dev liblzo2-2 liblzo2-dev
+ sudo apt-get install -y libacl1 libacl1-dev gawk cvs curl lzma
+ sudo apt-get install -y uuid-dev mercurial unzip
+ sudo apt-get install -y libftdi-dev
+ sudo apt-get install -y bc
+ # for Linaro external toolchain of APF6 on 64bits Host
+ sudo apt-get install -y lib32stdc++6 lib32z1
+ # to use recover tool if board is bricked
+ sudo apt-get install -y python-serial python-usb libusb-1.0-0-dev
+```
 
-$ sudo apt-get install ckermit
-$ sudo apt-get install tftpd xinetd
-$ sudo apt-get install lrzsz
+On Debian/Jessie, these packages seems to be required (on 64 bits Host):
+```
+sudo apt-get install libx32stdc++6 libx32stdc++-4.9-dev lib64stdc++6
+```
 
-$ sudo apt-get install expect
-
-$ sudo apt-get install default-jre
+Additionals
+```
+ sudo apt-get install ckermit
+ sudo apt-get install tftpd xinetd
+ sudo apt-get install lrzsz
+ sudo apt-get install expect
+ sudo apt-get install default-jre
 ```
 
 # Configuration du noyau linux pour APF9328
