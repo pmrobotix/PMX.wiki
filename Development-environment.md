@@ -2,11 +2,23 @@ Voici ce que nous avons choisi comme environnement de développement.
 
 # Utiliser un environnement virtuel VMWare Player
 
-TODO 
+Nous utilisons actuellement le Player VMWare
+https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/12_0
 
+## installation VMware Tools
+
+* copier VMwareTools-10.0.6-3595377.tar.gz
+* dezipper le
+*  executer la commande suivante
+```
+./vmware-install.pl
+```
+* répondez aux questions
 
 # Utiliser un environnement virtuel VirtualBox
-Nous utilisons VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
+Nous avions utilisé VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
+Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
+
 ## Virtualbox tools - VBOXADDITIONS
 * Install g++
 
