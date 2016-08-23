@@ -42,6 +42,8 @@ Additionals
  sudo apt-get install lrzsz
  sudo apt-get install expect
  sudo apt-get install default-jre
+
+ sudo apt-get install kernel-package
 ```
 
 # Configuration du noyau linux pour APF9328
