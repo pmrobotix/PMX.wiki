@@ -2,7 +2,9 @@ Bienvenue sur le [wiki PM-ROBOTIX](Getting-Started) !
 
 > [Pour accéder aux différents sujets...cliquer ici pour commencer](Getting-Started)
 
-Retrouvez nous sur [notre site web](https://sites.google.com/site/pmrobotix/) pour toute information...
+Retrouvez nous sur notre [SITE WEB](https://sites.google.com/site/pmrobotix/) pour toute information...
+
+A tester pour suivre la progression: [TRELLO PM-ROBOTIX](https://trello.com/pmrobotix)
 
 Le [règlement pour 2016 est sorti, c'est année c'est BeachBots](http://www.planete-sciences.org/robot/index.php?section=pages&pageid=133) !
 Cliquez sur l'image ci-dessous pour voir la vidéo du terrain.
