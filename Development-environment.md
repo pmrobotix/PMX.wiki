@@ -45,8 +45,24 @@ Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fon
 
 # Version Ubuntu utilisée
 *  Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
+*  Ubuntu-Mate 14.04.2
 
-# Eclipse
+# Installation des packages nécessaires
+
+```sh
+$ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext     
+$ sudo apt-get install patch subversion texinfo wget git-core
+$ sudo apt-get install libncurses5 libncurses5-dev
+$ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
+$ sudo apt-get install libacl1 libacl1-dev
+$ sudo apt-get install uuid-dev
+$ sudo apt-get install ckermit
+$ sudo apt-get install tftpd xinetd
+$ sudo apt-get install lrzsz
+$ sudo apt-get install expect
+```
+
+# java for Eclipse
 * Version Java - jre-8u45-linux-i586
 ```sh
 $ sudo apt-get install default-jre
@@ -59,12 +75,11 @@ $ sudo apt-get install default-jre
  * [Arduino pour Eclipse ](http://marketplace.eclipse.org/content/arduino-eclipse-ide)
 
 
-
 # Installation des packages
 
 ## Autres
-* Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
-* Installer Nautilus
+* TODO Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
+* TODO Installer Nautilus
 
 # Créer un montage additionnel dans la VM
 ## Ajout d'un disque dur dans virtualbox
@@ -90,20 +105,6 @@ $ sudo apt-get install default-jre
         #device      mountpoint  fstype  options     dump   fsck
         /dev/sdb1    /install    ext4    defaults    0      1
 
-# Installation des packages nécessaires
-
-```sh
-$ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext     
-$ sudo apt-get install patch subversion texinfo wget git-core
-$ sudo apt-get install libncurses5 libncurses5-dev
-$ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
-$ sudo apt-get install libacl1 libacl1-dev
-$ sudo apt-get install uuid-dev
-$ sudo apt-get install ckermit
-$ sudo apt-get install tftpd xinetd
-$ sudo apt-get install lrzsz
-$ sudo apt-get install expect
-```
 
 
 # Rappel - Les chemins à utiliser
