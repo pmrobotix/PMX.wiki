@@ -113,15 +113,36 @@ $ sudo apt-get install default-jre
         #device      mountpoint  fstype  options     dump   fsck
         /dev/sdb1    /install    ext4    defaults    0      1
 
+# SDL2 installation
+* les packages disponibles
+```
+sudo apt-cache search sdl2
+```
+* les packages à installer
+```
+sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-mixer-2.0-0 libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev xorg-dev libsdl2-ttf-2.0-0 libsdl2-ttf-dev
+sudo apt-get install libsdl2-gfx-dev
+```
+* installation version 2.0.4
+Aller dans le rep SDL2 2.0.4
+```
+./configure
+make all
+sudo make install
+```
 
 
 # Rappel - Les chemins à utiliser
-## Sur la VM hôte
-* emplacement de compilation (attention 10 Go d'espace libre sont nécessaires)
+## Emplacement sur la VM hôte
+* compilation SDL2
+
+        /install/SDL/SDL2-2.0.4
+
+* sources et compilation armadeus (attention 10 Go d'espace libre sont nécessaires)
 
         /install/armadeus-git/
 
-* emplacement des fichiers compilés pouvant être uploadé dans la carte Armadeus
+* fichiers compilés pouvant être uploadé dans la carte Armadeus
 
         /home/pmx/tftpboot/
 
