@@ -86,6 +86,10 @@ $ sudo apt-get install default-jre
 
 
 # Créer un montage additionnel dans la VM
+## Lister les disques
+
+    $ sudo fdisk -l
+
 ## Ajout d'un disque dur dans virtualbox
 
     $ sudo fdisk /dev/sdb
