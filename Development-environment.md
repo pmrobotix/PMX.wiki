@@ -7,6 +7,10 @@ https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_works
 
 ## installation VMware Tools
 
+* Install g++
+```
+$ sudo apt-get install g++ automake
+```
 * copier VMwareTools-10.0.6-3595377.tar.gz
 * dezipper le
 *  executer la commande suivante
