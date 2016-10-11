@@ -47,7 +47,9 @@ Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fon
 *  Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
 *  Ubuntu-Mate 14.04.2
 
-# Installation des packages nécessaires
+# Installation des packages
+
+## Installation des packages nécessaires
 
 ```sh
 $ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext     
@@ -61,25 +63,23 @@ $ sudo apt-get install tftpd xinetd
 $ sudo apt-get install lrzsz
 $ sudo apt-get install expect
 ```
+## Autres
+* TODO Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
+* TODO Installer Nautilus
 
-# java for Eclipse
+## Java
 * Version Java - jre-8u45-linux-i586
 ```sh
 $ sudo apt-get install default-jre
 ```
-* [Eclipse IDE for C/C++ Developers (version Mars)](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars1)
+## Eclipse
+* [Eclipse IDE for C/C++ Developers (version Mars)](http://www.eclipse.org/downloads/packages/)
 * Les plugins
  * [eGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
  * [Tuto installation Egit](https://openclassrooms.com/courses/egit-quand-git-s-invite-dans-eclipse)
 * Les plugins spécifiques
  * [Arduino pour Eclipse ](http://marketplace.eclipse.org/content/arduino-eclipse-ide)
 
-
-# Installation des packages
-
-## Autres
-* TODO Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
-* TODO Installer Nautilus
 
 # Créer un montage additionnel dans la VM
 ## Ajout d'un disque dur dans virtualbox
