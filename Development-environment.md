@@ -48,8 +48,8 @@ Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fon
 
 
 # Version Ubuntu utilisée
-*  Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
-*  Ubuntu-Mate 14.04.2
+*  (old) Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
+*  (new) Ubuntu-Mate 14.04.2
 
 # Installation des packages
 
@@ -113,7 +113,15 @@ $ sudo apt-get install default-jre
         #device      mountpoint  fstype  options     dump   fsck
         /dev/sdb1    /install    ext4    defaults    0      1
 
-# SDL2 installation
+#Simulateur - 2D/3D engine
+
+## Installation Cocos2d-x
+
+ * Suivre le tuto [Linux_Installation_and_Setup](http://www.cocos2d-x.org/wiki/Linux_Installation_and_Setup)
+ * Si vous avez un problème de fichier libfmod.so.6 non trouvés lors de l’exécution des tests, faite une copie dans usr/local/lib comme indiqué ici : [error-while-building-for-linux-libfmod-so-6](http://discuss.cocos2d-x.org/t/error-while-building-for-linux-libfmod-so-6/26553/12)
+
+
+## Installation SDL2 
 * les packages disponibles
 ```
 sudo apt-cache search sdl2
