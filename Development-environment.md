@@ -90,7 +90,7 @@ $ sudo apt-get install default-jre
 
     $ sudo fdisk -l
 
-## Ajout d'un disque dur dans virtualbox
+## Ajout d'un disque dur dans la machine virtuelle
 
     $ sudo fdisk /dev/sdb
 
