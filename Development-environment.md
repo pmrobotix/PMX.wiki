@@ -162,9 +162,9 @@ Build directory : ${workspace_loc:/SimuCocos}/linux-build
 PATH : /install/cocos2d-x-3.13.1/tools/cocos2d-console/bin/:...
 ```
 
-* C/C++ General configuration / Paths and Symbols
+ * C/C++ General configuration / Paths and Symbols
 
-  * Add following includes:
+  ** Add following includes:
 ```
 ${ProjDirPath}/../cocos2d
 ${ProjDirPath}/../cocos2d/cocos/2d
@@ -181,20 +181,20 @@ ${ProjDirPath}/../cocos2d/external
 ${ProjDirPath}/../cocos2d/external/chipmunk/include/chipmunk
 ```
 
-  * Add following Symbols:
+   ** Add following Symbols:
 ```
 Symbol     |      Value
 LINUX      |      1
 ```
 
-  * Add following source location:
+   ** Add following source location:
 ```
 /project
 /project/Classes
 /project/cocos2d
 ```
 
-  * Résoudre les problèmes d'indexation dans Eclipse lié à C++11
+   ** Résoudre les problèmes d'indexation dans Eclipse lié à C++11
 
 At this point you should be able to rebuild your project and get it to run. But CDT still may show errors for C++11 includes. Here's how you can resolve that:
 
