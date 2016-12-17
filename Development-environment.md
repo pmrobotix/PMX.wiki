@@ -115,7 +115,9 @@ $ sudo apt-get install default-jre
 
 #Simulateur - 2D/3D engine
 
-## Installation package Cocos2d-x
+## Cocos2d-x
+
+### Installation sous linux ubuntu
 
  * Suivre le tuto [Linux_Installation_and_Setup](http://www.cocos2d-x.org/wiki/Linux_Installation_and_Setup)
 
@@ -135,8 +137,76 @@ sudo apt-get update
 sudo apt-get install cmake
 ```
 
- * Intégration au code PMX
+### Intégration au code PMX en C++ / configuration dans Eclipse C++
 
+ * (http://www.cocos2d-x.org/wiki/How_to_Start_A_New_Cocos2D-X_Game)[Création de la structure SimuCocos] à la racine de PMX
+```
+cocos new SimuCocos -p pmx.SimuCocos -l cpp -d ~/git/PMX
+```
+
+ * Création du projet Eclipse dans le répertoire SimuCocos/proj.linux avec "Makefile Project with Existing Code"
+```
+Choose "Makefile Project with existing code"
+Existing code location :/home/pmx/git/PMX/SimuCocos/proj.linux
+Toolchain : Cross GCC
+```
+
+ * C++ Build configuration
+```
+Buid command : cocos compile -s ${workspace_loc:/SimuCocos}/linux-build -p linux
+Build directory : ${workspace_loc:/SimuCocos}/linux-build
+```
+
+ * Environment configuration : Ajouter le PATH de la bibliothèque Cocos: 
+```
+PATH : /install/cocos2d-x-3.13.1/tools/cocos2d-console/bin/:...
+```
+
+* C/C++ General configuration / Paths and Symbols
+
+  * Add following includes:
+```
+${ProjDirPath}/../cocos2d
+${ProjDirPath}/../cocos2d/cocos/2d
+${ProjDirPath}/../cocos2d/cocos
+${ProjDirPath}/../cocos2d/cocos/physics
+${ProjDirPath}/../cocos2d/cocos/base
+${ProjDirPath}/../cocos2d/cocos/math/kazmath
+${ProjDirPath}/../cocos2d/cocos/ui
+${ProjDirPath}/../cocos2d/cocos/network
+${ProjDirPath}/../cocos2d/cocos/audio/include
+${ProjDirPath}/../cocos2d/cocos/editor-support
+${ProjDirPath}/../cocos2d/extensions
+${ProjDirPath}/../cocos2d/external
+${ProjDirPath}/../cocos2d/external/chipmunk/include/chipmunk
+```
+
+  * Add following Symbols:
+```
+Symbol     |      Value
+LINUX      |      1
+```
+
+  * Add following source location:
+```
+/project
+/project/Classes
+/project/cocos2d
+```
+
+  * Résoudre les problèmes d'indexation dans Eclipse lié à C++11
+
+At this point you should be able to rebuild your project and get it to run. But CDT still may show errors for C++11 includes. Here's how you can resolve that:
+
+Right click your project and click Properties
+Under C/C++ General click "Preprocessor Include Paths, Macros"
+Select the Providers tab
+There should be an item in the list that says something like "GCC Built in Compiler Settings". Select this entry.
+Uncheck the "Use global provider..." option
+Under the list there's an box that says "Command to get compiler specs." Append "-std=c++0x" or c++11 to this.
+Move the "GCC Built in Compiler Settings" provider at the top of the list using the 'Move Up' button on the right.
+Click Apply and then OK.
+Back in your Eclipse workspace, select the Project Menu, C/C++ Index, and click "Re-resolve unresolved includes."
 
 
 ## Installation package SDL2 
