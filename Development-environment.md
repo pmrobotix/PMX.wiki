@@ -241,6 +241,43 @@ void logs::LoggerFactory::initialize()
 }
 ```
 
+ * Modifier le fichier CMakeLists.txt  et remplacer GAME_SRC et GAME_HEADERS par:
+```
+#set(GAME_SRC
+#  Classes/AppDelegate.cpp
+#  Classes/HelloWorldScene.cpp
+#  ${PLATFORM_SPECIFIC_SRC}
+#)
+
+#set(GAME_HEADERS
+#  Classes/AppDelegate.h
+#  Classes/HelloWorldScene.h
+#  ${PLATFORM_SPECIFIC_HEADERS}
+#)
+
+file(GLOB_RECURSE GAME_SRC 
+	Classes/*.cpp
+	Classes/Log/*.cpp
+	Classes/Thread/*.cpp
+	Classes/Common/*.cpp
+	Classes/Driver.SIMUCOCOS/*.cpp
+	Classes/Bot-LegoEV3/*.cpp
+	Classes/Bot-APF9328/*.cpp
+	${PLATFORM_SPECIFIC_SRC}
+)
+file(GLOB_RECURSE GAME_HEADERS 
+	Classes/*.h 
+	Classes/*.hpp
+	Classes/Log/*.hpp
+	Classes/Thread/*.hpp
+	Classes/Common/*.hpp
+	Classes/Driver.SIMUCOCOS/*.hpp
+	Classes/Bot-LegoEV3/*.hpp
+	Classes/Bot-APF9328/*.hpp
+	${PLATFORM_SPECIFIC_HEADERS}
+)
+```
+
 ## Installation package SDL2 
 * les packages disponibles
 ```
