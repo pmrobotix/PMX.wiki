@@ -117,7 +117,7 @@ $ sudo apt-get install default-jre
 
 ## Cocos2d-x
 
-### Installation sous linux ubuntu
+### Installation sous linux Ubuntu
 
  * Suivre le tuto [Linux_Installation_and_Setup](http://www.cocos2d-x.org/wiki/Linux_Installation_and_Setup)
 
@@ -181,7 +181,7 @@ ${ProjDirPath}/../cocos2d/external
 ${ProjDirPath}/../cocos2d/external/chipmunk/include/chipmunk
 ```
 
-   ** Add following Symbols:
+   ** Add following Symbols (permet d'importer les includes pour linux):
 ```
 Symbol     |      Value
 LINUX      |      1
@@ -208,6 +208,38 @@ Move the "GCC Built in Compiler Settings" provider at the top of the list using 
 Click Apply and then OK.
 Back in your Eclipse workspace, select the Project Menu, C/C++ Index, and click "Re-resolve unresolved includes."
 
+ * Run / Run Configurations
+```
+Project: SimuCocos
+C/C++ Application: ${workspace_loc:/SimuCocos}/../linux-build/bin/SimuLauncherCocos
+Arguments: Use default
+```
+
+ * Création des liens symboliques 
+Dans le répertoire Classes, il faut amener les répertoires virtuels suivant pour la simulation
+```
+ln -sfn ../../src/Thread Thread
+ln -sfn ../../src/Log Log
+ln -sfn ../../src/Common Common
+ln -sfn ../../src/Driver.SIMUCOCOS Driver.SIMUCOCOS
+ln -sfn ../../src/Bot-APF9328 Bot-APF9328
+ln -sfn ../../src/Bot-LegoEV3 Bot-LegoEV3
+```
+
+ * Créer le fichier LoggerInitialize.cpp dans le répertoire Classes
+
+```
+#include "Log/Appender/ConsoleAppender.hpp"
+#include "Log/Level.hpp"
+#include "Log/LoggerFactory.hpp"
+
+void logs::LoggerFactory::initialize()
+{
+	add("console", new ConsoleAppender());
+	add(logs::Level::ERROR, "", "console");
+	add(logs::Level::DEBUG, "HelloWorld", "console");
+}
+```
 
 ## Installation package SDL2 
 * les packages disponibles
