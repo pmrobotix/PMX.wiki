@@ -25,7 +25,9 @@ La première version était faite avec un gros moteur, qu'il faut maintenant min
 * Compte tour /optocoupleur fourche
 Nous allons utiliser un optocoupleur fourche, en le récupérant dans les vieilles imprimantes et scanner. Un ergo avec le bout de miroir (aussi récupérer dans un vieux scanner) permettra la detection dans la fourche de l'optocoupleur.
 
-[exemple Optocoupleur en fourche](http://www.mon-club-elec.fr/pmwiki_mon_club_elec/pmwiki.php?n=MAIN.ArduinoInitiationEntreesOnOffOptoFourcheCompteTourTerminal)
+[Exemple Optocoupleur en fourche](http://www.mon-club-elec.fr/pmwiki_mon_club_elec/pmwiki.php?n=MAIN.ArduinoInitiationEntreesOnOffOptoFourcheCompteTourTerminal)
+
+[Calcul des résistances](http://www.mon-club-elec.fr/pmwiki_mon_club_elec/pmwiki.php?n=MAIN.MaterielCapteurIRoptofourcheLTH301-07)
 
 * Arduino
 Nous avons fait les premiers tests avec une arduino Mega, nous allons pour cette 2ème version utilisé une [Arduino pro micro 5v](http://www.zem.fr/deekrobot-arduino-pro-micro-atmega32u4-clone/)
