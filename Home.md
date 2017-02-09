@@ -2,7 +2,7 @@ Bienvenue sur le [wiki PM-ROBOTIX](Getting-Started) !
 
 > [Pour accéder aux différents sujets...cliquer ici pour commencer](Getting-Started)
 
-Retrouvez nous sur notre [SITE WEB](https://sites.google.com/site/pmrobotix/) pour toute information...
+Retrouvez nous sur notre [SITE WEB](http://www.pm-robotix.eu/) pour toute information...
 
 A tester pour suivre la progression: [TRELLO PM-ROBOTIX](https://trello.com/pmrobotix)
 
