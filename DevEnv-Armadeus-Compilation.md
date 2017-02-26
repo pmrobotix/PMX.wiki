@@ -236,10 +236,10 @@ BIOS> dhcp
 ## Configuration :
 ```
 BIOS> 
-setenv ipaddr 192.168.2.150
+setenv ipaddr 192.168.0.150
 setenv netmask 255.255.255.0
-setenv serverip 192.168.2.100
-setenv gatewayip 192.168.2.253
+setenv serverip 192.168.0.220
+setenv gatewayip 192.168.0.253
 setenv bootdelay 5
 setenv "bootcmd run unlock_regs; run jffsboot"
 saveenv 
