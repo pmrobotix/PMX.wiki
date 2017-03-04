@@ -1,9 +1,9 @@
-# La version Armadeus
-* Dernier Snapshot GIT
+# La version Armadeus utilisée
+* Dernier Snapshot GIT (6.1git)
 
 ```sh
 $ cd /install
-$ git clone git://git.code.sf.net/p/armadeus/code armadeus-git
+$ git clone git://git.code.sf.net/p/armadeus/code apf9328-git
 ```
 
 * or Download Armadeus 6.0
