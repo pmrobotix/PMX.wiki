@@ -7,6 +7,9 @@ TODO
 
 TODO
 
+# set CPU
+http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
+
 # Update i2c bus frequency
 
 * Utiliser le device tree
