@@ -1,6 +1,12 @@
 
 # RT_PREEMPT / Xenomai
 
+TODO
+
+# Thread NTPL
+
+TODO
+
 # Update i2c bus frequency
 
 * Utiliser le device tree
