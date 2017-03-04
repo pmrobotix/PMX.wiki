@@ -50,11 +50,12 @@ Additionals
 ## Configuration initiale du compilateur
 
 ```sh
-$ cd /install/armadeus-git/
+$ cd /install/apf9328-git/
 $ make apf9328_defconfig
+$ make
 ```
 
-  * Xenomai [http://www.armadeus.com/wiki/index.php?title=Xenomai]
+  * with Xenomai [http://www.armadeus.com/wiki/index.php?title=Xenomai]
 
 Starting from armadeus-6.0, some configurations are available to build Xenomai without configuring anything:
 ```sh
