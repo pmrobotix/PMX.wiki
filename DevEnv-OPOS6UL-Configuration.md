@@ -1,0 +1,14 @@
+
+# RT_PREEMPT / Xenomai
+
+# Update i2c bus frequency
+
+* Utiliser le device tree
+
+* Les informations à modifier sont dans 
+buildroot/output/build/linux-4.8.10/arch/arm/boot/dts/imx6ul-opos6uldev.dts
+
+$ make linux
+
+* Ensuite recopier buildroot/output/images/imx6ul-opos6uldev.dtb dans le rep /boot de la carte opos6ul
+
