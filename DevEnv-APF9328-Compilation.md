@@ -377,3 +377,7 @@ BIOS> saveenv
 '''TODO''' : then if you want something "clean" look at:
 buildroot/output/build/linux-2.6.29.6/drivers/i2c/busses/i2c-imx.c
 and try to use its custom IOCTL to setup bus frequency
+
+# LCD
+See http://www.armadeus.org/wiki/index.php?title=Framebuffer
+
