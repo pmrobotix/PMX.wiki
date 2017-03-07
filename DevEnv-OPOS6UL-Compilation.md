@@ -36,8 +36,8 @@ $ make opos6ul_defconfig
 ```
 
 
-
-# Add the Wifi
+# Notre configuration PMX
+## Add the Wifi
 http://www.armadeus.org/wiki/index.php?title=Wireless_Tools
 
 ```
