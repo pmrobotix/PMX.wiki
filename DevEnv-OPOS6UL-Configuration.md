@@ -21,3 +21,6 @@ $ make linux
 
 * Ensuite recopier buildroot/output/images/imx6ul-opos6uldev.dtb dans le rep /boot de la carte opos6ul
 
+# eMMC
+http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
+
