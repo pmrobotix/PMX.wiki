@@ -37,6 +37,17 @@ $ make opos6ul_defconfig
 
 
 # Notre configuration PMX
+
+# extend emmc
+http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
+
+By default, when flashed from U-Boot, rootfs and boot are only occupying the size of the .ext4 images used during flashing. If you want to increase the rootfs/boot size to all available free space then, after Linux has booted, use the following commands:
+```
+# resize2fs /dev/mmcblk0p2        # for Rootfs
+```
+## Network
+TODO
+
 ## Add the Wifi
 http://www.armadeus.org/wiki/index.php?title=Wireless_Tools
 
