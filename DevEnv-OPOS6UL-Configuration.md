@@ -1,8 +1,57 @@
+# Network eth0
+```
+ifconfig eth0 up
+udhcpc 
+```
 
-# RT_PREEMPT / Xenomai
+# Network wifi
+http://www.armadeus.org/wiki/index.php?title=OPOS6UL#Workaround
+http://www.armadeus.org/wiki/index.php?title=WiFi
+http://www.armadeus.org/wiki/index.php?title=WPA_supplicant
 
-TODO
+## Workaround
 
+When you get that kind of error at Wi-Fi initialisation:
+```
+brcmfmac: brcmf_sdio_htclk: HT Avail timeout (1000000): clkctl 0x50
+You can try to unload/reload the driver:
+```
+
+```
+# modprobe -r brcmfmac
+# modprobe brcmfmac
+[ 1881.792273] brcmfmac: brcmf_c_preinit_dcmds: Firmware version = wl0: Aug 29 2016 20:48:16 version 7.45.41.26 (r640327) FWID 01-4527cfab
+[ 1881.850588] brcmfmac: brcmf_cfg80211_reg_notifier: not a ISO3166 code (0x30 0x30)
+```
+
+## config Wifi
+* Wi-Fi adapter is ready 
+```
+iwconfig
+iwlist wlan0 s 
+```
+
+* wpa_supplicant config with /etc/wpa_supplicant.conf
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=wheel
+update_config=1
+network={
+	ssid="''SSID''"
+	scan_ssid=1  # only if ssid is hidden
+	proto=WPA
+	key_mgmt=WPA-PSK
+	pairwise=TKIP
+	psk="''PASSPHRASE''"
+}
+```
+Then,
+```
+ifconfig wlan0 up
+wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant.conf -B
+dhclient wlan0
+ifconfig
+```
 
 # set CPU
 http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
@@ -11,3 +60,6 @@ http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
 # eMMC
 http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
 
+
+# RT_PREEMPT / Xenomai
+TODO
