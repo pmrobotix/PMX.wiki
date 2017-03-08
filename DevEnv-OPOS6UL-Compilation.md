@@ -45,8 +45,6 @@ By default, when flashed from U-Boot, rootfs and boot are only occupying the siz
 ```
 # resize2fs /dev/mmcblk0p2        # for Rootfs
 ```
-## Network
-TODO
 
 ## Add the Wifi
 http://www.armadeus.org/wiki/index.php?title=Wireless_Tools
@@ -57,4 +55,15 @@ Package Selection for the target  --->
         [*]   wireless tools
 ```
 
+## Update i2c bus frequency
+
+* Utiliser le device tree
+
+* Les informations à modifier sont dans 
+buildroot/output/build/linux-4.8.10/arch/arm/boot/dts/imx6ul-opos6uldev.dts
+```
+$ make linux
+```
+
+* Ensuite recopier buildroot/output/images/imx6ul-opos6uldev.dtb dans le rep /boot de la carte opos6ul
 
