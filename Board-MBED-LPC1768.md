@@ -9,6 +9,11 @@ https://developer.mbed.org/handbook/Firmware-LPC1768-LPC11U24
 
 
 * Carte de développement associée
+
+![](https://developer.mbed.org/media/uploads/chris/app_board_front_small_map1.png)
+
+![](https://developer.mbed.org/media/uploads/chris/app_board_back_small.png)
+
 https://developer.mbed.org/cookbook/mbed-application-board
 
 * Travailler avec Eclipse
