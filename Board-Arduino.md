@@ -7,3 +7,16 @@ Nous utilisons plusieurs cartes arduino:
 
  * [Arduino Board Pro Micro 5v](https://www.sparkfun.com/products/12640)
 
+ * [Rainbowduino](http://wiki.seeed.cc/Rainbowduino_v3.0/)
+
+
+
+# Utilisation pour les yeux de nos robots
+
+ * Gros yeux
+[Rainbowduino](http://wiki.seeed.cc/Rainbowduino_v3.0/) + Led RGB Matrix 2x16 
+
+ * Petits yeux
+[Arduino Board Pro Micro 5v](https://www.sparkfun.com/products/12640) + [Adafruit 8x16 LED Matrix FeatherWing](https://learn.adafruit.com/adafruit-8x16-led-matrix-featherwing?view=all)
+
+
