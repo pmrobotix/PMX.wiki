@@ -14,7 +14,7 @@
 
 [Arduino sur Eclipse ](http://marketplace.eclipse.org/content/arduino-eclipse-ide)
 
-# configuration du plugin Eclipse Sloeber  
+# Configuration du plugin Eclipse Sloeber (V4)
 
 ## Ajouter les Arduino Sparkfun
 
