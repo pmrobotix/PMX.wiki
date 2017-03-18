@@ -72,6 +72,6 @@ TODO
 # Start PMX Config
 
 ```
- ln -s /root/S90opos6ul.sh  /etc/init.d/S90opos6ul
+ ln  /root/S90opos6ulstart.sh  /etc/init.d/S90opos6ulstart
 ```
 
