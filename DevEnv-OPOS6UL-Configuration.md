@@ -67,3 +67,11 @@ http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
 
 # RT_PREEMPT / Xenomai
 TODO
+
+
+# Start PMX Config
+
+```
+ ln -s /root/S90opos6ul.sh  /etc/init.d/S90opos6ul
+```
+
