@@ -26,7 +26,7 @@
 
  * Aller dans "Windows > Preferences "
  * Puis dans la section "Arduino"
- * Ajouter le projet PMX "[url_workspace]/Libraries" dans "Private Library path"
+ * Ajouter le projet PMX "[...]/git/EYES/Libraries" dans "Private Library path"
 
 
 ## Ajouter les Arduino Sparkfun
