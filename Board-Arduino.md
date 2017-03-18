@@ -7,6 +7,8 @@ Nous utilisons plusieurs cartes arduino:
 
  * [Arduino Board Pro Micro 5v](https://www.sparkfun.com/products/12640)
 
+pinouts : [https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/ProMicro16MHzv1.pdf](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Boards/ProMicro16MHzv1.pdf)
+
  * [Rainbowduino](http://wiki.seeed.cc/Rainbowduino_v3.0/)
 
 
