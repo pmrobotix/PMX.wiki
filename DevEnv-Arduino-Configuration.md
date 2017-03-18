@@ -2,19 +2,32 @@
 
 # Eclipse plugins
 
-* Eclipse.baeyens.it / io.sloeber
+* Eclipse.baeyens.it / io.sloeber "Product version"
 
-[Comment installer le plugin sur Eclipse](http://eclipse.baeyens.it/how_to.shtml#/c1)
+[Dernière version stable](http://eclipse.baeyens.it/stable.php?OS=Linux)
+
+[Version nightly](http://eclipse.baeyens.it/nightly.php)
 
 [Comment installer la version speciale ArduinoEclipse V4 ](http://eclipse.baeyens.it/how_to.shtml#/d1)
 
+
+* Eclipse.baeyens.it / io.sloeber "plugin version" à ajouter sur son Eclipse existant
+
+[Comment installer le plugin sur Eclipse](http://eclipse.baeyens.it/how_to.shtml#/c1)
+
+
+
 [Github project](https://github.com/Sloeber/arduino-eclipse-plugin)
 
-* Autre plugin Arduino sur Eclipse
-
-[Arduino sur Eclipse ](http://marketplace.eclipse.org/content/arduino-eclipse-ide)
 
 # Configuration du plugin Eclipse Sloeber (V4)
+
+## Ajouter les bibliothèques des projets PMX
+
+ * Aller dans "Windows > Preferences "
+ * Puis dans la section "Arduino"
+ * Ajouter le projet PMX "[url_workspace]/Libraries" dans "Private Library path"
+
 
 ## Ajouter les Arduino Sparkfun
 
@@ -30,5 +43,21 @@ https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manag
  * Aller dans la section "Platforms and Boards", normalement "Arduino AVR Boards" est déjà sélectionné par défaut.
  * Cocher "Sparkfun AVR Boards > 1.1.5"
 
-Maintenant, il sera possible de configurer ces types d'Arduino dans les paramètres des projets.
+Maintenant, il sera possible de configurer ces types d'Arduino Sparkfun dans les paramètres des projets.
+
+## pb avec les bibliothèques standards et les arduino SparkFun
+
+[Arduino::Arduino is not supported]( the board.txt in my case it is there eclipseArduino\arduinoPlugin\pack)
+
+```
+the complete work arround involve the following step :
+
+    locate the board.txt in my case it is there eclipseArduino\arduinoPlugin\packages\SparkFun\hardware\avr\1.1.5
+    find "arduino:arduino" and replace it by "arduino"
+    locate platform.txt in the same folder, verify if there an "# AVR compile variables" if not copy that section from the plateform.txt found in the platform.txt of the uno here : eclipseArduino\arduinoPlugin\packages\arduino\hardware\avr\1.6.5
+    copy the cores folder from eclipseArduino\arduinoPlugin\packages\arduino\hardware\avr\1.6.5 to your specific package folder, in my case it is eclipseArduino\arduinoPlugin\packages\SparkFun\hardware\avr\1.1.5
+    hit the compile button and enjoy that amazing plugin.
+    copy the libraries folder also, if you do not copy it you will have compile errors any time you add a lib for exemple wire.h
+```
+
 
