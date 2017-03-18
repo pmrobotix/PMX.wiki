@@ -60,4 +60,16 @@ the complete work arround involve the following step :
     copy the libraries folder also, if you do not copy it you will have compile errors any time you add a lib for exemple wire.h
 ```
 
+## Error on library Adafruit_GFX_Library-1.1.5
 
+Il y a une erreur sur le fichier fontconvert.c, pour corriger :
+
+ * editer le fichier fontconvert.c
+ * ajouter sur tout le code
+```
+#ifndef ARDUINO
+
+...
+
+#endif /* !ARDUINO */
+```
