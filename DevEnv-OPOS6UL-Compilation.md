@@ -47,6 +47,7 @@ By default, when flashed from U-Boot, rootfs and boot are only occupying the siz
 ```
 
 ## Add the Wifi
+
 http://www.armadeus.org/wiki/index.php?title=Wireless_Tools
 
 ```
@@ -54,6 +55,10 @@ Package Selection for the target  --->
     [*] Networking  --->
         [*]   wireless tools
 ```
+
+## Activer GpioLED et LED flash (like a heartbeat)
+
+http://www.armadeus.org/wiki/index.php?title=GPIO_LEDS
 
 ## Update i2c bus frequency
 
