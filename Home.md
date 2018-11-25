@@ -5,8 +5,10 @@
 [Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
 
 # Coupe de Robotique 2019 Atom Factory
+
 ## Aire de jeu
 ![2019 Atom Factory](http://www.pm-robotix.eu/wp-content/uploads/2018/10/Eurobot2019_Rules_Cup_OFFICIAL_FR_page56_image6-768x495.jpg)
+
 ## Présentation du Thème
 Il y a 150 ans, Dmitri Mendeleïev révolutionnait notre compréhension de la matière et faisait faire un pas de géant à la science en publiant ses travaux sur la classification des éléments. 
 
@@ -22,4 +24,17 @@ Vos missions seront :
 * Créer un nouvel élément. Et pour cela rien ne vaut un bon accélérateur de particules.
 * Faire votre propre expérience. Libre à vous de proposer une expérience de votre création.
 * Prédire les éléments non connus. Tout comme Dmitri Mendeleïev a su prédire la position des éléments inconnus, il vous faudra faire une prédiction. Votre score par exemple !
+
+## Pour en savoir plus...
+
+### Sur notre site :
+* [Le règlement](http://www.pm-robotix.eu/2019-atom-factory/le-reglement-2019/)
+* [L’aire de jeu (avec quelques détails…)](http://www.pm-robotix.eu/2019-atom-factory/laire-de-jeu-2019/)
+* [L’aire de jeu en 3D !](http://www.pm-robotix.eu/2019-atom-factory/aire-de-jeu-en-3d/)
+* [Les plans !](http://www.pm-robotix.eu/2019-atom-factory/les-plans/)
+* [Le comptage des points](http://www.pm-robotix.eu/2019-atom-factory/le-comptage-des-points/)
+
+### Et découvrez en direct !
+* [Tous nos travaux le long de l'année](http://www.pm-robotix.eu/all-news/en-direct-avec-pm-robotix/)
+* [Les travaux de toutes les équipes](http://www.pm-robotix.eu/all-news/)
 
