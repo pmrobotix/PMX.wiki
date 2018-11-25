@@ -1,24 +1,25 @@
-Bienvenue sur le [wiki PM-ROBOTIX](Getting-Started) !  
+# Bienvenue sur l'espace wiki de PM-ROBOTIX !
+## Découvrez...
+... l'électronique utilisée dans nos robots, les cartes et les technologies, les cartes shield et autres composants, l'environnement de développement, les techniques utilisées en robotique, l'impression 3D, etc.
 
-> [Pour accéder aux différents sujets...cliquer ici pour commencer](Getting-Started)
+[Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
 
-Retrouvez nous sur notre [SITE WEB](http://www.pm-robotix.eu/) pour toute information...
+# Coupe de Robotique 2019 Atom Factory
+## Aire de jeu
+![2019 Atom Factory](http://www.pm-robotix.eu/wp-content/uploads/2018/10/Eurobot2019_Rules_Cup_OFFICIAL_FR_page56_image6-768x495.jpg)
+## Présentation du Thème
+Il y a 150 ans, Dmitri Mendeleïev révolutionnait notre compréhension de la matière et faisait faire un pas de géant à la science en publiant ses travaux sur la classification des éléments. 
 
-A tester pour suivre la progression: [TRELLO PM-ROBOTIX](https://trello.com/pmrobotix)
+Grâce à son célèbre tableau, il a supposé l’existence d’atomes inconnus et a donc laissé des cases vides. Quelques nouveaux atomes seulement ont été découverts depuis, validant par la même occasion les travaux de Dmitri Mendeleïev !
 
-Le [règlement pour 2017 est sorti, c'est année c'est Moon Village](http://www.planete-sciences.org/robot/index.php?section=pages&pageid=136) !
-Cliquez sur l'image ci-dessous pour voir la vidéo du terrain.
-[![2017 - Moon Village](https://sites.google.com/site/pmrobotix/_/rsrc/1478798388922/All-Projects/2017---moon-village/2017.png)](https://www.youtube.com/watch?v=bsS4RpUcyJo)
+Au-delà des éléments connus, il y en a toujours que nous ne connaissons pas. Découvrir des atomes peut être une tâche difficile, et requiert souvent des expériences complexes.
 
- > [Voir la vidéo Youtube du terrain 2017 et des actions](https://www.youtube.com/watch?v=bsS4RpUcyJo)
+Aujourd’hui, nous avons besoin de l’aide de vos robots pour faire ces expériences !
 
-Au programme:
-En mars 2016, l’ESA (Agence Spatial Européenne) a dévoilé son projet de création d’un Moon Village qui serait réalisé d’ici 20 ans. L’objectif est de réaliser une base avec les matériaux trouvés sur place en collaboration de tous les pays intéressés qui apporteront leurs connaissances dans différents domaines. Le projet Moon Village serait le premier pas vers l’installation des hommes dans l’espace.
-C’est dans cet objectif que vos robots vont partir à la conquête de la Lune.
+Vos missions seront :
+* Classer les atomes. Comme dans le tableau périodique des éléments, il vous faudra trier les atomes.
+* Peser les atomes. Car souvent les plus rares sont les plus lourds (et parfois les plus précieux...).
+* Créer un nouvel élément. Et pour cela rien ne vaut un bon accélérateur de particules.
+* Faire votre propre expérience. Libre à vous de proposer une expérience de votre création.
+* Prédire les éléments non connus. Tout comme Dmitri Mendeleïev a su prédire la position des éléments inconnus, il vous faudra faire une prédiction. Votre score par exemple !
 
-**Les missions des robots pour 2017**:
-* **Récolter des minerais et des modules lunaires** : de nombreuses ressources sont présentes sur la Lune, extraites de son sol ou rapportées de la Terre par fusée.
-* **Construire une base lunaire** : à l’aide des modules lunaires apportées depuis la Terre et de ceux déjà présents sur la Lune, les robots doivent construire la base lunaire.
-* **Funny action** : lancer un engin spatial pour préparer des vols vers Mars.
-
-> Let's start with **[Getting started](/pmrobotix/PMX/wiki/Getting-Started)**.
