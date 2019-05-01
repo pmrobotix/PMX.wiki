@@ -151,8 +151,13 @@ CPU Power Management  --->
 
 ## Update i2c bus frequency
 
-* Utiliser le device tree : Les informations à modifier sont dans 
+* Utiliser le device tree : Les informations à modifier pour les 2 bus i2c sont dans 
 buildroot/output/build/linux-4.8.10/arch/arm/boot/dts/imx6ul-opos6uldev.dts
+```
+...
+clock_frequency = <400000>;
+...
+```
 ```
 $ make linux
 ```
