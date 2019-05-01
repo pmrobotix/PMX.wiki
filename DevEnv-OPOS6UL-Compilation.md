@@ -76,6 +76,18 @@ Package Selection for the target  --->
     [*] Networking  --->
         [*]   wireless tools
 ```
+## Add the Wifi 8812au 5Ghz Wifi AC600
+
+
+```
+Target Packages --->
+    [*] Hardware handling --->
+        [*] rtl8821au 
+```
+
+ * Then modify /install/opos6ul/buildroot/package/rtl8821au/rtl8821au.mk
+ * change the package github 9f09c7627bda0ab5a577c1ad0337666ca2951132
+ * or download in github  https://github.com/abperiasamy/rtl8812AU_8821AU_linux/tree/9f09c7627bda0ab5a577c1ad0337666ca2951132
 
 ## Activer GpioLED et LED flash (like a heartbeat)
 
