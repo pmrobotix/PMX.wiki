@@ -103,4 +103,4 @@ $ make linux
 
 * Ensuite recopier buildroot/output/images/imx6ul-opos6uldev.dtb dans le rep /boot de la carte opos6ul
 
-Voir (DevEnv-OPOS6UL-Configuration)
+[Voir Configufration](DevEnv-OPOS6UL-Configuration)
