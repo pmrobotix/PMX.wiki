@@ -5,9 +5,9 @@
 $ make opos6ul-preempt-rt_defconfig
 ```
 
-[configuration Preempt-rt](http://www.armadeus.org/wiki/index.php?title=Preempt-rt)
+[http://www.armadeus.org/wiki/index.php?title=Preempt-rt](http://www.armadeus.org/wiki/index.php?title=Preempt-rt)
 
-NB : [Xenomai](http://www.armadeus.org/wiki/index.php?title=Xenomai)
+NB : [http://www.armadeus.org/wiki/index.php?title=Xenomai](http://www.armadeus.org/wiki/index.php?title=Xenomai)
 
 
 # Network eth0
