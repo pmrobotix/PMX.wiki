@@ -93,11 +93,18 @@ Target Packages --->
  * change the package github 9f09c7627bda0ab5a577c1ad0337666ca2951132
  * or download in github  https://github.com/abperiasamy/rtl8812AU_8821AU_linux/tree/9f09c7627bda0ab5a577c1ad0337666ca2951132
 
+## As_Devices
+```
+Target packages
+ -> Armadeus specific tools/utilities  --->  
+  [*] as_devices
+```
+
 ## f2fs-tools pour la carte SD externe
 ```
 Target packages                                                                                                          
 -> Filesystem and flash utilities
- [ ] f2fs-tools
+ [*] f2fs-tools
 ```
 
 ## Activer GpioLED et LED flash (like a heartbeat)
