@@ -65,6 +65,21 @@ By default, when flashed from U-Boot, rootfs and boot are only occupying the siz
 # set CPU
 http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
 
+```
+CPU Power Management  --->
+    [*] CPU Frequency scaling
+    [*]   Enable CPUfreq debugging
+    <*>   CPU frequency translation statistics
+    [ ]     CPU frequency translation statistics details
+          Default CPUFreq governor (performance)  --->
+    -*-   'performance' governor
+    <*>   'powersave' governor
+    <*>   'userspace' governor for userspace frequency scaling
+    <*>   'ondemand' cpufreq policy governor
+    <*>   'conservative' cpufreq governor
+    <*>   CPUfreq driver for i.MX CPUs  or  <*> i.MX27 frequency driver
+```
+
 
 # eMMC
 http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
