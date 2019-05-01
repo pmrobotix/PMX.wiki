@@ -24,7 +24,7 @@
 
 # La version Armadeus utilisée
 
-2019 
+ * 2019 
 ```
 Version Armadeus 7.0
 https://sourceforge.net/projects/armadeus/files/armadeus/
@@ -45,7 +45,7 @@ Your Armadeus BSP (version 7.0 for opos6ul) was successfully built !
 
 
 
-2018 Dernier Snapshot GIT (6.1git)
+ * 2018 Dernier Snapshot GIT (6.1git)
 ```
 $ cd /install
 $ git clone git://git.code.sf.net/p/armadeus/code opos6ul-git
