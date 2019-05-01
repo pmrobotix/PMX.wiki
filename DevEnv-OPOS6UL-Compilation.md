@@ -33,6 +33,18 @@ extract
 $ make opos6ul_defconfig
 ```
 
+```
+Your Armadeus BSP (version 7.0 for opos6ul) was successfully built !
+    Buildroot: 2017.02.11
+    gcc: 6.4.1
+    libc: glibc X.Y
+    busybox: 1.27.2
+    U-Boot: ed432e132cf358593dd3aca5abc2024adf2d9288
+    Linux: 4.17.4
+```
+
+
+
 2018 Dernier Snapshot GIT (6.1git)
 ```
 $ cd /install
@@ -71,9 +83,7 @@ http://www.armadeus.org/wiki/index.php?title=GPIO_LEDS
 
 ## Update i2c bus frequency
 
-* Utiliser le device tree
-
-* Les informations à modifier sont dans 
+* Utiliser le device tree : Les informations à modifier sont dans 
 buildroot/output/build/linux-4.8.10/arch/arm/boot/dts/imx6ul-opos6uldev.dts
 ```
 $ make linux
