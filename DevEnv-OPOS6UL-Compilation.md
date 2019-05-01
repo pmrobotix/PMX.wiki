@@ -24,7 +24,16 @@
 
 # La version Armadeus utilisée
 
-Dernier Snapshot GIT (6.1git)
+2019 
+```
+Version Armadeus 7.0
+https://sourceforge.net/projects/armadeus/files/armadeus/
+$ cd opos6ul_armadeus7
+extract
+$ make opos6ul_defconfig
+```
+
+2018 Dernier Snapshot GIT (6.1git)
 ```
 $ cd /install
 $ git clone git://git.code.sf.net/p/armadeus/code opos6ul-git
