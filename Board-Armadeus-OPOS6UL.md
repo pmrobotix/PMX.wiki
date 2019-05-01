@@ -12,7 +12,7 @@
 
  * [Datasheet](http://www.opossom.com/_downloads/opos6ul_dev/documentation/datasheet_opos6ul_Dev.pdf)
 
+# Config PMX
+[Voir ici pour la compilation](DevEnv-OPOS6UL-Compilation)
 
-[Voir ici pour la compilation](Board Armadeus OPOS6UL)
-
-[Voir ici pour la configuration](Board Armadeus OPOS6UL)
+[Voir ici pour la configuration](DevEnv-OPOS6UL-Configuration)
