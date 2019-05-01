@@ -11,3 +11,8 @@
  * [http://www.opossom.com/english/products-development_boards-opos6ul_dev.html](http://www.opossom.com/english/products-development_boards-opos6ul_dev.html)
 
  * [Datasheet](http://www.opossom.com/_downloads/opos6ul_dev/documentation/datasheet_opos6ul_Dev.pdf)
+
+
+[Voir ici pour la compilation](Board Armadeus OPOS6UL)
+
+[Voir ici pour la configuration](Board Armadeus OPOS6UL)
