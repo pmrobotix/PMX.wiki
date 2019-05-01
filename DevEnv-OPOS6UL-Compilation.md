@@ -44,7 +44,7 @@ Your Armadeus BSP (version 7.0 for opos6ul) was successfully built !
 ```
 
 
-
+----------------------------------------
  * 2018 Dernier Snapshot GIT (6.1git)
 ```
 $ cd /install
@@ -55,11 +55,23 @@ $ git checkout buildroot-update
 $ make opos6ul_defconfig
 
 ```
+-------------------------------------
+
+# RT_PREEMPT / Xenomai
+
+```
+$ make opos6ul-preempt-rt_defconfig
+```
+
+[http://www.armadeus.org/wiki/index.php?title=Preempt-rt](http://www.armadeus.org/wiki/index.php?title=Preempt-rt)
+
+NB : [http://www.armadeus.org/wiki/index.php?title=Xenomai](http://www.armadeus.org/wiki/index.php?title=Xenomai)
+
 
 
 # Notre configuration pour la compilation PMX
 
-## Add the Wifi
+## Add the Wifi tools
 
 http://www.armadeus.org/wiki/index.php?title=Wireless_Tools
 
@@ -84,6 +96,27 @@ Target Packages --->
 ## Activer GpioLED et LED flash (like a heartbeat)
 
 http://www.armadeus.org/wiki/index.php?title=GPIO_LEDS
+
+
+# set CPU
+http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
+
+```
+CPU Power Management  --->
+    [*] CPU Frequency scaling
+    [*]   Enable CPUfreq debugging
+    <*>   CPU frequency translation statistics
+    [ ]     CPU frequency translation statistics details
+          Default CPUFreq governor (performance)  --->
+    -*-   'performance' governor
+    <*>   'powersave' governor
+    <*>   'userspace' governor for userspace frequency scaling
+    <*>   'ondemand' cpufreq policy governor
+    <*>   'conservative' cpufreq governor
+    <*>   CPUfreq driver for i.MX CPUs  or  <*> i.MX27 frequency driver
+```
+
+
 
 ## Update i2c bus frequency
 
