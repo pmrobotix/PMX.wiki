@@ -1,14 +1,4 @@
 
-# RT_PREEMPT / Xenomai
-
-```
-$ make opos6ul-preempt-rt_defconfig
-```
-
-[http://www.armadeus.org/wiki/index.php?title=Preempt-rt](http://www.armadeus.org/wiki/index.php?title=Preempt-rt)
-
-NB : [http://www.armadeus.org/wiki/index.php?title=Xenomai](http://www.armadeus.org/wiki/index.php?title=Xenomai)
-
 
 # Network eth0
 ```
@@ -73,24 +63,6 @@ By default, when flashed from U-Boot, rootfs and boot are only occupying the siz
 # resize2fs /dev/mmcblk0p2        # for Rootfs
 ```
 
-
-# set CPU
-http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
-
-```
-CPU Power Management  --->
-    [*] CPU Frequency scaling
-    [*]   Enable CPUfreq debugging
-    <*>   CPU frequency translation statistics
-    [ ]     CPU frequency translation statistics details
-          Default CPUFreq governor (performance)  --->
-    -*-   'performance' governor
-    <*>   'powersave' governor
-    <*>   'userspace' governor for userspace frequency scaling
-    <*>   'ondemand' cpufreq policy governor
-    <*>   'conservative' cpufreq governor
-    <*>   CPUfreq driver for i.MX CPUs  or  <*> i.MX27 frequency driver
-```
 
 
 # eMMC
