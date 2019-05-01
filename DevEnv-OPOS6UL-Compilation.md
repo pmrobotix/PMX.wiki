@@ -108,7 +108,9 @@ Target packages
 ```
 
 ## Activer GpioLED et LED flash (like a heartbeat)
-
+```
+$ make linux-menuconfig
+```
 http://www.armadeus.org/wiki/index.php?title=GPIO_LEDS
 ```
 Device Drivers  --->
@@ -127,7 +129,9 @@ Device Drivers  --->
 
 ## set CPU
 http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
-
+```
+$ make linux-menuconfig
+```
 ```
 CPU Power Management  --->
     [*] CPU Frequency scaling
