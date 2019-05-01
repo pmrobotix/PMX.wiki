@@ -1,3 +1,15 @@
+
+# RT_PREEMPT / Xenomai
+
+```
+$ make opos6ul-preempt-rt_defconfig
+```
+
+[configuration Preempt-rt](http://www.armadeus.org/wiki/index.php?title=Preempt-rt)
+
+NB : [Xenomai](http://www.armadeus.org/wiki/index.php?title=Xenomai)
+
+
 # Network eth0
 ```
 ifconfig eth0 up
@@ -88,10 +100,6 @@ http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
 ```
 # resize2fs /dev/mmcblk0p2        # for Rootfs
 ```
-
-# RT_PREEMPT / Xenomai
-TODO
-
 
 # Start PMX Config
 
