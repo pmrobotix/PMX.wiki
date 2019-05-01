@@ -96,9 +96,22 @@ Target Packages --->
 ## Activer GpioLED et LED flash (like a heartbeat)
 
 http://www.armadeus.org/wiki/index.php?title=GPIO_LEDS
+```
+Device Drivers  --->
+     --- LED support
+         [*] LED Class Support
+              *** LED drivers *** 
+         <*> LED Support for GPIO connected LEDs
+              [*] Platform device bindings for GPIO LEDs
+              *** LED Triggers ***
+         [*]   LED Trigger support
+         <*>     LED Timer Trigger
+         <*>     LED Heartbeat Trigger
+         <*>     LED backlight Trigger
+         <*>     LED Default ON Trigger
+```
 
-
-# set CPU
+## set CPU
 http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
 
 ```
