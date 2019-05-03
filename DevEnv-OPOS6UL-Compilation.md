@@ -147,7 +147,13 @@ CPU Power Management  --->
     <*>   CPUfreq driver for i.MX CPUs  or  <*> i.MX27 frequency driver
 ```
 
-
+## Update Network settings with dhcpclient
+```
+[*] dhcp (ISC)                                                                                    │ │  
+   [ ]   dhcp server (NEW)                                                                           │ │  
+   [ ]   dhcp relay (NEW)                                                                            │ │  
+   [*]   dhcp client    
+```
 
 ## Update i2c bus frequency
 
