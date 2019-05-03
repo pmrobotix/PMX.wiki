@@ -106,6 +106,21 @@ Target packages
 -> Filesystem and flash utilities
  [*] f2fs-tools
 ```
+Puis
+```
+$ make linux-menuconfig
+```
+```
+File systems  --->
+<M> F2FS filesystem support                                                              
+  [*]   F2FS Status Information                                                            
+  [*]   F2FS extended attributes                                                             
+  [*]     F2FS Access Control Lists                                                       
+  [ ]     F2FS Security Labels                                                            
+  [ ]   F2FS consistency checking feature                                         
+  [ ]   F2FS Encryption                                                                       
+  [ ]   F2FS fault injection facility    
+```
 
 ## Activer GpioLED et LED flash (like a heartbeat)
 ```
