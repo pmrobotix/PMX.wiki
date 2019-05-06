@@ -106,21 +106,6 @@ Target packages
 -> Filesystem and flash utilities
  [*] f2fs-tools
 ```
-Puis
-```
-$ make linux-menuconfig
-```
-```
-File systems  --->
-<M> F2FS filesystem support                                                              
-  [*]   F2FS Status Information                                                            
-  [*]   F2FS extended attributes                                                             
-  [*]     F2FS Access Control Lists                                                       
-  [ ]     F2FS Security Labels                                                            
-  [ ]   F2FS consistency checking feature                                         
-  [ ]   F2FS Encryption                                                                       
-  [ ]   F2FS fault injection facility    
-```
 
 ## Activer GpioLED et LED flash (like a heartbeat)
 ```
@@ -162,13 +147,7 @@ CPU Power Management  --->
     <*>   CPUfreq driver for i.MX CPUs  or  <*> i.MX27 frequency driver
 ```
 
-## Update Network settings with dhcpclient
-```
-[*] dhcp (ISC)                                                                                    │ │  
-   [ ]   dhcp server (NEW)                                                                           │ │  
-   [ ]   dhcp relay (NEW)                                                                            │ │  
-   [*]   dhcp client    
-```
+
 
 ## Update i2c bus frequency
 
@@ -185,4 +164,64 @@ $ make linux
 
 * Ensuite recopier buildroot/output/images/imx6ul-opos6uldev.dtb dans le rep /boot de la carte opos6ul
 
-Retourner sur la [Configuration](DevEnv-OPOS6UL-Configuration)
+
+
+## FLASHER LA CARTE OPOSUL
+Les fichiers générés se trouvent dans 
+```
+/install/opos6ul_armadeus7/armadeus-7.0/buildroot/output/images
+```
+
+# How to update (from U-Boot) the Flash's partitions of your APF module storing the Linux, rootfs and U-Boot software images. 
+
+
+ * Pour modifier les paramètres du bios : [Armadeus:Configure\_U-Boot](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation#Configure_U-Boot)
+
+
+## use the network
+```
+BIOS> dhcp
+```
+
+## Configuration :
+```
+BIOS> 
+setenv ipaddr 192.168.2.204
+setenv netmask 255.255.255.0
+setenv serverip 192.168.0.220
+setenv gatewayip 192.168.2.253
+setenv bootdelay 5
+setenv "bootcmd run unlock_regs; run jffsboot"
+saveenv 
+```
+
+
+## Update U-Boot
+
+ * Update APF9328 u-boot : Installation du fichier '''apf9328-u-boot.bin''' [Armadeus:U-Boot\_installation](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation#Update_U-Boot)
+
+```
+BIOS> run update_uboot
+```
+
+## Update all
+
+```
+BIOS> run update_uboot
+```
+
+ * Update APF9328 kernel : Installation du fichier '''apf9328-linux.bin''', voir [Armadeus:Target\_Software\_Installation](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation)
+
+
+## Update rootfs APF9328 #
+ * Installation du fichier '''apf9328-rootfs.jffs2''' compilé avec le kernel [Armadeus:rootfs\_installation](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation#rootfs_installation)
+
+
+## change password
+```
+passwd
+```
+
+
+
+Aller sur la [Configuration](DevEnv-OPOS6UL-Configuration)
