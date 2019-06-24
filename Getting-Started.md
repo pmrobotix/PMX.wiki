@@ -37,6 +37,7 @@ Description de l'installation de l'environnement de développement pour nos robo
 
 # Les techniques utilisées en robotique
 * [Asservissement](Dev-MotionSystem)
+* Le "Path Finding" ou comment trouver son chemin
 * L'intelligence artificielle
 
 
