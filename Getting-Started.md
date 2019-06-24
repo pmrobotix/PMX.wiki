@@ -23,8 +23,8 @@
 * Les batteries (Plomb, Lipo, etc.)
 
 ## Autres
-* Rainbowduino + Matrix led 8x8
-* Le système de détection de l'adversaire par balise laser (classe 1)
+* [Rainbowduino + Matrix led 8x8](http://wiki.seeedstudio.com/Rainbowduino_v3.0/)
+* [Le système de détection de l'adversaire par balise laser classe 1](Beacon-Adversary-Sensor-using-a-laser-classe-1)
 
 # Environnement de développement
 Description de l'installation de l'environnement de développement pour nos robots:
@@ -36,7 +36,7 @@ Description de l'installation de l'environnement de développement pour nos robo
 * [Utiliser Eclipse, avec plusieurs compilateurs et un seul programme C++ pour tous nos robots](DevEnv Eclipse fusion configuration)
 
 # Les techniques utilisées en robotique
-* Asservissement
+* [Asservissement](Dev-MotionSystem)
 * L'intelligence artificielle
 
 
