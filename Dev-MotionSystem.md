@@ -1,6 +1,23 @@
 # Asservissement
 
-Nous utilisons un asservissement polaire, via une carte dédiée Mbed qui s'occupe de faire tous les calculs.
+Le principe de l'asservissement est un système bouclé, c'est à dire qu'à chaque itération nous avons besoin d'un feedback sur certaines grandeurs. Dans notre cas, il s'agit de la variation de la distance, et la variation du cap, qui nous permettent de contrôler avec précision les déplacements linéaires et angulaires du robot.
+
+Nous utilisons un asservissement polaire, via une carte dédiée Mbed connectée au codeurs et à la carte de puissance moteur MD25, elle s'occupe de faire tous les calculs.
+
+L'asservissement est composée de plusieurs parties :
+
+ * l'Odométrie, qui mesure les déplacements du robot,
+ * le CommandManager, qui gère une file d'ordre de déplacement,
+ * le ConsignController, qui gère l'exécution de la commande courante,
+ * le MotorController, qui donne des ordres aux moteurs,
+ * le Régulateur qui calcule la consigne des moteurs en fonction de la consigne filtrée à atteindre et de l'erreur filtrée,
+ * le filtre QuadRampDérivée, qui traduit la consigne à exécuter en fonction de différs paramètres,
+ * le filtre PID, qui traduit l'erreur entre la position réelle et la position cible en fonction des paramètres d'asservissement
+
+On pourrait se poser une question simple : « Et si on prenait 2 moteurs identiques, et qu'on les alimentait avec la même puissance, cela devrait permettre d'avancer tout droit, non ? »
+
+La réponse est oui, mais uniquement dans le pays des Bisounours ! En réalité, les cartes de puissance n'envoient jamais exactement la même puissance aux moteurs, et même si cela était le cas, les moto-réducteurs n'opposeraient pas les mêmes frottements, les surfaces pourraient être différentes sous chaque roue…
+
 
 ## Les calculs
 
