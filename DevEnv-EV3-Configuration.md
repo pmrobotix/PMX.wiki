@@ -1,16 +1,14 @@
 # Environnement Eclipse
 ## Le compilateur ARM
-Plusieurs versions peuvent être utilisées, [voir ici](http://elinux.org/ARMCompilers)
+Plusieurs versions peuvent être utilisées, [voir ici ARMCompilers](http://elinux.org/ARMCompilers)
 
-* [Sourcery CodeBench Lite 2014.05-29  ](https://sourcery.mentor.com/GNUToolchain/release2795?)
+* [Sourcery CodeBench Lite 2014.05-29  arm-2014.05-29-arm-none-linux-gnueabi.bin](https://sourcery.mentor.com/GNUToolchain/release2795?)
 
-arm-2014.05-29-arm-none-linux-gnueabi.bin
+* [Sourcery CodeBench Lite 2013.11-33 arm-2013.11-33-arm-none-linux-gnueabi.bin](https://sourcery.mentor.com/GNUToolchain/release2642)
 
-* [Sourcery CodeBench Lite 2013.11-33 ](https://sourcery.mentor.com/GNUToolchain/release2642)
 
-arm-2013.11-33-arm-none-linux-gnueabi.bin
 
-Nous utilisons cette version, car les développements C++ [ev3dev-lang](https://github.com/ev3dev/ev3dev-lang) demande les nouvelles possibilités de cette version au minimum.
+Nous utilisons cette dernière version, car les développements C++ [ev3dev-lang](https://github.com/ev3dev/ev3dev-lang) demande les nouvelles possibilités C++ 11.
 
 * [Tutorial d'installation Code_Sourcery_ARM_toolchain_2009q1-203](https://developer.ridgerun.com/wiki/index.php/Code_Sourcery_ARM_toolchain_2009q1-203)
 
