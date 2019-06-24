@@ -6,13 +6,13 @@ Nous utilisons un asservissement polaire, via une carte dédiée Mbed connectée
 
 L'asservissement est composée de plusieurs parties :
 
- * l'Odométrie, qui mesure les déplacements du robot,
- * le CommandManager, qui gère une file d'ordre de déplacement,
- * le ConsignController, qui gère l'exécution de la commande courante,
- * le MotorController, qui donne des ordres aux moteurs,
- * le Régulateur qui calcule la consigne des moteurs en fonction de la consigne filtrée à atteindre et de l'erreur filtrée,
- * le filtre QuadRampDérivée, qui traduit la consigne à exécuter en fonction de différs paramètres,
- * le filtre PID, qui traduit l'erreur entre la position réelle et la position cible en fonction des paramètres d'asservissement
+ * l'[Odométrie ](http://esialrobotik.fr/wiki/doku.php?id=asservissement_mbed#odometrie), qui mesure les déplacements du robot,
+ * le [CommandManager](http://esialrobotik.fr/wiki/doku.php?id=asservissement_mbed#commandmanager), qui gère une file d'ordre de déplacement,
+ * le [ConsignController](http://esialrobotik.fr/wiki/doku.php?id=asservissement_mbed#consigncontroller), qui gère l'exécution de la commande courante,
+ * le [MotorController](http://esialrobotik.fr/wiki/doku.php?id=asservissement_mbed#motorcontroller), qui donne des ordres aux moteurs,
+ * le [Régulateur](http://esialrobotik.fr/wiki/doku.php?id=asservissement_mbed#regulateur) qui calcule la consigne des moteurs en fonction de la consigne filtrée à atteindre et de l'erreur filtrée,
+ * le [filtre QuadRampDérivée](http://esialrobotik.fr/wiki/doku.php?id=asservissement_mbed#quadrampderivee), qui traduit la consigne à exécuter en fonction de différs paramètres,
+ * le [filtre PID](http://esialrobotik.fr/wiki/doku.php?id=asservissement_mbed#pid), qui traduit l'erreur entre la position réelle et la position cible en fonction des paramètres d'asservissement
 
 On pourrait se poser une question simple : « Et si on prenait 2 moteurs identiques, et qu'on les alimentait avec la même puissance, cela devrait permettre d'avancer tout droit, non ? »
 
