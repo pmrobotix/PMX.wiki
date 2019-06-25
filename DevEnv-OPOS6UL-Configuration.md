@@ -26,7 +26,10 @@ You can try to unload/reload the driver:
 [ 1881.850588] brcmfmac: brcmf_cfg80211_reg_notifier: not a ISO3166 code (0x30 0x30)
 ```
 
-## config Wifi
+## Configuration Wifi 5Ghz
+TODO
+
+## Configuration Wifi 2.4Ghz intégrée à la carte OPOS6UL
 * Wi-Fi adapter is ready 
 ```
 iwconfig
