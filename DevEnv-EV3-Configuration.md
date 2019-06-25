@@ -103,7 +103,16 @@ cd pmx
 ```
 
  * edition du fichier fstab
-TODO
+
+See here
+[https://www.funtoo.org/F2FS_Install_Guide](https://www.funtoo.org/F2FS_Install_Guide)
+
+The file /etc/fstab need to be fixed with default f2fs options :
+```
+...
+/dev/mmcblk0p3   /   f2fs    rw,acl,active_logs=6,background_gc=on,user_xattr           0 1
+...
+```
 
 ## pour lancer avec le LCD depuis ssh
 
