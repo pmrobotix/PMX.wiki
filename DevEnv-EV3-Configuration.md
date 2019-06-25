@@ -110,7 +110,7 @@ See here
 The file /etc/fstab need to be fixed with default f2fs options :
 ```
 ...
-/dev/mmcblk0p3   /   f2fs    rw,acl,active_logs=6,background_gc=on,user_xattr           0 1
+/dev/mmcblk0p3   /home/robot/pmx   f2fs    rw,acl,active_logs=6,background_gc=on,user_xattr           0 1
 ...
 ```
 
