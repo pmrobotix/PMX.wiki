@@ -26,5 +26,43 @@ Ev3dev conseille d'utiliser cette méthode avec docker
 * [ev3dev-jessie-2015-02-24](DevEnv-EV3-ev3dev-jessie-2015-02-24)
 (version utilisée pour la coupe de France 2015)
 
+# Optimisations
 
+* [How to stop the process bluetoothd?](https://github.com/ev3dev/ev3dev/issues/886)
 
+```
+sudo systemctl stop bluetooth
+sudo systemctl disable bluetooth
+```
+
+* [Boot speed of ev3dev-stretch](https://github.com/ev3dev/ev3dev/issues/1254)
+
+You can disable services with **sudo systemctl disable x.service** or mask them with **sudo systemctl mask x.service**
+
+```
+sudo systemctl stop bluetooth
+sudo systemctl stop fake-hwclock.service
+sudo systemctl stop systemd-fsck-root.service
+sudo systemctl stop systemd-journal-flush.service
+sudo systemctl stop nfs-config.service
+
+sudo systemctl disable bluetooth
+sudo systemctl disable fake-hwclock.service
+sudo systemctl disable systemd-fsck-root.service
+sudo systemctl disable systemd-journal-flush.service
+sudo systemctl disable nfs-config.service
+
+#sudo systemctl stop systemd-journald.service
+#sudo systemctl disable systemd-journald.service
+#sudo systemctl stop console-setup.service
+#sudo systemctl disable console-setup.service
+```
+
+[Edit, probably better to not try to disable journald] (https://ask.fedoraproject.org/en/question/63985/how-to-correctly-disable-journald/)
+
+ * pour lancer avec le LCD depuis ssh
+
+```
+sudo systemctl stop brickman
+sudo ./Bot_LegoMindstorm_EV3 m > /dev/tty0
+```
