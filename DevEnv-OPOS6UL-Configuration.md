@@ -6,7 +6,10 @@ ifconfig eth0 up
 udhcpc 
 ```
 
-# Network wifi
+# Network Wifi 5Ghz
+TODO
+
+# Network wifi 2.4 GHz
 http://www.armadeus.org/wiki/index.php?title=OPOS6UL#Workaround
 http://www.armadeus.org/wiki/index.php?title=WiFi
 http://www.armadeus.org/wiki/index.php?title=WPA_supplicant
@@ -25,9 +28,6 @@ You can try to unload/reload the driver:
 [ 1881.792273] brcmfmac: brcmf_c_preinit_dcmds: Firmware version = wl0: Aug 29 2016 20:48:16 version 7.45.41.26 (r640327) FWID 01-4527cfab
 [ 1881.850588] brcmfmac: brcmf_cfg80211_reg_notifier: not a ISO3166 code (0x30 0x30)
 ```
-
-## Configuration Wifi 5Ghz
-TODO
 
 ## Configuration Wifi 2.4Ghz intégrée à la carte OPOS6UL
 * Wi-Fi adapter is ready 
@@ -72,7 +72,10 @@ http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
 $ mkdir /media/data/
 $ mount  /dev/mmcblk0p3 /media/data/
 ```
- * f2fs TODO
+ * f2fs 
+TODO
+
+
 
 # Start PMX Config
 
