@@ -52,10 +52,14 @@ sudo systemctl disable systemd-fsck-root.service
 sudo systemctl disable systemd-journal-flush.service
 sudo systemctl disable nfs-config.service
 
+#sudo systemctl stop keyboard-setup.service
+#sudo systemctl disable keyboard-setup.service
 #sudo systemctl stop systemd-journald.service
 #sudo systemctl disable systemd-journald.service
 #sudo systemctl stop console-setup.service
 #sudo systemctl disable console-setup.service
+#sudo systemctl stop networking.service
+#sudo systemctl disable networking.service
 ```
 
 [Edit, probably better to not try to disable journald] (https://ask.fedoraproject.org/en/question/63985/how-to-correctly-disable-journald/)
