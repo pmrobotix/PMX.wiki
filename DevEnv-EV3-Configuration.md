@@ -28,14 +28,14 @@ Ev3dev conseille d'utiliser cette méthode avec docker
 
 # Optimisations
 
-* [How to stop the process bluetoothd?](https://github.com/ev3dev/ev3dev/issues/886)
+## [How to stop the process bluetoothd?](https://github.com/ev3dev/ev3dev/issues/886)
 
 ```
 sudo systemctl stop bluetooth
 sudo systemctl disable bluetooth
 ```
 
-* [Boot speed of ev3dev-stretch](https://github.com/ev3dev/ev3dev/issues/1254)
+## [Boot speed of ev3dev-stretch](https://github.com/ev3dev/ev3dev/issues/1254)
 
 You can disable services with **sudo systemctl disable x.service** or mask them with **sudo systemctl mask x.service**
 
@@ -64,9 +64,25 @@ sudo systemctl disable nfs-config.service
 
 [Edit, probably better to not try to disable journald] (https://ask.fedoraproject.org/en/question/63985/how-to-correctly-disable-journald/)
 
- * pour lancer avec le LCD depuis ssh
+## Debian Stretch overclock
+[https://lechnology.com/2018/06/overclocking-lego-mindstorms-ev3-part-2/](Overclocking LEGO MINDSTORMS EV3)
+
+So, at the usual 300MHz, this number will be ~150. At 375MHz it will be ~187 and at 456MHz it will be ~228.
+```
+$ lscpu | grep Bogo
+BogoMIPS: 227.32
+```
+
+## F2FS
+
+[https://github.com/ev3dev/ev3dev/issues/1106](https://github.com/ev3dev/ev3dev/issues/1106)
+
+
+## pour lancer avec le LCD depuis ssh
 
 ```
 sudo systemctl stop brickman
 sudo ./Bot_LegoMindstorm_EV3 m > /dev/tty0
 ```
+
+
