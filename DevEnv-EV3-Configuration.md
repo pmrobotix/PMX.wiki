@@ -77,6 +77,33 @@ BogoMIPS: 227.32
 
 [https://github.com/ev3dev/ev3dev/issues/1106](https://github.com/ev3dev/ev3dev/issues/1106)
 
+Le plus simple est donc de créer une partition F2FS uniquement pour notre programme et pour nos logs
+
+System check:
+```
+sudo lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
+```
+
+Create a specific 3rd partition in f2fs with the following steps
+
+ * mount the sdcard
+ * copy all data with "cp -a" in the 2nde partition
+ * delete the second partition in ext4
+ * recreate a new ext4 partition with space at the end (or begining ? is there a difference using sdcard?)
+ * create a new partition at the end, and format it in f2fs
+ * create the folder and mount it
+ * modify the fstab as above to take it in account during boot.
+ * and I can use it for my program and logs.
+
+```
+mkdir /home/robot/pmx
+sudo chown robot:robot pmx
+sudo mount -t f2fs /dev/mmcblk0p3 pmx
+cd pmx
+```
+
+ * edition du fichier fstab
+TODO
 
 ## pour lancer avec le LCD depuis ssh
 
