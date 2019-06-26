@@ -1,6 +1,6 @@
 # Intro et objectifs
 
-L'objectif est de simuler sur la table de jeu le programme exacte de chaque robot afin d'analyser son comportement.
+L'objectif est de simuler sur la table de jeu le programme exact de chaque robot afin d'analyser son comportement et d'utiliser une librairie graphique afin de visualiser ce qui se passe et d'interagir avec les robots (simulation de presence de l'adversaire).
 
 # Le choix de la lib :  [Cocos2d-x](https://cocos2d-x.org/cocos2dx)
 
