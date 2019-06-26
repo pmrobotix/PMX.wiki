@@ -27,9 +27,14 @@
 
 [anciennement]
 * La carte Shield pour Armadeus9328 (faite maison)
-## Autres
+
+## Les Leds et les yeux
 * [Rainbowduino + Matrix led 8x8](http://wiki.seeedstudio.com/Rainbowduino_v3.0/)
+
+## La détection adverse et sensors
 * [Le système de détection de l'adversaire par balise laser classe 1](Beacon-Adversary-Sensor-using-a-laser-classe-1)
+* les GP2D2 et GP2Y0E02B
+* les ToF [vl53l0x](https://www.generationrobots.com/fr/402983-capteur-de-distance-tof-adafruit-vl53l0x-30-1000-mm.html)
 
 # Environnement de développement
 Description de l'installation de l'environnement de développement pour nos robots:
