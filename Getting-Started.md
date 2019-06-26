@@ -19,7 +19,7 @@
 * Une carte [Armadeus APF9328](Board-Armadeus-APF9328)
 
 ## Les cartes shield et autres composants
-* La carte Shield pour [Armadeus OPOS6UL](Board-Armadeus-OPOS6UL)(faite maison)
+* La carte Shield pour [Armadeus OPOS6UL](Board-Armadeus-OPOS6UL) (faite maison)
 * Motorisation et base roulante via des cartes MBED et MD25 et codeurs 1024
 * Les servomoteurs (standards, Robotis AX-12, etc.)
 * Les cartes électroniques achetées (GPIO, etc.)
