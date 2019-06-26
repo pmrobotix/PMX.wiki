@@ -17,6 +17,18 @@ Cette librairie à plusieurs avantages:
 
 [Follow the installation guide](https://docs.cocos2d-x.org/cocos2d-x/en/installation/Linux.html)
 
+* Ubuntu 14.02 prerequires
+
+[libglfw3 libglfw3-dev issue](https://github.com/filipwasil/fillwave/issues/58)
+
+```
+echo "deb http://ppa.launchpad.net/keithw/glfw3/ubuntu trusty main" | sudo tee -a /etc/apt/sources.list.d/fillwave_ext.list
+            echo "deb-src http://ppa.launchpad.net/keithw/glfw3/ubuntu trusty main" | sudo tee -a /etc/apt/sources.list.d/fillwave_ext.list
+```
+```
+sudo apt-get install g++ libgdk-pixbuf2.0-dev python-pip cmake libx11-dev libxmu-dev libglu1-mesa-dev libgl2ps-dev libxi-dev libzip-dev libpng-dev libcurl4-gnutls-dev libfontconfig1-dev libsqlite3-dev libglew-dev libssl-dev libgtk-3-dev  xorg-dev
+sudo apt-get install libglfw3 libglfw3-dev mesa-common-dev libglu1-mesa-dev libgl1-mesa-dev
+```
 
 
 
