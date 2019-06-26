@@ -33,6 +33,12 @@ sudo apt install libglew-dev
 
 ## installation cocos 
 
+* Change permissions
+```
+find ./ -name "*.sh" -exec chmod +x {} \;
+find ./ -name "*.py" -exec chmod +x {} \;
+```
+
 * Run cmake to generate makefile
 ```
 cd cocos2d-x-root # where your cocos2d-x directory is located.
