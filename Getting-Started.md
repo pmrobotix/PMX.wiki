@@ -44,8 +44,7 @@ Description de l'installation de l'environnement de développement pour nos robo
 * [L'environnement de développement sur Ubuntu](Development-environment)
  * pour la carte linux [Armadeus OPOS6UL](Board-Armadeus-OPOS6UL), la [Compilation du noyau linux](DevEnv-OPOS6UL-Compilation) et la [Configuration](DevEnv-OPOS6UL-Configuration)
  * pour utiliser nos cartes [Arduino](DevEnv-Arduino-Configuration)
- * pour la carte linux [Armadeus APF9328](Board-Armadeus-APF9328), la [Compilation du noyau linux](DevEnv-APF9328-Compilation) et la [Configuration](DevEnv-APF9328-Configuration)
- * pour nos [LEGO Mindstorm EV3](DevEnv-EV3-Configuration) et [LEGO Mindstorm NXT](DevEnv-NXT-Configuration)
+ * pour nos [LEGO Mindstorm EV3](Board-Lego-Mindstorm-EV3-NXT), la [Configuration EV3](DevEnv-EV3-Configuration) et la [Configuration NXT](DevEnv-NXT-Configuration)
  * _ensuite il y en aura d'autres à venir..._
 * [Utiliser Eclipse, avec plusieurs compilateurs et un seul programme C++ pour tous nos robots](DevEnv Eclipse fusion configuration)
 
