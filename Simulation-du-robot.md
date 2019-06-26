@@ -49,6 +49,10 @@ cmake ../..
 make -j 4
 ```
 
-
+* Run cpp-tests
+```
+cd cocos2dx_root/build/linux-build/bin/Debug/cpp-tests/
+./cpp-tests
+```
 
 
