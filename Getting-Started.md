@@ -1,9 +1,12 @@
 # Sommaire
 
 1. [L'électronique utilisée dans nos robots](#l%C3%A9lectronique-utilis%C3%A9e-dans-nos-robots)
- 1. [Les cartes et technologies](#les-cartes-et-technologies)
- 1. [Les cartes shield et autres composants](#les-cartes-shield-et-autres-composants)
- 1. [Autres](#autres)
+
+1. a. [Les cartes et technologies](#les-cartes-et-technologies)
+1. b. [Les cartes shield et autres composants](#les-cartes-shield-et-autres-composants)
+1. c. [La détection advers et les capteurs](#la-détection-adverse-et-les-capteurs)
+1. d. [Les leds et les yeux](#les-leds-et-les-yeux)
+
 1. [Environnement de développement](#environnement-de-d%C3%A9veloppement)
 1. [Les techniques utilisées en robotique](#les-techniques-utilis%C3%A9es-en-robotique)
 1. [Impression 3D](#impression-3d)
@@ -28,10 +31,10 @@
 [anciennement]
 * La carte Shield pour Armadeus9328 (faite maison)
 
-## Les Leds et les yeux
+## Les leds et les yeux
 * [Rainbowduino + Matrix led 8x8](http://wiki.seeedstudio.com/Rainbowduino_v3.0/)
 
-## La détection adverse et sensors
+## La détection adverse et les capteurs
 * [Le système de détection de l'adversaire par balise laser classe 1](Beacon-Adversary-Sensor-using-a-laser-classe-1)
 * les GP2D2 et GP2Y0E02B
 * les ToF [vl53l0x](https://www.generationrobots.com/fr/402983-capteur-de-distance-tof-adafruit-vl53l0x-30-1000-mm.html)
