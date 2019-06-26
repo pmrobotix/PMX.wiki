@@ -17,7 +17,7 @@ Cette librairie à plusieurs avantages:
 
 [Follow the installation guide](https://docs.cocos2d-x.org/cocos2d-x/en/installation/Linux.html)
 
-* Ubuntu 14.02 prerequires
+## Ubuntu 14.02 prerequires
 
 [libglfw3 libglfw3-dev issue](https://github.com/filipwasil/fillwave/issues/58)
 
@@ -28,7 +28,27 @@ echo "deb http://ppa.launchpad.net/keithw/glfw3/ubuntu trusty main" | sudo tee -
 ```
 sudo apt-get install g++ libgdk-pixbuf2.0-dev python-pip cmake libx11-dev libxmu-dev libglu1-mesa-dev libgl2ps-dev libxi-dev libzip-dev libpng-dev libcurl4-gnutls-dev libfontconfig1-dev libsqlite3-dev libglew-dev libssl-dev libgtk-3-dev  xorg-dev
 sudo apt-get install libglfw3 libglfw3-dev mesa-common-dev libglu1-mesa-dev libgl1-mesa-dev
+sudo apt install libglew-dev
 ```
+
+## installation cocos 
+
+* Run cmake to generate makefile
+```
+cd cocos2d-x-root # where your cocos2d-x directory is located.
+cd build
+mkdir linux-build
+cd linux-build
+cmake ../..
+```
+
+* When cmake finishes, many files & folders will be generated in coocs2dx_root/build/linux-build
+
+* Run make to compile:
+```
+make -j 4
+```
+
 
 
 
