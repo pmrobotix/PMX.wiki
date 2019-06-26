@@ -1,5 +1,7 @@
 
 # Ubuntu/Debian installation prerequisites
+
+[Ubuntu/Debian_installation_prerequisites](http://www.armadeus.org/wiki/index.php?title=Ubuntu/Debian_installation_prerequisites)
 ```
  sudo apt-get install -y build-essential gcc g++ autoconf automake libtool bison flex gettext
  sudo apt-get install -y patch subversion texinfo wget git-core
