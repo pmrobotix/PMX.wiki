@@ -11,17 +11,22 @@
 
 # L'électronique utilisée dans nos robots
 ## Les cartes et technologies
-* Une carte [Armadeus APF9328](Board-Armadeus-APF9328)
+* une carte [Armadeus OPOS6UL](Board-Armadeus-OPOS6UL)
 * Des kits [LEGO Mindstorm EV3 et NXT](Board-Lego-Mindstorm-EV3-NXT)
 * Des cartes [Arduino](Board-Arduino)
 
+[anciennement]
+* Une carte [Armadeus APF9328](Board-Armadeus-APF9328)
+
 ## Les cartes shield et autres composants
-* La carte Shield pour Armadeus9328 (faite maison)
-* Motorisation et base roulante (moteurs, codeurs, carte d'asservissement, etc.)
+* La carte Shield pour [Armadeus OPOS6UL](Board-Armadeus-OPOS6UL)(faite maison)
+* Motorisation et base roulante via des cartes MBED et MD25 et codeurs 1024
 * Les servomoteurs (standards, Robotis AX-12, etc.)
 * Les cartes électroniques achetées (GPIO, etc.)
 * Les batteries (Plomb, Lipo, etc.)
 
+[anciennement]
+* La carte Shield pour Armadeus9328 (faite maison)
 ## Autres
 * [Rainbowduino + Matrix led 8x8](http://wiki.seeedstudio.com/Rainbowduino_v3.0/)
 * [Le système de détection de l'adversaire par balise laser classe 1](Beacon-Adversary-Sensor-using-a-laser-classe-1)
