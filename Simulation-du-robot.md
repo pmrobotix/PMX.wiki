@@ -39,6 +39,11 @@ find ./ -name "*.sh" -exec chmod +x {} \;
 find ./ -name "*.py" -exec chmod +x {} \;
 ```
 
+* Install dependencies
+```
+./download-deps.py
+```
+
 * Run cmake to generate makefile
 ```
 cd cocos2d-x-root # where your cocos2d-x directory is located.
