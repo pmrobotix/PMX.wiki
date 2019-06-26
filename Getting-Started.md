@@ -53,6 +53,7 @@ Description de l'installation de l'environnement de développement pour nos robo
 * [Asservissement](Dev-MotionSystem)
 * Le "Path Finding" ou comment trouver son chemin
 * L'intelligence artificielle
+* Le recalage en une seule mesure
 
 
 # Impression 3D
