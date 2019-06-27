@@ -41,7 +41,9 @@ find ./ -name "*.py" -exec chmod +x {} \;
 
 * Install dependencies
 ```
+./setup.py
 ./download-deps.py
+./build/download-deps.py
 ```
 
 * Run cmake to generate makefile
