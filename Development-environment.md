@@ -49,7 +49,8 @@ Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fon
 
 # Version Ubuntu utilisée
 *  (old) Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
-*  (new) Ubuntu-Mate 14.04.2
+*  (old) Ubuntu-Mate 14.04.2
+*  (new) Ubuntu 16.04.6
 
 # Installation des packages
 
@@ -68,8 +69,11 @@ $ sudo apt-get install lrzsz
 $ sudo apt-get install expect
 ```
 ## Autres
+```
+$ sudo apt-get install nemo
+```
+
 * TODO Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
-* TODO Installer Nautilus
 
 ## Java
 * Version Java - jre-8u45-linux-i586
