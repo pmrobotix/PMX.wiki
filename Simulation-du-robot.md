@@ -46,7 +46,7 @@ find ./ -name "*.py" -exec chmod +x {} \;
 cd cocos2d-x-root # where your cocos2d-x directory is located.
 ./setup.py
 ./download-deps.py
-./build/download-deps.py
+./build/install-deps-linux.sh
 ```
 
 * Run cmake to generate makefile
