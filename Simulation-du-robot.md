@@ -30,6 +30,8 @@ sudo apt-get install g++ libgdk-pixbuf2.0-dev python-pip cmake libx11-dev libxmu
 sudo apt-get install libglfw3 libglfw3-dev mesa-common-dev libglu1-mesa-dev libgl1-mesa-dev
 sudo apt install libglew-dev
 ```
+Warning: 
+[https://github.com/cocos2d/cocos2d-x/issues/17150](https://github.com/cocos2d/cocos2d-x/issues/17150)
 
 ## installation cocos 
 
@@ -41,6 +43,7 @@ find ./ -name "*.py" -exec chmod +x {} \;
 
 * Install dependencies
 ```
+cd cocos2d-x-root # where your cocos2d-x directory is located.
 ./setup.py
 ./download-deps.py
 ./build/download-deps.py
@@ -48,7 +51,6 @@ find ./ -name "*.py" -exec chmod +x {} \;
 
 * Run cmake to generate makefile
 ```
-cd cocos2d-x-root # where your cocos2d-x directory is located.
 cd build
 mkdir linux-build
 cd linux-build
