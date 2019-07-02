@@ -82,8 +82,10 @@ sudo apt-get purge libglfw3 libglfw3-dev
 **step1:**
 Compile the freetype library by yourself from: https://github.com/cocos2d/cocos2d-x-3rd-party-libs-src
 
+```
 ./build.sh -p=linux --libs=freetype --arch=x86_64 --mode=release
 
+```
 Output file: cocos2d-x-3rd-party-libs-src/build/linux/freetype/prebuilt/x86_64/libfreetype.a
 
 **step2:**
@@ -101,13 +103,18 @@ The file in repo 'https://github.com/cocos2d/cocos2d-x-3rd-party-libs-bin' must 
 [https://github.com/cocos2d/cocos2d-x/issues/18882](https://github.com/cocos2d/cocos2d-x/issues/18882)
 
 **copy**
+```
 sudo cp <COCOS FOLDER LOCATION>/external/linux-specific/fmod/prebuilt/64-bit/libfmod.so /usr/local/lib/
 sudo cp <COCOS FOLDER LOCATION>/external/linux-specific/fmod/prebuilt/64-bit/libfmodL.so /usr/local/lib/
+```
 
 **create symbolic link in /usr/local/lib/** in cocos2d/external/linux-specific/fmod/prebuilt/64-bit/ and don't do symlink for libfmodL.so
-ln -sf libfmod.so libfmod.so.6
 
-**run **
+```
+ln -sf libfmod.so libfmod.so.6
+```
+
+**run**
 ./install-deps-linux again
 
 
