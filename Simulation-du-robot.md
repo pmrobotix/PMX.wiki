@@ -64,6 +64,41 @@ cmake ../..
 make -j 4
 ```
 
+## Fixes for cocos2d-x.3.17.2
+ * cocos2d-x compile broken on Ubuntu 17、18 : freetype2
+
+[https://github.com/cocos2d/cocos2d-x/issues/19246](https://github.com/cocos2d/cocos2d-x/issues/19246)
+
+
+**step1:**
+Compile the freetype library by yourself from: https://github.com/cocos2d/cocos2d-x-3rd-party-libs-src
+
+./build.sh -p=linux --libs=freetype --arch=x86_64 --mode=release
+
+Output file: cocos2d-x-3rd-party-libs-src/build/linux/freetype/prebuilt/x86_64/libfreetype.a
+
+**step2:**
+Create or use an existing project and replace the file libfreetype.a with the output file of step1. Now link again and it works in my case.
+
+File to replace: _YourProject_/cocos2d/external/freetype2/prebuilt/linux/64-bit/libfreetype.a
+
+The file in repo 'https://github.com/cocos2d/cocos2d-x-3rd-party-libs-bin' must be replaced with a correct binary.
+
+
+* libfmod issue
+[https://discuss.cocos2d-x.org/t/error-while-building-for-linux-libfmod-so-6/26553/14](https://discuss.cocos2d-x.org/t/error-while-building-for-linux-libfmod-so-6/26553/14)
+
+**copy**
+sudo cp <COCOS FOLDER LOCATION>/external/linux-specific/fmod/prebuilt/64-bit/libfmod.so /usr/local/lib/
+sudo cp <COCOS FOLDER LOCATION>/external/linux-specific/fmod/prebuilt/64-bit/libfmodL.so /usr/local/lib/
+
+**create symbolic link in /usr/local/lib/** in cocos2d/external/linux-specific/fmod/prebuilt/64-bit/ and don't do symlink for libfmodL.so
+ln -sf libfmod.so libfmod.so.6
+
+**run **
+./install-deps-linux again
+
+
 * Run cpp-tests
 ```
 cd cocos2dx_root/build/linux-build/bin/Debug/cpp-tests/
