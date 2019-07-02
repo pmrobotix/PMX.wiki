@@ -65,6 +65,15 @@ make -j 4
 ```
 
 ## Fixes for cocos2d-x.3.17.2
+
+ * libglfw3  issue
+
+[https://github.com/cocos2d/cocos2d-x/issues/17150](https://github.com/cocos2d/cocos2d-x/issues/17150)
+
+```
+sudo apt-get purge libglfw3 libglfw3-dev
+```
+
  * cocos2d-x compile broken on Ubuntu 17、18 : freetype2
 
 [https://github.com/cocos2d/cocos2d-x/issues/19246](https://github.com/cocos2d/cocos2d-x/issues/19246)
@@ -86,7 +95,10 @@ The file in repo 'https://github.com/cocos2d/cocos2d-x-3rd-party-libs-bin' must 
 
 
 * libfmod issue
+
 [https://discuss.cocos2d-x.org/t/error-while-building-for-linux-libfmod-so-6/26553/14](https://discuss.cocos2d-x.org/t/error-while-building-for-linux-libfmod-so-6/26553/14)
+
+[https://github.com/cocos2d/cocos2d-x/issues/18882](https://github.com/cocos2d/cocos2d-x/issues/18882)
 
 **copy**
 sudo cp <COCOS FOLDER LOCATION>/external/linux-specific/fmod/prebuilt/64-bit/libfmod.so /usr/local/lib/
