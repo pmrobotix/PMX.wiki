@@ -48,9 +48,9 @@ Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fon
 
 
 # Version Ubuntu utilisée
+*  (new) [Ubuntu 18.04.2 LTS (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
 *  (old) Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
 *  (old) Ubuntu-Mate 14.04.2
-*  (new) Ubuntu 16.04.6
 
 # Installation des packages
 
