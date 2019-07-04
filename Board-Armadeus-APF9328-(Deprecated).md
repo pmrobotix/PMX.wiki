@@ -63,4 +63,3 @@ Le kernel actuel (uname -a) : Linux armadeus Linux-2.6.29.6
 
 ***
 
-Cliquer ici pour retrouver la [dernière version du kernel installé et la configuration de la carte linux](DevEnv-Armadeus-Configuration)
