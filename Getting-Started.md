@@ -19,7 +19,7 @@
 * Des cartes [Arduino](Board-Arduino)
 
 [anciennement]
-* Une carte [Armadeus APF9328](Board-Armadeus-APF9328)
+* Une carte [Armadeus APF9328](Board-Armadeus-APF9328-(Deprecated))
 
 ## Les cartes shield et autres composants
 * La carte Shield pour [Armadeus OPOS6UL](Board-Armadeus-OPOS6UL) (faite maison)
@@ -49,7 +49,7 @@ Description de l'installation de l'environnement de développement pour nos robo
 * [Utiliser Eclipse, avec plusieurs compilateurs et un seul programme C++ pour tous nos robots](DevEnv Eclipse fusion configuration)
 
 [anciennement]
- * pour la carte linux [Armadeus APF9328](Board-Armadeus-APF9328), la [Compilation du noyau linux](DevEnv-APF9328-Compilation) et la [Configuration](DevEnv-APF9328-Configuration)
+ * pour la carte linux [Armadeus APF9328](Board-Armadeus-APF9328-(Deprecated)), la [Compilation du noyau linux](DevEnv-APF9328-Compilation-(deprecated)) et la [Configuration](DevEnv-APF9328-Configuration-(deprecated))
 
 # Les techniques utilisées en robotique
 * [Asservissement](Dev-MotionSystem)
