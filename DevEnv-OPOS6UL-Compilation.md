@@ -21,6 +21,8 @@
  # On Debian/Jessie, these packages seems to be required (on 64 bits Host):
  $ sudo apt-get install libx32stdc++6 libx32stdc++-4.9-dev lib64stdc++6
 
+ # gtest https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/
+ $ sudo apt-get install libgtest-dev
 
 ```
 
