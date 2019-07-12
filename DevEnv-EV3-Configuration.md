@@ -2,7 +2,12 @@
 ## Le compilateur ARM
 Plusieurs versions peuvent être utilisées, [voir ici ARMCompilers](http://elinux.org/ARMCompilers)
 
-* prerequis
+* linaro, telecharger le fichier gcc-linaro-7.4.1-2019.02-x86_64_arm-linux-gnueabihf.tar.xz
+[https://www.linaro.org/downloads/](https://www.linaro.org/downloads/)
+[https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/](https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/)
+
+
+* prerequis Codebench
 ```
 sudo apt-get install libgtk2.0-0:i386 libxtst6:i386 gtk2-engines-murrine:i386 libstdc++6 libxt6:i386
 sudo apt-get install libdbus-glib-1-2:i386 libasound2:i386
@@ -11,6 +16,7 @@ sudo apt-get install libdbus-glib-1-2:i386 libasound2:i386
 * [Sourcery CodeBench Lite 2014.05-29  arm-2014.05-29-arm-none-linux-gnueabi.bin](https://sourcery.mentor.com/GNUToolchain/release2795?)
 
 * [Sourcery CodeBench Lite 2013.11-33 arm-2013.11-33-arm-none-linux-gnueabi.bin](https://sourcery.mentor.com/GNUToolchain/release2642)
+
 
 
 Nous utilisons cette dernière version, car les développements C++ [ev3dev-lang](https://github.com/ev3dev/ev3dev-lang) demande les nouvelles possibilités C++ 11.
