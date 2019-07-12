@@ -41,7 +41,7 @@ Your Armadeus BSP (version 7.0 for opos6ul) was successfully built !
     libc: glibc X.Y
     busybox: 1.27.2
     U-Boot: ed432e132cf358593dd3aca5abc2024adf2d9288
-    Linux: 4.17.4
+    Linux: 4.8.10
 ```
 
 
