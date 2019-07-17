@@ -19,7 +19,7 @@ $ sudo apt-get install g++ automake
 ```
 * répondez aux questions
 
-## Optimisations Ubuntu
+## Optimisations pour accélérer Ubuntu 16/18
  
 * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
 * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
