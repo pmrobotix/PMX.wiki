@@ -322,11 +322,11 @@ sudo make install
 ## Emplacement sur la VM hôte
 * compilation SDL2
 
-        /install/SDL/SDL2-2.0.4
+        /install/SDL2-2.0.4
 
 * sources et compilation armadeus (attention 10 Go d'espace libre sont nécessaires)
 
-        /install/armadeus-git/
+        /install/armadeus-7.0/
 
 * fichiers compilés pouvant être uploadé dans la carte Armadeus
 
