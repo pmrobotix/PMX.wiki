@@ -64,6 +64,11 @@ cmake ../..
 make -j 4
 ```
 
+ * or run with cocos (include cmake) : to be added in Eclipse external build command
+```
+/install/cocos2d-x-3.17.2/tools/cocos2d-console/bin/cocos compile -s /home/pmx/git/PMX/SimuCocos3 -p linux
+```
+
 ## Fixes for cocos2d-x.3.17.2
 
  * libglfw3  issue
