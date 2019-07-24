@@ -2,7 +2,7 @@
 ## Découvrez...
 ... l'électronique utilisée dans nos robots, les cartes et les technologies, les cartes shield et autres composants, l'environnement de développement, les techniques utilisées en robotique, l'impression 3D, etc.
 
-[Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
+[GET-STARTED  ==> Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
 
 # Coupe de Robotique 2019 Atom Factory
 
