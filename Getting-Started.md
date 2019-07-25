@@ -35,6 +35,9 @@
 * [Rainbowduino + Matrix led 8x8](http://wiki.seeedstudio.com/Rainbowduino_v3.0/)
 
 ## La détection adverse et les capteurs
+
+[Article par Digikey.fr - Principes fondamentaux de la mesure de distance](https://www.digikey.fr/fr/articles/techzone/2018/nov/fundamentals-distance-measurement-gesture-recognition-tof-sensors) 
+
 * [Le système de détection de l'adversaire par balise laser classe 1](Beacon-Adversary-Sensor-using-a-laser-classe-1)
 * les GP2D2 et GP2Y0E02B
 * les ToF [vl53l0x](https://www.generationrobots.com/fr/402983-capteur-de-distance-tof-adafruit-vl53l0x-30-1000-mm.html)
