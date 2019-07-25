@@ -53,6 +53,7 @@ Description de l'installation de l'environnement de développement pour nos robo
 
 # Les techniques utilisées en robotique
 * [Asservissement](Dev-MotionSystem)
+* [La simulation du robot](Simulation-du-robot)
 * Le "Path Finding" ou comment trouver son chemin
 * L'intelligence artificielle
 * Le recalage en une seule mesure
