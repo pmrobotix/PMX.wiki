@@ -4,7 +4,7 @@
 
 1. a. [Les cartes et technologies](#les-cartes-et-technologies)
 1. b. [Les cartes shield et autres composants](#les-cartes-shield-et-autres-composants)
-1. c. [La détection advers et les capteurs](#la-détection-adverse-et-les-capteurs)
+1. c. [La détection adverse et les capteurs](#la-détection-adverse-et-les-capteurs)
 1. d. [Les leds et les yeux](#les-leds-et-les-yeux)
 
 1. [Environnement de développement](#environnement-de-d%C3%A9veloppement)
