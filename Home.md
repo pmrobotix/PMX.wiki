@@ -4,37 +4,35 @@
 
 [Getting-Started  ==> Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
 
-# Coupe de Robotique 2019 Atom Factory
+# Coupe de Robotique 2020 Sail The World
 
 ## Aire de jeu
-![2019 Atom Factory](http://www.pm-robotix.eu/wp-content/uploads/2018/10/Eurobot2019_Rules_Cup_OFFICIAL_FR_page56_image6-768x495.jpg)
+![2020 Sail The World](https://www.pm-robotix.eu/wp-content/uploads/2019/10/Eurobot2020_playing_area_view.png)
 
 ## Présentation du Thème
-Il y a 150 ans, Dmitri Mendeleïev révolutionnait notre compréhension de la matière et faisait faire un pas de géant à la science en publiant ses travaux sur la classification des éléments. 
+Préparez-vous à prendre le large ! En 2020, les robots partiront voguer à travers le monde. Ils devront maîtriser l’art de la navigation afin d’arriver à bon port.
 
-Grâce à son célèbre tableau, il a supposé l’existence d’atomes inconnus et a donc laissé des cases vides. Quelques nouveaux atomes seulement ont été découverts depuis, validant par la même occasion les travaux de Dmitri Mendeleïev !
-
-Au-delà des éléments connus, il y en a toujours que nous ne connaissons pas. Découvrir des atomes peut être une tâche difficile, et requiert souvent des expériences complexes.
-
-Aujourd’hui, nous avons besoin de l’aide de vos robots pour faire ces expériences !
+Les phares et les balises orienteront vos navires. Planifiez votre voyage et rapportez le récit de vos aventures.
 
 Vos missions seront :
-* Classer les atomes. Comme dans le tableau périodique des éléments, il vous faudra trier les atomes.
-* Peser les atomes. Car souvent les plus rares sont les plus lourds (et parfois les plus précieux...).
-* Créer un nouvel élément. Et pour cela rien ne vaut un bon accélérateur de particules.
-* Faire votre propre expérience. Libre à vous de proposer une expérience de votre création.
-* Prédire les éléments non connus. Tout comme Dmitri Mendeleïev a su prédire la position des éléments inconnus, il vous faudra faire une prédiction. Votre score par exemple !
+* Créer des chenaux pour rétablir la circulation maritime.
+* Relever les manches à air qui ont été balayées par la tempête.
+* Allumer le phare pour que les bateaux égarés puissent rentrer au port en toute sécurité.
+* Arriver à bon port, afin de mettre les robots au mouillage, à l’abri du vent, à la fin de leur voyage.
+* Hisser vos pavillons pour transmettre des messages aux autres navires.
+* Estimer votre performance.
 
 ## Pour en savoir plus...
 
 ### Sur notre site :
-* [Le règlement](http://www.pm-robotix.eu/2019-atom-factory/le-reglement-2019/)
-* [L’aire de jeu (avec quelques détails…)](http://www.pm-robotix.eu/2019-atom-factory/laire-de-jeu-2019/)
-* [L’aire de jeu en 3D !](http://www.pm-robotix.eu/2019-atom-factory/aire-de-jeu-en-3d/)
-* [Les plans !](http://www.pm-robotix.eu/2019-atom-factory/les-plans/)
-* [Le comptage des points](http://www.pm-robotix.eu/2019-atom-factory/le-comptage-des-points/)
+* [Le règlement](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/)
+* [La rentrée de la Robotique](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/la-rentree-de-la-robotique/)
+* [L’aire de jeu](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/laire-de-jeu/)
+* [Les plans](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/les-plans/)
+* [Le calcul des points](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/calcul-des-points/)
+* [News en direct !](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/cdr2020-sail-the-world-news/)
 
 ### Et découvrez en direct !
-* [Tous nos travaux le long de l'année](http://www.pm-robotix.eu/all-news/en-direct-avec-pm-robotix/)
-* [Les travaux de toutes les équipes](http://www.pm-robotix.eu/all-news/)
+* [Tous nos travaux le long de l'année](https://www.pm-robotix.eu/all-news/en-direct-avec-pm-robotix/)
+* [Les travaux de toutes les équipes](https://www.pm-robotix.eu/all-news/en-direct-des-coupes-de-robotique/)
 
