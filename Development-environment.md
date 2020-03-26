@@ -355,7 +355,7 @@ sudo make install
 
 
 Vous pouvez maintenant accéder aux informations plus spécifiques:
-* [Configuration pour Armadeus - compilation du noyau linux](DevEnv-Armadeus-Configuration)
+* [Configuration pour Armadeus](Board-Armadeus-OPOS6UL)
 * [Configuration pour Arduino](DevEnv-Arduino-Configuration)
 * [Configuration pour Lego EV3](DevEnv-EV3-Configuration)
 * [Configuration pour Lego NXT](DevEnv-NXT-Configuration)
