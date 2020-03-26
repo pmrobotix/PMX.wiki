@@ -3,7 +3,7 @@ Voici ce que nous avons choisi comme environnement de développement.
 # Utiliser un environnement virtuel VMWare Player
 
 Nous utilisons actuellement le Player VMWare
-https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/12_0
+https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0
 
 ## installation VMware Tools
 
@@ -11,7 +11,7 @@ https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_works
 ```
 $ sudo apt-get install g++ automake
 ```
-* copier VMwareTools-10.0.6-3595377.tar.gz
+* copier VMwareTools-xxxx.tar.gz
 * dezipper le
 *  executer la commande suivante
 ```
@@ -27,7 +27,7 @@ $ sudo apt-get install g++ automake
 
 # Utiliser un environnement virtuel VirtualBox
 Nous avions utilisé VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
-Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
+Cependant il y a un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
 
 ## Virtualbox tools - VBOXADDITIONS
 * Install g++
@@ -54,7 +54,7 @@ Cependant il ya un bug concernant l'option "Hardware 3D acceleration" qui ne fon
 
 
 # Version Ubuntu utilisée
-*  (new) [Ubuntu 18.04.2 LTS (Bionic Beaver)](http://releases.ubuntu.com/18.04/)
+*  (new) [Ubuntu 18.04.4 LTS ](http://releases.ubuntu.com/18.04/)
 *  (old) Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
 *  (old) Ubuntu-Mate 14.04.2
 
@@ -99,9 +99,12 @@ $ sudo apt-get install nemo
 * TODO Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
 
 ## Java
-* Version Java - jre-8u45-linux-i586
+* Version Java - jre
+[https://computingforgeeks.com/install-oracle-java-openjdk-14-on-ubuntu-debian-linux/]
+
 ```sh
 $ sudo apt-get install default-jre
+
 ```
 ## Eclipse
 * [Eclipse IDE for C/C++ Developers (version Mars)](http://www.eclipse.org/downloads/packages/)
@@ -141,6 +144,10 @@ $ sudo apt-get install default-jre
         /dev/sdb1    /install    ext4    defaults    0      1
 
 #Simulateur - 2D/3D engine
+
+## Qt5
+
+TODO
 
 ## Cocos2d-x
 
