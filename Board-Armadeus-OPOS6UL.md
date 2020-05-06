@@ -23,9 +23,10 @@
 
 ## Raspberry Extension (J3)
 
+TEST
 
-| **Pin iMX ball name** | **Raspberry PI name PinC** | PMX |  **Pin iMX ball name** | **Raspberry PI name PinC** | PMX |
-|:--------------| PMX |:--------|:--------|:--------| PMX |
+| **Pin iMX ball name**|**Raspberry PI name PinC**|PMX|**Pin iMX ball name**|**Raspberry PI name PinC**|PMX|
+|----|---|---|----|---|---|
 | 1 | +3V3 Power | PMX | 2 | +5V Power | PMX |
 | 3 | UART5_RX_DATA GPIO2/SDA1 | PMX | 4|  +5V Power| PMX | 
 | 5 | UART5_TX_DATA GPIO3/SCL1 | PMX | 6 | GND Power| PMX | 
