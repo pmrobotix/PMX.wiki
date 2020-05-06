@@ -13,11 +13,17 @@
 
  * [Wiki Armadeus support](http://www.armadeus.org/wiki/index.php?title=Main_Page)
 
+# Alimentation
+
+**Input voltage: 12Vdc 0.5A max**
+
+![](http://www.armadeus.com/wiki/images/7/7a/DevFull_Power_Supply_Connector.jpg)
+
 # Pinouts PMX 
 TODO
 
 
 # Compilation du noyau linux et Configuration de la carte
-[Voir ici pour la compilation](DevEnv-OPOS6UL-Compilation)
+[Voir ici pour la compilation du noyau linux](DevEnv-OPOS6UL-Compilation)
 
 [Voir ici pour la configuration](DevEnv-OPOS6UL-Configuration)
