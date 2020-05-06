@@ -12,7 +12,11 @@
 
  * [Datasheet](http://www.opossom.com/_downloads/opos6ul_dev/documentation/datasheet_opos6ul_Dev.pdf)
 
-# Config PMX
+# Pinouts PMX 
+TODO
+
+
+# Compilation du noyau linux et Configuration de la carte
 [Voir ici pour la compilation](DevEnv-OPOS6UL-Compilation)
 
 [Voir ici pour la configuration](DevEnv-OPOS6UL-Configuration)
