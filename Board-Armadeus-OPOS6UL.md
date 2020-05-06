@@ -27,9 +27,9 @@ TEST
 
 | **iMX ball pin**|**Raspberry PI pin**| **PMX pin** |**iMX ball pin**|**Raspberry PI pin**|**PMX pin**|
 |----|---|---|----|---|---|
-| 1 | +3V3 Power | I2C1_3V3 | 2 | +5V Power | -|
+| 1 | +3V3 Power | I2C2_3V3 | 2 | +5V Power | -|
 | 3 | UART5_RX_DATA GPIO2/SDA1 | I2C2_SDA (Bus1) | 4|  +5V Power| -| 
-| 5 | UART5_TX_DATA GPIO3/SCL1 | I2C2_SCL (Bus1) | 6 | GND Power| I2C1_GND / UART2_GND | 
+| 5 | UART5_TX_DATA GPIO3/SCL1 | I2C2_SCL (Bus1) | 6 | GND Power| I2C2_GND / UART2_GND | 
 | 7 | GPIO9 GPIO4/GPIO_GCLK | -| 8| UART2_TX_DATA GPIO14/TXD0| UART2_TX / I2C4_SCL (Bus3?) | 
 | 9 | GND Power | -| 10 | UART2_RX_DATA GPIO15/RXD0| UART2_RX / I2C4_SDA (Bus3?)| 
 | 11 | UART3_TX_DATA GPIO17/GPIO_GEN0 | -| 12 | GPIO8 GPIO18/GPIO_GEN1| -| 
@@ -39,7 +39,7 @@ TEST
 | 19 | NAND_DATA05 GPIO10/SPI_MOSI | -| 20 | GND Power| -|
 | 21 | NAND_DATA06 GPIO9/SPI_MISO | -| 22 | NAND_WE_B GPIO25/GPIO_GEN6| -|
 | 23 | NAND_DATA04 GPIO11/SPI_CLK | -| 24 | NAND_DATA07 GPIO8/SPI_CE0_N| -| 
-| 25 | GND Power | I2C0_GND| 26 | NAND_DATA01 GPIO7/SPI_CE1_N| -|
+| 25 | GND Power | I2C1_GND| 26 | NAND_DATA01 GPIO7/SPI_CE1_N| -|
 | 27 | UART4_RX_DATA ID_SD | I2C1_SDA (Bus0)| 28 | UART4_TX_DATA ID_SC| I2C1_SCL (Bus0)| 
 | 29 | TAMPER4 GPIO5 | LED4 | 30 | GND Power| -| 
 | 31 | TAMPER5 GPIO6 | LED3 | 32 | TAMPER0 GPIO12| -| 
