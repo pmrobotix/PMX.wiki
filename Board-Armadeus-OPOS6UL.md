@@ -25,11 +25,11 @@
 
 TEST
 
-| **Pin iMX ball name**|**Raspberry PI name PinC**|PMX|**Pin iMX ball name**|**Raspberry PI name PinC**|PMX|
+| **iMX ball pin**|**Raspberry PI pin**| **PMX pin** |**iMX ball pin**|**Raspberry PI pin**|**PMX pin**|
 |----|---|---|----|---|---|
-| 1 | +3V3 Power | PMX | 2 | +5V Power | PMX |
-| 3 | UART5_RX_DATA GPIO2/SDA1 | PMX | 4|  +5V Power| PMX | 
-| 5 | UART5_TX_DATA GPIO3/SCL1 | PMX | 6 | GND Power| PMX | 
+| 1 | +3V3 Power | I2C1-5V | 2 | +5V Power | PMX |
+| 3 | UART5_RX_DATA GPIO2/SDA1 | I2C1-SDA | 4|  +5V Power| PMX | 
+| 5 | UART5_TX_DATA GPIO3/SCL1 | I2C1-SCL | 6 | GND Power| I2C1-GND | 
 | 7 | GPIO9 GPIO4/GPIO_GCLK | PMX | 8| UART2_TX_DATA GPIO14/TXD0| PMX | 
 | 9 | GND Power | PMX | 10 | UART2_RX_DATA GPIO15/RXD0| PMX | 
 | 11 | UART3_TX_DATA GPIO17/GPIO_GEN0 | PMX | 12 | GPIO8 GPIO18/GPIO_GEN1| PMX | 
