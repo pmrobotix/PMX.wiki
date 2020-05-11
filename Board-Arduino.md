@@ -14,6 +14,21 @@
 
 ## [Arduino Nano](https://store.arduino.cc/arduino-nano)
 
+ * Processor : **ATmega328**, 20 MIPS
+ * The Pinout
+
+![](https://content.arduino.cc/assets/Pinout-NANO_latest.png)
+
+## [Teensy 4.0](https://www.pjrc.com/store/teensy40.html)
+
+ * Processor : **ARM Cortex-M7 processor at 600 MHz**
+ * The Pinout
+
+![](https://cdn.sparkfun.com/assets/9/c/3/c/4/523a1765757b7f5c6e8b4567.png)
+
+ * [installation sous linux](https://www.pjrc.com/teensy/loader_linux.html)
+ * [installation sous windows](https://www.pjrc.com/teensy/loader_win10.html)
+
 
 # Utilisation pour les yeux de nos robots
 
