@@ -21,7 +21,7 @@
 
 # Communication serial
 
- * Drivers Windows 10 [FTDI 2.12.28](http://www.ftdichip.com/)
+ * Drivers Windows 10 et linux [FTDI 2.12.28](http://www.ftdichip.com/)
 
  * Connexion avec [kermit](http://www.armadeus.org/wiki/index.php?title=Kermit)
 
