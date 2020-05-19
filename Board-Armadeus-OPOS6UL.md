@@ -19,6 +19,12 @@
 
 ![](http://www.armadeus.com/wiki/images/7/7a/DevFull_Power_Supply_Connector.jpg)
 
+# Communication serial
+
+ * Drivers Windows 10 [FTDI 2.12.28](http://www.ftdichip.com/)
+
+ * Connexion avec [kermit](http://www.armadeus.org/wiki/index.php?title=Kermit)
+
 # Pinouts PMX 
 
 ## Raspberry Extension (J3)
