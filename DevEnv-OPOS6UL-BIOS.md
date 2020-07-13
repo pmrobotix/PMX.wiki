@@ -43,6 +43,6 @@ BIOS> run update_uboot
  * Installation du fichier '''apf9328-rootfs.jffs2''' compilé avec le kernel [Armadeus:rootfs\_installation](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation#rootfs_installation)
 
 
-
-
+Aller sur la [Configuration linux embarquée](DevEnv-OPOS6UL-Configuration)
+Revenir sur la [Compilation du noyau linux](DevEnv-OPOS6UL-Compilation)
 
