@@ -60,4 +60,6 @@ TEST
 # Compilation du noyau linux et Configuration de la carte
 [Voir ici pour la compilation du noyau linux](DevEnv-OPOS6UL-Compilation)
 
-[Voir ici pour la configuration](DevEnv-OPOS6UL-Configuration)
+[Voir ici pour flasher la carte à partir du BIOS](DevEnv-OPOS6UL-BIOS)
+
+[Voir ici pour la configuration de la debian](DevEnv-OPOS6UL-Configuration)
