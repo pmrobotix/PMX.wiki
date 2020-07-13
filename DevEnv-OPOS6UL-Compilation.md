@@ -175,3 +175,5 @@ $ make linux
 ```
 
  * [Flasher la carte avec le nouveau kernel et rootfs](DevEnv-OPOS6UL-BIOS)
+
+Aller sur la [Configuration linux embarquée](DevEnv-OPOS6UL-Configuration)
