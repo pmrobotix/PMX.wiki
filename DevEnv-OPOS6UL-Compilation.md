@@ -175,6 +175,88 @@ CPU Power Management  --->
     <*>   CPUfreq driver for i.MX CPUs  or  <*> i.MX27 frequency driver
 ```
 
+## Ajouter 4 i2c et 2 ports serie
+
+ * [Definition des pins](https://elixir.bootlin.com/linux/latest/source/arch/arm/boot/dts/imx6ul-pinfunc.h)
+
+ * supprimer le LCD dans le linux-menuconfig
+Location:   
+```                                                                           │  
+  │     -> Device Drivers                                                                    │  
+  │       -> Graphics support     
+[ ] Backlight & LCD device support  ---- 
+[ ] Bootup logo  ----
+```
+
+ * Editer le fichier **imx6ul-opos6uldev.dts
+/install/armadeus-7.0/buildroot/output/build/linux-4.8.10/arch/arm/boot/dts/imx6ul-opos6uldev.dts**
+
+ * Commenter les parties suivantes
+```
+/*
+	lcd_backlight {
+...};
+*/
+```
+```
+/*
+&pwm3 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_pwm3>;
+	status = "okay";
+};
+*/
+```
+```
+/*
+&lcdif {
+...};
+*/
+```
+```
+/*
+	pinctrl_pwm3: pwm3grp {
+		fsl,pins = <
+			MX6UL_PAD_NAND_ALE__PWM3_OUT          0x1b0b0
+		>;
+	};
+*/
+```
+```
+/*
+	pinctrl_lcdif: lcdifgrp {
+		fsl,pins = <
+			MX6UL_PAD_LCD_CLK__LCDIF_CLK	    0x100b1
+			MX6UL_PAD_LCD_ENABLE__LCDIF_ENABLE  0x100b1
+			MX6UL_PAD_LCD_HSYNC__LCDIF_HSYNC    0x100b1
+			MX6UL_PAD_LCD_VSYNC__LCDIF_VSYNC    0x100b1
+			MX6UL_PAD_LCD_DATA00__LCDIF_DATA00  0x100b1
+			MX6UL_PAD_LCD_DATA01__LCDIF_DATA01  0x100b1
+			MX6UL_PAD_LCD_DATA02__LCDIF_DATA02  0x100b1
+			MX6UL_PAD_LCD_DATA03__LCDIF_DATA03  0x100b1
+			MX6UL_PAD_LCD_DATA04__LCDIF_DATA04  0x100b1
+			MX6UL_PAD_LCD_DATA05__LCDIF_DATA05  0x100b1
+			MX6UL_PAD_LCD_DATA06__LCDIF_DATA06  0x100b1
+			MX6UL_PAD_LCD_DATA07__LCDIF_DATA07  0x100b1
+			MX6UL_PAD_LCD_DATA08__LCDIF_DATA08  0x100b1
+			MX6UL_PAD_LCD_DATA09__LCDIF_DATA09  0x100b1
+			MX6UL_PAD_LCD_DATA10__LCDIF_DATA10  0x100b1
+			MX6UL_PAD_LCD_DATA11__LCDIF_DATA11  0x100b1
+			MX6UL_PAD_LCD_DATA12__LCDIF_DATA12  0x100b1
+			MX6UL_PAD_LCD_DATA13__LCDIF_DATA13  0x100b1
+			MX6UL_PAD_LCD_DATA14__LCDIF_DATA14  0x100b1
+			MX6UL_PAD_LCD_DATA15__LCDIF_DATA15  0x100b1
+			MX6UL_PAD_LCD_DATA16__LCDIF_DATA16  0x100b1
+			MX6UL_PAD_LCD_DATA17__LCDIF_DATA17  0x100b1
+		>;
+	};
+*/
+```
+
+* et ajouter ce qui suit
+TODO
+
+
 ## Update i2c bus frequency
 
 * Utiliser le device tree : Les informations à modifier pour les 2 bus i2c (vitesse à 400kHz par defaut) sont dans 
@@ -184,6 +266,9 @@ buildroot/output/build/linux-4.8.10/arch/arm/boot/dts/imx6ul-opos6uldev.dts
 clock_frequency = <400000>;
 ...
 ```
+
+
+
 
 puis
 
