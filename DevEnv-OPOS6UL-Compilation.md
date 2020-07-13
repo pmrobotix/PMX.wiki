@@ -254,8 +254,200 @@ Location:  
 ```
 
 * et ajouter ce qui suit
-TODO
+```
+&i2c3 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_i2c3>;
+	clock_frequency = <400000>;
+	status = "okay";
+};
+&i2c4 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_i2c4>;
+	clock_frequency = <400000>;
+	status = "okay";
+};
+```
+```
+pinctrl_i2c3: i2c3grp {
+		fsl,pins = <
+			MX6UL_PAD_LCD_DATA00__I2C3_SDA	0x4001b8b0
+			MX6UL_PAD_LCD_DATA01__I2C3_SCL	0x4001b8b0
+		>;
+	};
+pinctrl_i2c4: i2c4grp {
+		fsl,pins = <
+			MX6UL_PAD_LCD_DATA02__I2C4_SDA		0x4001b8b0
+			MX6UL_PAD_LCD_DATA03__I2C4_SCL		0x4001b8b0
+		>;
+	};
+```
 
+* Modifier les gpio
+
+```
+pinctrl_gpios: gpiosgrp {
+		fsl,pins = <
+			MX6UL_PAD_GPIO1_IO09__GPIO1_IO09	0x0b0b0
+			MX6UL_PAD_UART3_RX_DATA__GPIO1_IO25	0x0b0b0
+			MX6UL_PAD_UART3_TX_DATA__GPIO1_IO24	0x0b0b0
+			MX6UL_PAD_NAND_RE_B__GPIO4_IO00		0x0b0b0
+			MX6UL_PAD_GPIO1_IO08__GPIO1_IO08	0x0b0b0
+			MX6UL_PAD_UART1_CTS_B__GPIO1_IO18	0x0b0b0
+			MX6UL_PAD_UART1_RTS_B__GPIO1_IO19	0x0b0b0
+			MX6UL_PAD_NAND_WE_B__GPIO4_IO01		0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER0__GPIO5_IO00	0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER2__GPIO5_IO02	0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER3__GPIO5_IO03	0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER4__GPIO5_IO04	0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER5__GPIO5_IO05	0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER6__GPIO5_IO06	0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER7__GPIO5_IO07	0x0b0b0
+			MX6UL_PAD_SNVS_TAMPER8__GPIO5_IO08	0x0b0b0
+			MX6UL_PAD_LCD_DATA04__GPIO3_IO09  0x0b0b0
+			MX6UL_PAD_LCD_DATA05__GPIO3_IO10  0x0b0b0
+			MX6UL_PAD_LCD_DATA06__GPIO3_IO11  0x0b0b0
+			MX6UL_PAD_LCD_DATA07__GPIO3_IO12  0x0b0b0
+			MX6UL_PAD_LCD_DATA08__GPIO3_IO13  0x0b0b0
+			MX6UL_PAD_LCD_DATA09__GPIO3_IO14  0x0b0b0
+			MX6UL_PAD_LCD_DATA10__GPIO3_IO15  0x0b0b0
+			MX6UL_PAD_LCD_DATA11__GPIO3_IO16  0x0b0b0
+			MX6UL_PAD_LCD_DATA12__GPIO3_IO17  0x0b0b0
+			MX6UL_PAD_LCD_DATA13__GPIO3_IO18  0x0b0b0
+			MX6UL_PAD_LCD_DATA14__GPIO3_IO19  0x0b0b0
+			MX6UL_PAD_LCD_DATA15__GPIO3_IO20  0x0b0b0
+			MX6UL_PAD_LCD_DATA16__GPIO3_IO21  0x0b0b0
+			MX6UL_PAD_LCD_DATA17__GPIO3_IO22  0x0b0b0
+			MX6UL_PAD_LCD_CLK__GPIO3_IO00	  0x0b0b0
+			MX6UL_PAD_LCD_ENABLE__GPIO3_IO01  0x0b0b0
+			MX6UL_PAD_LCD_HSYNC__GPIO3_IO02   0x0b0b0
+			MX6UL_PAD_LCD_VSYNC__GPIO3_IO03	  0x0b0b0
+		>;
+	};
+```
+
+* Editer le fichier **/install/armadeus-7.0/buildroot/output/build/uboot-ed432e132cf358593dd3aca5abc2024adf2d9288/arch/arm/dts/imx6ul-opos6uldev.dts**
+
+* Mettre en commentaire
+```
+/*
+	backlight {
+		compatible = "pwm-backlight";
+		pwms = <&pwm3 0 191000>;
+		brightness-levels = <0 4 8 16 32 64 128 255>;
+		default-brightness-level = <7>;
+		power-supply = <&reg_5v>;
+		status = "okay";
+	};
+*/
+```
+```
+/*
+&lcdif {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_lcdif>;
+	display = <&display0>;
+	lcd-supply = <&reg_3v3>;
+	status = "okay";
+
+	display0: display0 {
+		bits-per-pixel = <32>;
+		bus-width = <18>;
+
+		display-timings {
+			timing0: timing0 {
+				clock-frequency = <33000033>;
+				hactive = <800>;
+				vactive = <480>;
+				hback-porch = <96>;
+				hfront-porch = <96>;
+				vback-porch = <20>;
+				vfront-porch = <21>;
+				hsync-len = <64>;
+				vsync-len = <4>;
+				de-active = <1>;
+				pixelclk-active = <0>;
+			};
+		};
+	};
+};
+
+&pwm3 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_pwm3>;
+	status = "okay";
+};
+*/
+```
+```
+/*
+	pinctrl_lcdif: lcdifgrp {
+		fsl,pins = <
+			MX6UL_PAD_LCD_CLK__LCDIF_CLK	    0x100b1
+			MX6UL_PAD_LCD_ENABLE__LCDIF_ENABLE  0x100b1
+			MX6UL_PAD_LCD_HSYNC__LCDIF_HSYNC    0x100b1
+			MX6UL_PAD_LCD_VSYNC__LCDIF_VSYNC    0x100b1
+			MX6UL_PAD_LCD_DATA00__LCDIF_DATA00  0x100b1
+			MX6UL_PAD_LCD_DATA01__LCDIF_DATA01  0x100b1
+			MX6UL_PAD_LCD_DATA02__LCDIF_DATA02  0x100b1
+			MX6UL_PAD_LCD_DATA03__LCDIF_DATA03  0x100b1
+			MX6UL_PAD_LCD_DATA04__LCDIF_DATA04  0x100b1
+			MX6UL_PAD_LCD_DATA05__LCDIF_DATA05  0x100b1
+			MX6UL_PAD_LCD_DATA06__LCDIF_DATA06  0x100b1
+			MX6UL_PAD_LCD_DATA07__LCDIF_DATA07  0x100b1
+			MX6UL_PAD_LCD_DATA08__LCDIF_DATA08  0x100b1
+			MX6UL_PAD_LCD_DATA09__LCDIF_DATA09  0x100b1
+			MX6UL_PAD_LCD_DATA10__LCDIF_DATA10  0x100b1
+			MX6UL_PAD_LCD_DATA11__LCDIF_DATA11  0x100b1
+			MX6UL_PAD_LCD_DATA12__LCDIF_DATA12  0x100b1
+			MX6UL_PAD_LCD_DATA13__LCDIF_DATA13  0x100b1
+			MX6UL_PAD_LCD_DATA14__LCDIF_DATA14  0x100b1
+			MX6UL_PAD_LCD_DATA15__LCDIF_DATA15  0x100b1
+			MX6UL_PAD_LCD_DATA16__LCDIF_DATA16  0x100b1
+			MX6UL_PAD_LCD_DATA17__LCDIF_DATA17  0x100b1
+		>;
+	};
+*/
+```
+```
+/*
+	pinctrl_pwm3: pwm3grp {
+		fsl,pins = <
+			MX6UL_PAD_NAND_ALE__PWM3_OUT		0x1b0b0
+		>;
+	};
+*/
+```
+
+ * Puis ajouter
+```
+&i2c3 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_i2c3>;
+	clock_frequency = <400000>;
+	status = "okay";
+};
+&i2c4 {
+	pinctrl-names = "default";
+	pinctrl-0 = <&pinctrl_i2c4>;
+	clock_frequency = <400000>;
+	status = "okay";
+};
+```
+```
+pinctrl_i2c3: i2c3grp {
+		fsl,pins = <
+			MX6UL_PAD_LCD_DATA00__I2C3_SDA	0x4001b8b0
+			MX6UL_PAD_LCD_DATA01__I2C3_SCL	0x4001b8b0
+		>;
+	};
+pinctrl_i2c4: i2c4grp {
+		fsl,pins = <
+			MX6UL_PAD_LCD_DATA02__I2C4_SDA	0x4001b8b0
+			MX6UL_PAD_LCD_DATA03__I2C4_SCL	0x4001b8b0
+		>;
+	};
+```
 
 ## Update i2c bus frequency
 
