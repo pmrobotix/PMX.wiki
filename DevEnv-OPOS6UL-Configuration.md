@@ -1,4 +1,8 @@
 
+# add a password
+```
+passwd
+```
 
 # Network eth0
 ```
@@ -9,7 +13,33 @@ udhcpc
 # Network Wifi 5Ghz
 TODO
 
-# Network wifi 2.4 GHz
+
+
+# eMMC
+http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
+
+ * By default, when flashed from U-Boot, rootfs and boot are only occupying the size of the .ext4 images used during flashing. If you want to increase the rootfs/boot size to all available free space then, after Linux has booted, use the following commands:
+```
+# resize2fs /dev/mmcblk0p2        # for Rootfs
+```
+
+# data partition
+ * ext4
+```
+$ mkdir /media/data/
+$ mount  /dev/mmcblk0p3 /media/data/
+```
+ * f2fs 
+TODO
+
+
+
+# Start PMX Config
+
+```
+ ln  /root/S90opos6ulstart.sh  /etc/init.d/S90opos6ulstart
+```
+# Network wifi 2.4 GHz (plus utilisé)
 http://www.armadeus.org/wiki/index.php?title=OPOS6UL#Workaround
 http://www.armadeus.org/wiki/index.php?title=WiFi
 http://www.armadeus.org/wiki/index.php?title=WPA_supplicant
@@ -58,29 +88,5 @@ dhclient wlan0
 ifconfig
 ```
 
-# eMMC
-http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
-
- * By default, when flashed from U-Boot, rootfs and boot are only occupying the size of the .ext4 images used during flashing. If you want to increase the rootfs/boot size to all available free space then, after Linux has booted, use the following commands:
-```
-# resize2fs /dev/mmcblk0p2        # for Rootfs
-```
-
-# data partition
- * ext4
-```
-$ mkdir /media/data/
-$ mount  /dev/mmcblk0p3 /media/data/
-```
- * f2fs 
-TODO
-
-
-
-# Start PMX Config
-
-```
- ln  /root/S90opos6ulstart.sh  /etc/init.d/S90opos6ulstart
-```
 
 Revenir sur la [Compilation](DevEnv-OPOS6UL-Compilation)
