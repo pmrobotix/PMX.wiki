@@ -189,10 +189,8 @@ puis
 
 ```
 $ make linux
+$ make
 ```
-
-* Ensuite recopier buildroot/output/images/imx6ul-opos6uldev.dtb dans le rep /boot de la carte opos6ul
-
 
 
 ## FLASHER LA CARTE OPOSUL
