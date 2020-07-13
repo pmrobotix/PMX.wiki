@@ -58,14 +58,12 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 ## OPOS6UL dev Connector (J21)
 
 
-| **iMX ball pin**|**Raspberry PI pin**| **PMX pin** |**iMX ball pin**|**Raspberry PI pin**|**PMX pin**|
+|Pin |Description |Type |Pin |Description |Type|
 |----|---|---|----|---|---|
-| 1 | +3V3 Power | I2C2_3V3 | 2 | +5V Power | -|
+|1 |DOTCLK |Output 3.3V |2 |3.3V |Power|
+|3 |Not connected | |4 |5V |Power|
+|5 |Not connected | |6 |GPIO4_10 |Output 3.3V|
 
-Pin Description Type Pin Description Type
-1 DOTCLK Output 3.3V 2 3.3V Power
-3 Not connected 4 5V Power
-5 Not connected 6 GPIO4_10 Output 3.3V
 7 Not connected 8 LCD_ENABLE Output 3.3V
 9 Not connected 10 LCD_HSYNC Output 3.3V
 11 GND Power 12 LCD_VSYNC Output 3.3V
