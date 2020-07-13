@@ -108,6 +108,24 @@ Target packages
  [*] f2fs-tools
 ```
 
+## f2fs reconnu par le systeme
+
+```
+make linux-menuconfig
+```
+
+```
+-> Filesystem
+  │ │    <M> F2FS filesystem support                                             │ │  
+  │ │    [*]   F2FS Status Information (NEW)                                     │ │  
+  │ │    [*]   F2FS extended attributes (NEW)                                    │ │  
+  │ │    [*]     F2FS Access Control Lists (NEW)                                 │ │  
+  │ │    [ ]     F2FS Security Labels (NEW)                                      │ │  
+  │ │    [*]   F2FS consistency checking feature                                 │ │  
+  │ │    [ ]   F2FS Encryption (NEW)                                             │ │  
+  │ │    [ ]   F2FS fault injection facility (NEW)   
+```
+
 ## Activer GpioLED et LED flash (like a heartbeat)
 ```
 $ make linux-menuconfig
