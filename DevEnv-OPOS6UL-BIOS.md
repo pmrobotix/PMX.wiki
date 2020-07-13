@@ -44,5 +44,6 @@ BIOS> run update_uboot
 
 
 Aller sur la [Configuration linux embarquée](DevEnv-OPOS6UL-Configuration)
+
 Revenir sur la [Compilation du noyau linux](DevEnv-OPOS6UL-Compilation)
 
