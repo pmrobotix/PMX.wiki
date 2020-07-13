@@ -27,9 +27,8 @@
 
 # Pinouts PMX 
 
-## Raspberry Extension (J3)
+## Raspberry Pi Extension (J3) compatible connector
 
-TEST
 
 | **iMX ball pin**|**Raspberry PI pin**| **PMX pin** |**iMX ball pin**|**Raspberry PI pin**|**PMX pin**|
 |----|---|---|----|---|---|
@@ -54,6 +53,14 @@ TEST
 | 37 | TAMPER8 GPIO26 | LED0 | 38 | TAMPER2 GPIO20| LED6 | 
 | 39 | GND Power | LED-GND | 40 | TAMPER3 GPIO21| LED7 | 
 
+
+## Raspberry Pi Extension (J3) compatible connector
+
+See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OPOS6ULDev#Connectors)
+
+| **iMX ball pin**|**Raspberry PI pin**| **PMX pin** |**iMX ball pin**|**Raspberry PI pin**|**PMX pin**|
+|----|---|---|----|---|---|
+| 1 | +3V3 Power | I2C2_3V3 | 2 | +5V Power | -|
 
 
 
