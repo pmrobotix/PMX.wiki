@@ -62,7 +62,7 @@ $ make opos6ul_defconfig
 
 # Notre configuration pour la compilation PMX
 
-## RT_PREEMPT / Xenomai
+## RT_PREEMPT
 
 ```
 $ make opos6ul-preempt-rt_defconfig
@@ -70,8 +70,13 @@ $ make opos6ul-preempt-rt_defconfig
 
 [http://www.armadeus.org/wiki/index.php?title=Preempt-rt](http://www.armadeus.org/wiki/index.php?title=Preempt-rt)
 
-NB : [http://www.armadeus.org/wiki/index.php?title=Xenomai](http://www.armadeus.org/wiki/index.php?title=Xenomai)
+Précédement, nous avions testé avec xenomai : [http://www.armadeus.org/wiki/index.php?title=Xenomai](http://www.armadeus.org/wiki/index.php?title=Xenomai)
 
+# Configuration du menuconfig
+
+```
+$ make menuconfig
+```
 
 ## Add the Wifi tools
 
@@ -108,11 +113,19 @@ Target packages
  [*] f2fs-tools
 ```
 
-## f2fs reconnu par le systeme
+```
+$ make 
+```
+
+# Configuration specifique linux-menuconfig
 
 ```
-make linux-menuconfig
+$ make linux-menuconfig
 ```
+
+## f2fs reconnu par le systeme
+
+
 
 ```
 -> Filesystem
@@ -127,9 +140,7 @@ make linux-menuconfig
 ```
 
 ## Activer GpioLED et LED flash (like a heartbeat)
-```
-$ make linux-menuconfig
-```
+
 http://www.armadeus.org/wiki/index.php?title=GPIO_LEDS
 ```
 Device Drivers  --->
@@ -148,9 +159,7 @@ Device Drivers  --->
 
 ## set CPU
 http://www.armadeus.org/wiki/index.php?title=Linux_Dynamic_Frequency_Scaling
-```
-$ make linux-menuconfig
-```
+
 ```
 CPU Power Management  --->
     [*] CPU Frequency scaling
@@ -166,8 +175,6 @@ CPU Power Management  --->
     <*>   CPUfreq driver for i.MX CPUs  or  <*> i.MX27 frequency driver
 ```
 
-
-
 ## Update i2c bus frequency
 
 * Utiliser le device tree : Les informations à modifier pour les 2 bus i2c (vitesse à 400kHz par defaut) sont dans 
@@ -177,6 +184,9 @@ buildroot/output/build/linux-4.8.10/arch/arm/boot/dts/imx6ul-opos6uldev.dts
 clock_frequency = <400000>;
 ...
 ```
+
+puis
+
 ```
 $ make linux
 ```
