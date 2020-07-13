@@ -90,4 +90,5 @@ ifconfig
 
 
 Revenir sur la [Compilation](DevEnv-OPOS6UL-Compilation)
-REvenir sur le [flash du kernel] (DevEnv-OPOS6UL-BIOS)
+
+Revenir sur le [flash du kernel](DevEnv-OPOS6UL-BIOS)
