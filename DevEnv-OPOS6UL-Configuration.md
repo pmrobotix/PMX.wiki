@@ -6,8 +6,9 @@ passwd
 
 # Network eth0
 ```
+echo set eth0 network
 ifconfig eth0 up
-udhcpc 
+udhcpc -n 
 ```
 
 
@@ -54,8 +55,36 @@ $ mount  /dev/mmcblk0p3 /media/data/
 
 
 # Network Wifi 5Ghz
-TODO
+```
+echo activate rtl8812au WIFI module
+modprobe rtl8812au
+echo set WIFI conf
+iwconfig
+ifconfig wlan0 up
+#lister les reseaux disponible
+#iwlist wlan0 s 
+wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant.conf -B
+echo "nameserver 127.0.0.1" > /etc/resolv.conf
+#dhcp
+#dhclient wlan0
+#wifi 5g PMX                
+ifconfig wlan0 192.168.3.104 netmask 255.255.255.0 up
+echo ifconfig
+ifconfig
+```
 
+# Test I2C
+```
+echo check I2c address
+#I2C UART4
+i2cdetect -y -a 0
+#I2C UART5
+i2cdetect -y -a 1
+
+i2cdetect -y -a 2
+
+i2cdetect -y -a 3
+```
 
 # Network wifi 2.4 GHz (deprecated / n'est plus utilisé en 2020)
 http://www.armadeus.org/wiki/index.php?title=OPOS6UL#Workaround
