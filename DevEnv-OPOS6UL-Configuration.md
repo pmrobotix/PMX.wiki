@@ -23,15 +23,32 @@ http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
 # resize2fs /dev/mmcblk0p2        # for Rootfs
 ```
 
-# data partition
- * ext4
+# data partition en ext4
 ```
 $ mkdir /media/data/
 $ mount  /dev/mmcblk0p3 /media/data/
 ```
- * f2fs 
-TODO
 
+# data partition en f2fs 
+
+* [https://www.funtoo.org/F2FS_Install_Guide](https://www.funtoo.org/F2FS_Install_Guide)
+* commenter la ligne dans /etc/fstab
+```
+#/dev/mmcblk0p3 /home           ext4    defaults        0       0
+```
+* formater /dev/mmcblk0p3 en f2fs
+```
+mkfs.f2fs /dev/mmcblk0p3
+```
+* Monter manuellement la partition
+```
+mkdir /root/pmx
+mount -t f2fs /dev/mmcblk0p3 /root/pmx
+```
+* Ajouter la ligne suivante
+```
+/dev/mmcblk0p3   /root/pmx   f2fs    rw,acl,active_logs=6,background_gc=on,user$
+```
 
 
 # Start PMX Config
