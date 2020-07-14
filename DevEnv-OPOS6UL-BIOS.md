@@ -45,7 +45,7 @@ BIOS> run update_uboot
 ## Update all
 
 ```
-BIOS> run update_uboot
+BIOS> run update_all
 ```
 
  * Update APF9328 kernel : Installation du fichier '''apf9328-linux.bin''', voir [Armadeus:Target\_Software\_Installation](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation)
