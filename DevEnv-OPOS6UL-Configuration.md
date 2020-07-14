@@ -49,10 +49,21 @@ $ mount  /dev/mmcblk0p3 /media/data/
 
 # Start PMX Config
 
+* Copier le fichier d'init pmx
 ```
- ln  /root/S90opos6ulstart.sh  /etc/init.d/S90opos6ulstart
+scp git/PMX/sh/S90opos6ulstart.sh   root@192.168.3.104:/root/.
 ```
-
+* Créer un lien virtuel pour chaque demarrage
+```
+ln -s /root/S90opos6ulstart.sh /etc/init.d/.
+```
+* Lancer l'executable du robot
+```
+cd /root/pmx
+/root/pmx/Bot_ArmadeusOPOS6UL_ARM m &
+#Avec log
+#/root/pmx/Bot_ArmadeusOPOS6UL_ARM m > log.txt &
+```
 
 # Network Wifi 5Ghz
 * editer le fichier /etc/wpa_supplicant.conf
