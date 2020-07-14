@@ -66,8 +66,8 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 |7 |Not connected | | 8 |LCD_ENABLE |Output 3.3V|
 |9 |Not connected | | 10 |LCD_HSYNC |Output 3.3V|
 |11 |GND |Power | 12 |LCD_VSYNC |Output 3.3V|
-|13 |LCD_D1 |I2C3_SCL |14 |GND |Power|
-|15 |LCD_D3 |I2C4_SCL  |16 |LCD_D2 |I2C4_SDA|
+|13 |LCD_D1 |I2C3_SCL (Bus2) |14 |GND |Power|
+|15 |LCD_D3 |I2C4_SCL (Bus3) |16 |LCD_D2 |I2C4_SDA (Bus3)|
 |17 |LCD_D5 |Output 3.3V |18 |LCD_D4 |Output 3.3V|
 |19 |LCD_D7 |Output 3.3V |20 |LCD_D6 |Output 3.3V|
 |21 |LCD_D9 |Output 3.3V |22 |LCD_D8 |Output 3.3V|
@@ -75,7 +75,7 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 |25 |LCD_D14 |Output 3.3V |26 |LCD_D13 |Output 3.3V|
 |27 |LCD_16 |Output 3.3V |28 |LCD_D15 |Output 3.3V|
 |29 |LCD_D17 |Output 3.3V |30 |GND |Power|
-|31 |LCD_D0| I2C3_SDA |32 |LCD_D12 |Output 3.3V
+|31 |LCD_D0| I2C3_SDA (Bus2) |32 |LCD_D12 |Output 3.3V
 |33 |GND |Power |34 |GND |Power
 |35 |NC | | 36 |NC| | |
 |37 |Touch X+ |Analog |38 |Touch Y+ |Analog|
