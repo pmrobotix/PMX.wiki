@@ -38,7 +38,7 @@ mount -t f2fs /dev/mmcblk0p3 /root/pmx
 ```
 * Ajouter la ligne suivante
 ```
-/dev/mmcblk0p3   /root/pmx   f2fs    rw,acl,active_logs=6,background_gc=on,user$
+/dev/mmcblk0p3   /root/pmx   f2fs    rw,acl,active_logs=6,background_gc=on,user_xattr           0 1
 ```
 
 # ou data partition en ext4
