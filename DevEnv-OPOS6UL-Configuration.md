@@ -64,6 +64,7 @@ ifconfig wlan0 up
 #lister les reseaux disponible
 #iwlist wlan0 s 
 wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant.conf -B
+#pour eviter une connexion à internet.. les DNS sont ajoutés après l'activation du wifi...
 echo "nameserver 127.0.0.1" > /etc/resolv.conf
 #dhcp
 #dhclient wlan0
@@ -73,7 +74,7 @@ echo ifconfig
 ifconfig
 ```
 
-# Test I2C
+# i2c
 ```
 echo check I2c address
 #I2C UART4
@@ -84,6 +85,20 @@ i2cdetect -y -a 1
 i2cdetect -y -a 2
 
 i2cdetect -y -a 3
+```
+
+# spi
+```
+# modprobe spidev
+# ls /dev/spidev*
+```
+
+
+# Change info processor to performance
+```
+echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_cur_freq
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq
 ```
 
 # Network wifi 2.4 GHz (deprecated / n'est plus utilisé en 2020)
