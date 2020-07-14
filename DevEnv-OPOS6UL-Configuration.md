@@ -10,10 +10,6 @@ ifconfig eth0 up
 udhcpc 
 ```
 
-# Network Wifi 5Ghz
-TODO
-
-
 
 # eMMC
 http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
@@ -21,12 +17,6 @@ http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
  * By default, when flashed from U-Boot, rootfs and boot are only occupying the size of the .ext4 images used during flashing. If you want to increase the rootfs/boot size to all available free space then, after Linux has booted, use the following commands:
 ```
 # resize2fs /dev/mmcblk0p2        # for Rootfs
-```
-
-# data partition en ext4
-```
-$ mkdir /media/data/
-$ mount  /dev/mmcblk0p3 /media/data/
 ```
 
 # data partition en f2fs 
@@ -50,13 +40,24 @@ mount -t f2fs /dev/mmcblk0p3 /root/pmx
 /dev/mmcblk0p3   /root/pmx   f2fs    rw,acl,active_logs=6,background_gc=on,user$
 ```
 
+# ou data partition en ext4
+```
+$ mkdir /media/data/
+$ mount  /dev/mmcblk0p3 /media/data/
+```
 
 # Start PMX Config
 
 ```
  ln  /root/S90opos6ulstart.sh  /etc/init.d/S90opos6ulstart
 ```
-# Network wifi 2.4 GHz (plus utilisé)
+
+
+# Network Wifi 5Ghz
+TODO
+
+
+# Network wifi 2.4 GHz (deprecated / n'est plus utilisé en 2020)
 http://www.armadeus.org/wiki/index.php?title=OPOS6UL#Workaround
 http://www.armadeus.org/wiki/index.php?title=WiFi
 http://www.armadeus.org/wiki/index.php?title=WPA_supplicant
