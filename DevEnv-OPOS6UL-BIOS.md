@@ -4,7 +4,7 @@
  * Pour modifier les paramètres du bios : [Armadeus:Configure\_U-Boot](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation#Configure_U-Boot)
 
 
-## use the network
+## use the network (CABLE RJ45 is mandatory)
 ```
 BIOS> dhcp
 ```
@@ -21,6 +21,18 @@ setenv "bootcmd run unlock_regs; run jffsboot"
 saveenv 
 ```
 
+or
+
+```
+BIOS> 
+setenv ipaddr 192.168.0.90
+setenv netmask 255.255.255.0
+setenv serverip 192.168.0.116
+setenv gatewayip 192.168.0.253
+setenv bootdelay 3
+setenv "bootcmd run unlock_regs; run jffsboot"
+saveenv 
+```
 
 ## Update U-Boot
 
