@@ -60,7 +60,7 @@ ln -s /root/S90opos6ulstart.sh /etc/init.d/.
 * Lancer l'executable du robot
 ```
 cd /root/pmx
-/root/pmx/Bot_ArmadeusOPOS6UL_ARM m &
+/root/pmx/Bot_ArmadeusOPOS6UL_ARM m
 #Avec log
 #/root/pmx/Bot_ArmadeusOPOS6UL_ARM m > log.txt &
 ```
