@@ -10,6 +10,19 @@ BIOS> dhcp
 ```
 
 ## Configuration :
+
+
+```
+BIOS> 
+setenv ipaddr 192.168.0.120
+setenv netmask 255.255.255.0
+setenv serverip 192.168.0.116
+setenv gatewayip 192.168.0.253
+setenv bootdelay 3
+saveenv 
+```
+
+(Deprecated for APF9328
 ```
 BIOS> 
 setenv ipaddr 192.168.2.204
@@ -17,23 +30,10 @@ setenv netmask 255.255.255.0
 setenv serverip 192.168.0.220
 setenv gatewayip 192.168.2.253
 setenv bootdelay 5
-setenv "bootcmd run unlock_regs; run jffsboot"
+setenv bootcmd "run unlock_regs; run jffsboot"
 saveenv 
 ```
-
-or
-
-```
-BIOS> 
-setenv ipaddr 192.168.0.90
-setenv netmask 255.255.255.0
-setenv serverip 192.168.0.116
-setenv gatewayip 192.168.0.253
-setenv bootdelay 3
-setenv "bootcmd run unlock_regs; run jffsboot"
-saveenv 
-```
-
+)
 ## Update U-Boot
 
  * Update APF9328 u-boot : Installation du fichier '''apf9328-u-boot.bin''' [Armadeus:U-Boot\_installation](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation#Update_U-Boot)
