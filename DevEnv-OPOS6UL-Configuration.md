@@ -55,6 +55,15 @@ $ mount  /dev/mmcblk0p3 /media/data/
 
 
 # Network Wifi 5Ghz
+* editer le fichier /etc/wpa_supplicant.conf
+```
+network={
+        ssid="votre-ssid"       
+        #psk="votre-mot-de-passe"
+}
+```
+
+* les commandes au démarrage
 ```
 echo activate rtl8812au WIFI module
 modprobe rtl8812au
