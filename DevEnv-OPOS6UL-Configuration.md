@@ -59,7 +59,7 @@ $ mount  /dev/mmcblk0p3 /media/data/
 ```
 network={
         ssid="votre-ssid"       
-        #psk="votre-mot-de-passe"
+        psk="votre-mot-de-passe"
 }
 ```
 
