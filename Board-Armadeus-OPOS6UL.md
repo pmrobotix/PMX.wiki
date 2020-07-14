@@ -36,8 +36,8 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 | 1 | +3V3 Power | I2C2_3V3 | 2 | +5V Power | -|
 | 3 | UART5_RX_DATA GPIO2/SDA1 | I2C2_SDA (Bus1) | 4|  +5V Power| -| 
 | 5 | UART5_TX_DATA GPIO3/SCL1 | I2C2_SCL (Bus1) | 6 | GND Power| I2C2_GND / UART2_GND | 
-| 7 | GPIO9 GPIO4/GPIO_GCLK | -| 8| UART2_TX_DATA GPIO14/TXD0| UART2_TX / I2C4_SCL (Bus3?) /dev/ttymxc1 | 
-| 9 | GND Power | UART3_GND | 10 | UART2_RX_DATA GPIO15/RXD0| UART2_RX / I2C4_SDA (Bus3?) /dev/ttymxc1 | 
+| 7 | GPIO9 GPIO4/GPIO_GCLK | -| 8| UART2_TX_DATA GPIO14/TXD0| UART2_TX /dev/ttymxc1 | 
+| 9 | GND Power | UART3_GND | 10 | UART2_RX_DATA GPIO15/RXD0| UART2_RX /dev/ttymxc1 | 
 | 11 | UART3_TX_DATA GPIO17/GPIO_GEN0 | UART3_TX | 12 | GPIO8 GPIO18/GPIO_GEN1| -| 
 | 13 | UART3_RX_DATA GPIO27/GPIO_GEN2 | UART3_RX | 14 | GND Power| UART1_GND |
 | 15 | NAND_RE_B GPIO22/GPIO_GEN3 | -| 16 | UART1_CTS_B GPIO23/GPIO_GEN4| UART1 | 
@@ -66,8 +66,8 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 |7 |Not connected | | 8 |LCD_ENABLE |Output 3.3V|
 |9 |Not connected | | 10 |LCD_HSYNC |Output 3.3V|
 |11 |GND |Power | 12 |LCD_VSYNC |Output 3.3V|
-|13 |LCD_D1 |Output 3.3V |14 |GND |Power|
-|15 |LCD_D3 |Output 3.3V |16 |LCD_D2 |Output 3.3V|
+|13 |LCD_D1 |I2C3_SCL |14 |GND |Power|
+|15 |LCD_D3 |I2C4_SCL  |16 |LCD_D2 |I2C4_SDA|
 |17 |LCD_D5 |Output 3.3V |18 |LCD_D4 |Output 3.3V|
 |19 |LCD_D7 |Output 3.3V |20 |LCD_D6 |Output 3.3V|
 |21 |LCD_D9 |Output 3.3V |22 |LCD_D8 |Output 3.3V|
@@ -75,7 +75,7 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 |25 |LCD_D14 |Output 3.3V |26 |LCD_D13 |Output 3.3V|
 |27 |LCD_16 |Output 3.3V |28 |LCD_D15 |Output 3.3V|
 |29 |LCD_D17 |Output 3.3V |30 |GND |Power|
-|31 |LCD_D0| Output 3.3V |32 |LCD_D12 |Output 3.3V
+|31 |LCD_D0| I2C3_SDA |32 |LCD_D12 |Output 3.3V
 |33 |GND |Power |34 |GND |Power
 |35 |NC | | 36 |NC| | |
 |37 |Touch X+ |Analog |38 |Touch Y+ |Analog|
