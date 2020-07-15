@@ -60,26 +60,26 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 
 |Pin |Description |Type |Pin |Description |Type|
 |----|---|---|----|---|---|
-|1 |DOTCLK |Output 3.3V |2 |3.3V |Power|
+|1 |DOTCLK |GPIO3_IO00 |2 |3.3V |Power|
 |3 |Not connected | | 4 |5V |Power|
 |5 |Not connected | | 6 |GPIO4_10 |Output 3.3V|
-|7 |Not connected | | 8 |LCD_ENABLE |Output 3.3V|
-|9 |Not connected | | 10 |LCD_HSYNC |Output 3.3V|
-|11 |GND |Power | 12 |LCD_VSYNC |Output 3.3V|
-|13 |LCD_D1 |I2C3_SCL (Bus2) |14 |GND |Power|
-|15 |LCD_D3 |I2C4_SCL (Bus3) |16 |LCD_D2 |I2C4_SDA (Bus3)|
-|17 |LCD_D5 |Output 3.3V |18 |LCD_D4 |Output 3.3V|
-|19 |LCD_D7 |Output 3.3V |20 |LCD_D6 |Output 3.3V|
-|21 |LCD_D9 |Output 3.3V |22 |LCD_D8 |Output 3.3V|
-|23 |LCD_D11 |Output 3.3V |24 |LCD_D10 |Output 3.3V|
-|25 |LCD_D14 |Output 3.3V |26 |LCD_D13 |Output 3.3V|
-|27 |LCD_16 |Output 3.3V |28 |LCD_D15 |Output 3.3V|
-|29 |LCD_D17 |Output 3.3V |30 |GND |Power|
-|31 |LCD_D0| I2C3_SDA (Bus2) |32 |LCD_D12 |Output 3.3V
+|7 |Not connected | | 8 |LCD_ENABLE |GPIO3_IO01|
+|9 |Not connected | | 10 |LCD_HSYNC |GPIO3_IO02|
+|11 |GND |Power | 12 |LCD_VSYNC |GPIO3_IO03|
+|13 |LCD_D1 |I2C3_SCL (Bus2) GPIO3_IO06 |14 |GND |Power|
+|15 |LCD_D3 |I2C4_SCL (Bus3) GPIO3_IO08 |16 |LCD_D2 |I2C4_SDA (Bus3) GPIO3_IO07|
+|17 |LCD_D5 |GPIO3_IO10 |18 |LCD_D4 |GPIO3_IO09|
+|19 |LCD_D7 |GPIO3_IO12 |20 |LCD_D6 |GPIO3_IO11|
+|21 |LCD_D9 |GPIO3_IO14 |22 |LCD_D8 |GPIO3_IO13|
+|23 |LCD_D11 |GPIO3_IO16 |24 |LCD_D10 |GPIO3_IO15 |
+|25 |LCD_D14 |GPIO3_IO19 |26 |LCD_D13 |GPIO3_IO18 |
+|27 |LCD_D16 |GPIO3_IO21 |28 |LCD_D15 |GPIO3_IO20 |
+|29 |LCD_D17 |GPIO3_IO22 |30 |GND |Power|
+|31 |LCD_D0| I2C3_SDA (Bus2) GPIO3_IO05 |32 |LCD_D12 |GPIO3_IO17 |
 |33 |GND |Power |34 |GND |Power
 |35 |NC | | 36 |NC| | |
-|37 |Touch X+ |Analog |38 |Touch Y+ |Analog|
-|39 |Touch X- |Analog |40 |Touch Y- |Analog|
+|37 |Touch X+ |Analog ADC4 |38 |Touch Y+ |Analog ADC2|
+|39 |Touch X- |Analog ADC3 |40 |Touch Y- |Analog ADC1|
 
 # Compilation du noyau linux et Configuration de la carte
 [Voir ici pour la compilation du noyau linux](DevEnv-OPOS6UL-Compilation)
