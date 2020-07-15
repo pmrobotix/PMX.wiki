@@ -12,8 +12,8 @@ udhcpc -n
 ```
 
 
-# eMMC
-http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL
+# [eMMC](http://www.armadeus.org/wiki/index.php?title=EMMC_OPOS6UL)
+
 
  * By default, when flashed from U-Boot, rootfs and boot are only occupying the size of the .ext4 images used during flashing. If you want to increase the rootfs/boot size to all available free space then, after Linux has booted, use the following commands:
 ```
@@ -94,7 +94,7 @@ echo ifconfig
 ifconfig
 ```
 
-# i2c
+# [Use i2c](http://www.armadeus.org/wiki/index.php?title=I2C#Detect)
 ```
 echo check I2c address
 #I2C UART4
@@ -107,12 +107,17 @@ i2cdetect -y -a 2
 i2cdetect -y -a 3
 ```
 
-# spi
+# [Use SPI](http://www.armadeus.org/wiki/index.php?title=SPI)
 ```
 # modprobe spidev
 # ls /dev/spidev*
 ```
 
+# [Use ADC](http://www.armadeus.org/wiki/index.php?title=I.MX6UL_internal_ADC)
+
+# [Use GPIO](http://www.armadeus.org/wiki/index.php?title=GPIOlib)
+
+# [Use Serial](http://www.armadeus.org/wiki/index.php?title=Serial_ports_usage_on_Linux)
 
 # Change info processor to performance
 ```
