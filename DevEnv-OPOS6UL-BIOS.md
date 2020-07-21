@@ -34,6 +34,27 @@ setenv bootcmd "run unlock_regs; run jffsboot"
 saveenv 
 ```
 )
+## Installation et configuration tftp sur Ubuntu
+
+[Installation et configuration tftp sur Ubuntu](http://www.linuxhomenetworking.com/wiki/index.php/Quick_HOWTO_:_Ch16_:_Telnet,_TFTP,_and_xinetd#Debian_.2F_Ubuntu_2)
+
+ * Editer /etc/default/tftpd-hpa
+```
+sudo nano /etc/default/tftpd-hpa
+```
+```
+TFTP_USERNAME="tftp"
+TFTP_DIRECTORY="/tftpboot"
+TFTP_ADDRESS=":69"
+TFTP_OPTIONS="--secure"
+```
+
+puis
+```
+sudo service xinetd restart
+tftp localhost
+```
+
 ## Update U-Boot
 
  * Update APF9328 u-boot : Installation du fichier '''apf9328-u-boot.bin''' [Armadeus:U-Boot\_installation](http://www.armadeus.com/wiki/index.php?title=Target_Software_Installation#Update_U-Boot)
