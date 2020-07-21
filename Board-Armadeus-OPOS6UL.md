@@ -60,13 +60,13 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 
 |Pin |Description |Type |Pin |Description |Type|
 |----|---|---|----|---|---|
-|1 |DOTCLK |GPIO3_IO00 n°64|2 |3.3V |Power|
-|3 |Not connected | | 4 |5V |Power|
-|5 |Not connected | | 6 |GPIO4_10 |Output 3.3V|
+|1 |DOTCLK |GPIO3_IO00 n°64|2 |+3V3 Power | |
+|3 |Not connected | | 4 |+5V Power | |
+|5 |Not connected | | 6 | |GPIO4_10 n°106|
 |7 |Not connected | | 8 |LCD_ENABLE |GPIO3_IO01 n°65|
 |9 |Not connected | | 10 |LCD_HSYNC |GPIO3_IO02 n°66|
-|11 |GND |Power | 12 |LCD_VSYNC |GPIO3_IO03 n°67|
-|13 |LCD_D1 |I2C3_SCL (Bus2) GPIO3_IO06 |14 |GND |Power|
+|11 |GND Power| | 12 |LCD_VSYNC |GPIO3_IO03 n°67|
+|13 |LCD_D1 |I2C3_SCL (Bus2) GPIO3_IO06 |14 |GND Power| |
 |15 |LCD_D3 |I2C4_SCL (Bus3) GPIO3_IO08 |16 |LCD_D2 |I2C4_SDA (Bus3) GPIO3_IO07|
 |17 |LCD_D5 |GPIO3_IO10 n°74 |18 |LCD_D4 |GPIO3_IO09 n°73|
 |19 |LCD_D7 |GPIO3_IO12 n°76|20 |LCD_D6 |GPIO3_IO11 n°75|
@@ -74,9 +74,9 @@ See [wiki OPOS6ULDev Connectors](http://www.armadeus.org/wiki/index.php?title=OP
 |23 |LCD_D11 |GPIO3_IO16 n°80|24 |LCD_D10 |GPIO3_IO15 n°79|
 |25 |LCD_D14 |GPIO3_IO19 n°83|26 |LCD_D13 |GPIO3_IO18 n°82|
 |27 |LCD_D16 |GPIO3_IO21 n°85|28 |LCD_D15 |GPIO3_IO20 n°84|
-|29 |LCD_D17 |GPIO3_IO22 n°86|30 |GND |Power|
+|29 |LCD_D17 |GPIO3_IO22 n°86|30 |GND Power| |
 |31 |LCD_D0| I2C3_SDA (Bus2) GPIO3_IO05 |32 |LCD_D12 |GPIO3_IO17 n°81|
-|33 |GND |Power |34 |GND |Power
+|33 |GND Power| |34 |GND Power| |
 |35 |NC | | 36 |NC| | |
 |37 |Touch X+ |Analog ADC4 |38 |Touch Y+ |Analog ADC2|
 |39 |Touch X- |Analog ADC3 |40 |Touch Y- |Analog ADC1|
