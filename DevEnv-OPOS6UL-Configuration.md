@@ -109,11 +109,18 @@ i2cdetect -y -a 3
 
 # [Use SPI](http://www.armadeus.org/wiki/index.php?title=SPI)
 ```
-# modprobe spidev
-# ls /dev/spidev*
+modprobe spidev
+ls /dev/spidev*
 ```
 
 # [Use ADC](http://www.armadeus.org/wiki/index.php?title=I.MX6UL_internal_ADC)
+
+```
+cat /sys/bus/iio/devices/iio:device0/in_voltage1_raw
+cat /sys/bus/iio/devices/iio:device0/in_voltage2_raw
+cat /sys/bus/iio/devices/iio:device0/in_voltage3_raw
+cat /sys/bus/iio/devices/iio:device0/in_voltage4_raw
+```
 
 # [Use GPIO](http://www.armadeus.org/wiki/index.php?title=GPIOlib)
 
