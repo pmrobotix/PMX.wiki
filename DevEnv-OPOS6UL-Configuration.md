@@ -117,6 +117,20 @@ i2cdetect -y -a 3
 
 # [Use GPIO](http://www.armadeus.org/wiki/index.php?title=GPIOlib)
 
+* APF51, APF6, OPOS6UL and OPOS6UL_SP: ((Bank number - 1) x 32) + pin number
+
+Example : GPIO1_2 = (0 x 32) + 2 = 2
+
+* Play with GPIO
+```
+export LED=129
+echo $LED > /sys/class/gpio/export
+echo out > /sys/class/gpio/gpio$LED/direction
+echo 0 > /sys/class/gpio/gpio$LED/value
+echo 1 > /sys/class/gpio/gpio$LED/value
+cat /sys/class/gpio/gpio$LED/value
+```
+
 # [Use Serial](http://www.armadeus.org/wiki/index.php?title=Serial_ports_usage_on_Linux)
 
 # Change info processor to performance
@@ -175,6 +189,7 @@ dhclient wlan0
 ifconfig
 ```
 
+Revenir sur le [pinouts PMX](Board-Armadeus-OPOS6UL)
 
 Revenir sur la [Compilation](DevEnv-OPOS6UL-Compilation)
 
