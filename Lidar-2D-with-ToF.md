@@ -1,19 +1,11 @@
 TODO
 
-Le but
+# Documentation Technique VL53L1X
 
-Comment faire
+(Long distance ranging Time-of-Flight sensor based on ST's FlightSense technology)[https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html#resource]
 
-Le choix de version
+# Differentes dispositions
 
+# les drivers, lesquels ?
 
-- choix des drivers
-
-- meilleure décomposition ROI
-
-- pb de la première colonne
-
-- calibration
-- calibration xtalk
-
-
+#
