@@ -4,8 +4,12 @@ TODO
 
 (Long distance ranging Time-of-Flight sensor based on ST's FlightSense technology)[https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html#resource]
 
+# Balise reflecteurs en microcubes réfléchissant
+
 # Differentes dispositions
 
 # les drivers, lesquels ?
 
-#
+# Le but : Pour faire quoi ?
+
+
