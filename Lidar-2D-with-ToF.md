@@ -4,7 +4,9 @@ TODO
 
 [Long distance ranging Time-of-Flight sensor based on ST's FlightSense technology](https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html#resource)
 
-# Balise reflecteurs en microcubes réfléchissant
+# Balise reflecteurs en catadioptre microcubes réfléchissant
+
+https://fr.wikipedia.org/wiki/Catadioptre
 
 # Differentes dispositions
 
