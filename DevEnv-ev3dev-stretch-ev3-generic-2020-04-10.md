@@ -41,12 +41,7 @@ echo "nameserver 8.8.8.8" | sudo tee /etc/resolv.conf > /dev/null
 ```
 user@host:~$ ssh robot@10.42.0.71
 ```
-  
-* user : root/ passw: r00tme**
 
-```
-user@host:~$ ssh root@10.42.0.3
-```
 
 
 
