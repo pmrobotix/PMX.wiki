@@ -10,16 +10,43 @@
 
   * Then Boot ev3dev
 
-# 2. Upgrading
+# 2. Update system and last kernel
 
  * Upgrading Ev3dev (https://www.ev3dev.org/docs/tutorials/upgrading-ev3dev/)
 
-'''
+```
 sudo apt update
 sudo apt upgrade
 sudo apt install linux-image-ev3dev-ev3
 
-linux-image-ev3dev-ev3 is already the newest version (54.3).
-'''
+**linux-image-ev3dev-ev3 is already the newest version (54.3).**
+```
+
+# 3. USB Connection
+  * For Windows : http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-windows
+
+  * For linux : http://www.ev3dev.org/docs/tutorials/setting-up-ethernet-over-usb-on-linux-networkmanager
+
+
+# 4. Network Config
+
+```
+echo "nameserver 8.8.8.8" | sudo tee /etc/resolv.conf > /dev/null
+```
+
+# 5. USB Connection (Windows or linux) - Connect to the EV3 using ssh
+
+ * [connecting-to-the-internet-via-usb](http://www.ev3dev.org/docs/tutorials/connecting-to-the-internet-via-usb/)
+ * user : robot / passw: maker
+```
+user@host:~$ ssh robot@10.42.0.71
+```
+  
+* user : root/ passw: r00tme**
+
+```
+user@host:~$ ssh root@10.42.0.3
+```
+
 
 
