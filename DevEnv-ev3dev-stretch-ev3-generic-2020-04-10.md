@@ -42,6 +42,16 @@ echo "nameserver 8.8.8.8" | sudo tee /etc/resolv.conf > /dev/null
 user@host:~$ ssh robot@10.42.0.71
 ```
 
+# 6. F2FS
 
+ * install tools
+```
+sudo apt-get install f2fs-tools
+```
+
+* list system check
+```
+sudo lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
+```
 
 
