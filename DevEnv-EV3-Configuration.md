@@ -31,7 +31,7 @@ Ev3dev conseille d'utiliser cette méthode avec docker
 # Environnements de la Brick EV3
 
 * 2021 [ev3dev-stretch-ev3-generic-2020-04-10](DevEnv-ev3dev-stretch-ev3-generic-2020-04-10)
-Last version
+Last version : **Linux ev3dev 4.14.117-ev3dev-2.3.5-ev3**
 
 * 2019 [ev3dev-stretch-ev3-generic-2019-03-03](DevEnv-ev3dev-stretch-ev3-generic-2019-03-03)
 (version utilisée pour la coupe de Belgique, Suisse et France 2019)
