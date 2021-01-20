@@ -4,13 +4,13 @@
 
 [Getting-Started  ==> Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
 
-# Coupe de Robotique 2020 Sail The World
+# Coupe de Robotique 2021 Sail The World
 
 ## Aire de jeu
 ![2020 Sail The World](https://www.pm-robotix.eu/wp-content/uploads/2019/10/Eurobot2020_playing_area_view.png)
 
 ## Présentation du Thème
-Préparez-vous à prendre le large ! En 2020, les robots partiront voguer à travers le monde. Ils devront maîtriser l’art de la navigation afin d’arriver à bon port.
+Préparez-vous à prendre le large ! En 2020 et 2021, les robots partiront voguer à travers le monde. Ils devront maîtriser l’art de la navigation afin d’arriver à bon port.
 
 Les phares et les balises orienteront vos navires. Planifiez votre voyage et rapportez le récit de vos aventures.
 
@@ -25,12 +25,12 @@ Vos missions seront :
 ## Pour en savoir plus...
 
 ### Sur notre site :
-* [Le règlement](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/)
-* [La rentrée de la Robotique](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/la-rentree-de-la-robotique/)
+* [Le règlement](https://www.pm-robotix.eu/accueil/cdr2021-sailtheworld/)
+* [Agenda](https://www.pm-robotix.eu/accueil/cdr2021-sailtheworld/agenda-des-coupes/)
 * [L’aire de jeu](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/laire-de-jeu/)
-* [Les plans](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/les-plans/)
-* [Le calcul des points](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/calcul-des-points/)
-* [News en direct !](https://www.pm-robotix.eu/accueil/cdr2020-sailtheworld/cdr2020-sail-the-world-news/)
+* [Les plans](https://www.pm-robotix.eu/accueil/cdr2021-sailtheworld/laire-de-jeu/)
+* [Le calcul des points](https://www.pm-robotix.eu/accueil/cdr2021-sailtheworld/calcul-des-points/)
+* [News en direct !](https://www.pm-robotix.eu/accueil/cdr2021-sailtheworld/cdr2021-sail-the-world-news/)
 
 ### Et découvrez en direct !
 * [Tous nos travaux le long de l'année](https://www.pm-robotix.eu/all-news/en-direct-avec-pm-robotix/)
