@@ -25,7 +25,7 @@ $ sudo apt-get install g++ automake
  * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
  * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
 
-# Utiliser un environnement virtuel VirtualBox
+# Utiliser un environnement virtuel VirtualBox (deprecated)
 Nous avions utilisé VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
 Cependant il y a un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
 
@@ -107,7 +107,10 @@ $ sudo apt-get install default-jre
 
 ```
 ## Eclipse
-* [Eclipse IDE for C/C++ Developers (version Mars)](http://www.eclipse.org/downloads/packages/)
+* [Eclipse IDE for C/C++ Developers (2018-09 (4.9.0))](http://www.eclipse.org/downloads/packages/)
+
+(version qui permet d'utiliser les icones dans Eclipse en taille non zoomée en résolution > 3k)
+
 * Les plugins
  * [eGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
  * [Tuto installation Egit](https://openclassrooms.com/courses/egit-quand-git-s-invite-dans-eclipse)
