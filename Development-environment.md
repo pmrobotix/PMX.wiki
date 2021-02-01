@@ -146,8 +146,27 @@ $ sudo apt-get install default-jre
 #Simulateur - 2D/3D engine
 
 ## Qt5
+ * Installation 
+```
+sudo apt install qt5-default
+sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
+sudo apt install libqt5svg5-dev
+sudo apt install libqwt-qt5-dev
+sudo apt install qtdeclarative5-dev
+sudo apt install  qtquickcontrols2-5-dev
+sudo apt-get install libqt5websockets5-dev
+sudo apt-get install binutils-dev
 
-TODO
+sudo apt-get install qtcreator
+
+sudo apt-get -y install qtbase5-dev libqt5svg5-dev qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins
+
+
+```
+
+* Créer un projet 
+
+(https://vitux.com/compiling-your-first-qt-program-in-ubuntu/)
 
 ## Cocos2d-x
 
