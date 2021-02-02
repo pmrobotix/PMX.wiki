@@ -31,7 +31,7 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 
 TODO
 
-## Changement de l'écran par un écran couleur déporté de la brique
+## Changement de l'écran TFT par un écran couleur Adafruit 18" déporté de la brique
 
  * [Voir la vidéo ici](https://www.ev3dev.org/news/2015/07/24/Color-LCD-on-the-EV3/)
  * PIN configuration
@@ -60,7 +60,14 @@ VCC           | 8 + 12      |
 |GND      |10,11    |  10 |GND
 
 
+ * Editer le fichier uEnv.txt pour activer l'écran TFT et son sens
 
+```
+# écran TFT non inversé
+fdtfile=da850-lego-ev3-color.dtb
+# écran TFT inversé
+fdtfile=da850-lego-ev3-adafruit18.dtb
+```
 
 # Autre Brique Lego : Lego Mindstorm NXT
 
