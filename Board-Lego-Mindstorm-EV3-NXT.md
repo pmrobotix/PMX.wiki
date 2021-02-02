@@ -36,24 +36,20 @@ TODO
  * [Voir la vidéo ici](https://www.ev3dev.org/news/2015/07/24/Color-LCD-on-the-EV3/)
  * PIN configuration
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
 
-|LEGO FPC          |     AdaFruit|
-|CSDIS     6       |   1 BackLight|
-|N/C               |   2 MISO|
 
-|SCKDISR   2       |   3 SCK
-|MOSIDISR  3       |   4 MOSI
-|GND      10,11    |   5 TFT_CS
-|N/C               |   6 CARD_CS
-|MISODIS   4       |   7 D/C
-|RSTDIS    5       |   8 RESET
-|VCC3V3    8,12    |   9 VCC
-|GND      10,11    |  10 GND |
+|LEGO FPC | LEGO NB|  ADdafruit NB |AdaFruit
+|---|---|---|---
+|CSDIS     |6       |   1 |BackLight
+|N/C       |       |   2 |MISO
+|SCKDISR   |2       |   3 |SCK
+|MOSIDISR  |3       |   4 |MOSI
+|GND      |10,11    |   5 TFT_CS
+|N/C       |        |   6 |CARD_CS
+|MISODIS   |4       |   7 |D/C
+|RSTDIS    |5       |   8 |RESET
+|VCC3V3    |8,12    |   9 |VCC
+|GND      |10,11    |  10 |GND
 
 
 # Autre Brique Lego : Lego Mindstorm NXT
