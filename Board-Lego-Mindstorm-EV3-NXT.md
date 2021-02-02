@@ -25,11 +25,20 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
  * ev3dev-lang - https://github.com/ev3dev/ev3dev-lang - drivers C++
  * Pour compiler: https://developer.ridgerun.com/wiki/index.php/Code_Sourcery_ARM_toolchain_2009q1-203
 
-# Nos modifications 
+# Nos modifications et customisations
 
-## Alimentation via un DC-DC 
+## Alimentation électrique
 
-TODO
+ * Utilisation de l'emplacement des piles pour insérer 2 DC-DC, l'un pour la Brique EV3, l'autre pour les servomoteurs.
+
+ * Alimentation de la brique EV3
+
+La tension fonctionne de 7.2 à 10.5V maximum, voir le [site de philohome.com](https://www.philohome.com/nxtsupply/nxtsupply.htm)
+[TODO PHOTO]
+
+ * Alimentation du mode de servomoteur
+
+[TODO PHOTO]
 
 ## Changement de l'écran TFT par un écran couleur Adafruit 18" déporté de la brique
 
