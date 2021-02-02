@@ -6,6 +6,8 @@
 
 Le firmware Mindstorm EV3 : [V1.06H ](http://www.lego.com/en-us/mindstorms/mindstormservices/firmware-download-page/?assetid=%7B9C3FD4CD-42E7-4390-8298-83DDF5321F3A%7D)
 
+Mais nous n'utilisons pas le firmware LEGO, mais un OS sur SDCard nommé EV3DEV
+
 ## Présentation de la distribution EV3DEV
 
 The ev3dev distribution is a full Debian (jessie) Linux distribution running on the 3.16.x kernel that has been customized for the LEGO MINDSTORMS EV3 controller.
@@ -23,8 +25,38 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
  * ev3dev-lang - https://github.com/ev3dev/ev3dev-lang - drivers C++
  * Pour compiler: https://developer.ridgerun.com/wiki/index.php/Code_Sourcery_ARM_toolchain_2009q1-203
 
+# Nos modifications 
 
-# Lego Mindstorm NXT
+## Alimentation via un DC-DC 
+
+TODO
+
+## Changement de l'écran par un écran couleur déporté de la brique
+
+ * [Voir la vidéo ici](https://www.ev3dev.org/news/2015/07/24/Color-LCD-on-the-EV3/)
+ * PIN configuration
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+|LEGO FPC          |     AdaFruit|
+|CSDIS     6       |   1 BackLight|
+|N/C               |   2 MISO|
+
+|SCKDISR   2       |   3 SCK
+|MOSIDISR  3       |   4 MOSI
+|GND      10,11    |   5 TFT_CS
+|N/C               |   6 CARD_CS
+|MISODIS   4       |   7 D/C
+|RSTDIS    5       |   8 RESET
+|VCC3V3    8,12    |   9 VCC
+|GND      10,11    |  10 GND |
+
+
+# Autre Brique Lego : Lego Mindstorm NXT
 
 ![](https://pmrobotix.github.io/wiki-images/nxt.jpg)
 
