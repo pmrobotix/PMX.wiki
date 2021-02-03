@@ -78,6 +78,32 @@ fdtfile=da850-lego-ev3-color.dtb
 fdtfile=da850-lego-ev3-adafruit18.dtb
 ```
 
+ * FrameBuffer pour l'écran couleur
+```
+robot@ev3dev:~/pmx$ fbset -i
+
+mode "160x128"
+    geometry 160 128 160 128 16
+    timings 0 0 0 0 0 0 0
+    accel true
+    rgba 5/11,6/5,5/0,0/0
+endmode
+
+Frame buffer device information:
+    Name        : 
+    Address     : 0xc4882000
+    Size        : 40960
+    Type        : PACKED PIXELS
+    Visual      : TRUECOLOR
+    XPanStep    : 1
+    YPanStep    : 1
+    YWrapStep   : 0
+    LineLength  : 320
+    Accelerator : No
+
+
+```
+
 # Autre Brique Lego : Lego Mindstorm NXT
 
 ![](https://pmrobotix.github.io/wiki-images/nxt.jpg)
