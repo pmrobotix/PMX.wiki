@@ -61,7 +61,7 @@ VCC           | 8 + 12      |
 |N/C       |       |   2 |MISO
 |SCKDISR   |2       |   3 |SCK
 |MOSIDISR  |3       |   4 |MOSI
-|GND      |10,11    |   5 TFT_CS
+|GND      |10,11    |   5 |TFT_CS
 |N/C       |        |   6 |CARD_CS
 |MISODIS   |4       |   7 |D/C
 |RSTDIS    |5       |   8 |RESET
