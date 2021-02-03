@@ -56,6 +56,12 @@ sudo systemctl disable bluetooth
 You can disable services with **sudo systemctl disable x.service** or mask them with **sudo systemctl mask x.service**
 
 ```
+
+# List all services 
+systemctl list-units --type=service
+# OR
+systemctl --type=service
+
 sudo systemctl stop bluetooth
 sudo systemctl stop fake-hwclock.service
 sudo systemctl stop systemd-fsck-root.service
