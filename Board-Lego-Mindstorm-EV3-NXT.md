@@ -43,7 +43,7 @@ La tension fonctionne de 7.2 à 10.5V maximum, voir le [site de philohome.com](h
 ## Changement de l'écran TFT par un écran couleur Adafruit 18" déporté de la brique
 
  * [Voir la vidéo ici](https://www.ev3dev.org/news/2015/07/24/Color-LCD-on-the-EV3/)
- * PIN configuration
+ * [PIN configuration](https://github.com/ev3dev/ev3dev/issues/938)
 
 From AdaFruit | To flex pin | 
 --------------|-------------|
