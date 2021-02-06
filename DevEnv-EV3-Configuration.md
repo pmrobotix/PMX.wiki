@@ -2,9 +2,9 @@
 ## Le compilateur ARM
 Plusieurs versions peuvent être utilisées, [voir ici ARMCompilers](http://elinux.org/ARMCompilers)
 
-* [linaro, telecharger le fichier gcc-linaro-7.4.1-2019.02-x86_64_arm-linux-gnueabihf.tar.xz](https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/)
-[https://www.linaro.org/downloads/](https://www.linaro.org/downloads/)
+* [copy of Sourcery CodeBench Lite 2014.05-29  arm-2014.05-29-arm-none-linux-gnueabi.bin](https://sourcery.mentor.com/GNUToolchain/package12813/public/arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi-i686-pc-linux-gnu.tar.bz2)
 
+* Sourcery CodeBench Lite 2013.11-33 arm-2013.11-33-arm-none-linux-gnueabi.bin
 
 
 * prerequis Codebench
@@ -13,13 +13,7 @@ sudo apt-get install libgtk2.0-0:i386 libxtst6:i386 gtk2-engines-murrine:i386 li
 sudo apt-get install libdbus-glib-1-2:i386 libasound2:i386
 ```
 
-* [Sourcery CodeBench Lite 2014.05-29  arm-2014.05-29-arm-none-linux-gnueabi.bin](https://sourcery.mentor.com/GNUToolchain/release2795?)
-
-* [Sourcery CodeBench Lite 2013.11-33 arm-2013.11-33-arm-none-linux-gnueabi.bin](https://sourcery.mentor.com/GNUToolchain/release2642)
-
-
-
-Nous utilisons cette dernière version, car les développements C++ [ev3dev-lang](https://github.com/ev3dev/ev3dev-lang) demande les nouvelles possibilités C++ 11.
+* Les développements C++ [ev3dev-lang](https://github.com/ev3dev/ev3dev-lang) demande les nouvelles possibilités C++ 11.
 
 [Tutorial d'installation Code_Sourcery_ARM_toolchain_2009q1-203](https://developer.ridgerun.com/wiki/index.php/Code_Sourcery_ARM_toolchain_2009q1-203)
 
@@ -135,6 +129,29 @@ The file /etc/fstab need to be fixed with default f2fs options :
 /dev/mmcblk0p3   /home/robot/pmx   f2fs    rw,acl,active_logs=6,background_gc=on,user_xattr           0 1
 ...
 ```
+
+## Activer la priorité sur les Threads
+
+ * [1. Autoriser les priorités sur les threads](https://stackoverflow.com/questions/10704983/operation-not-permitted-while-setting-new-priority-for-thread)
+
+Editer le fichier _/etc/security/limits.conf_ et ajouter une ligne _<username> hard rtprio 99_
+```
+robot hard rtprio 99
+robot soft rtprio 99
+```
+
+Redémarrer puis exécuter les commandes suivantes pour confirmer
+
+```
+ulimit -Hr # show hard limit
+ulimit -Sr 1 # set soft limit
+ulimit -r
+```
+
+ * [2. Increasing thread priority in Linux en C++](http://www.yonch.com/tech/82-linux-thread-priority)
+
+ 
+
 
 ## pour lancer avec le LCD depuis ssh
 
