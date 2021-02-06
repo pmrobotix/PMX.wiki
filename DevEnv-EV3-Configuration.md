@@ -8,6 +8,9 @@ Plusieurs versions peuvent être utilisées, [voir ici ARMCompilers](http://elin
 
 
 * prerequis Codebench
+
+[Tutorial d'installation Code_Sourcery_ARM_toolchain_2009q1-203](https://developer.ridgerun.com/wiki/index.php/Code_Sourcery_ARM_toolchain_2009q1-203)
+
 ```
 sudo apt-get install libgtk2.0-0:i386 libxtst6:i386 gtk2-engines-murrine:i386 libstdc++6 libxt6:i386
 sudo apt-get install libdbus-glib-1-2:i386 libasound2:i386
@@ -15,7 +18,6 @@ sudo apt-get install libdbus-glib-1-2:i386 libasound2:i386
 
 * Les développements C++ [ev3dev-lang](https://github.com/ev3dev/ev3dev-lang) demande les nouvelles possibilités C++ 11.
 
-[Tutorial d'installation Code_Sourcery_ARM_toolchain_2009q1-203](https://developer.ridgerun.com/wiki/index.php/Code_Sourcery_ARM_toolchain_2009q1-203)
 
  * [using-docker-to-cross-compile](https://www.ev3dev.org/docs/tutorials/using-docker-to-cross-compile/
 )
