@@ -54,4 +54,22 @@ sudo apt-get install f2fs-tools
 sudo lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
 ```
 
+# Debug
 
+```
+sudo apt-get install gdb
+
+```
+
+```
+mkdir valgrind
+cd valgrind
+git clone git://sourceware.org/git/valgrind.git
+
+
+  ./autogen.sh
+  ./configure --prefix=...
+  make
+  make install
+
+```
