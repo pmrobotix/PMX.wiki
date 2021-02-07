@@ -59,22 +59,5 @@ sudo lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
 ```
 sudo apt-get install gdb
 
-sudo apt-get install make build-essential
 ```
 
-```
-wget https://sourceware.org/pub/valgrind/valgrind-3.16.1.tar.bz2
-
-tar xvf valgrind-3.16.1.tar.bz2
-cd valgrind-3.16.1
-./configure --prefix=$HOME/valgrind
-make
-make install
-```
-
-append 2 lines in ~/.bashrc:
-```
-export PATH=$PATH:$HOME/valgrind/bin
-
-export VALGRIND_LIB="$HOME/valgrind/lib/valgrind"
-```
