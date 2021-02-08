@@ -162,6 +162,9 @@ sudo apt-get install qtcreator
 sudo apt-get install qtbase5-dev libqt5svg5-dev qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins
 
 sudo apt install qtbase5-dev libqt5serialport5-dev cmake mercurial
+
+sudo apt-get install libqt5x11extras5-dev
+
 ```
 
 * Créer un projet 
