@@ -17,11 +17,16 @@ https://fr.wikipedia.org/wiki/Catadioptre
 
 # Pinout teensy 4.1
 
-|-|-|USB|-|-|
-||GND|-|VIN|ALIMENTATION|
-
-|Violet|||||
-
-
+| - | - | USB | - | - |
+|----|---|---|----|---|
+| | GND | - | VIN | ALIMENTATION |
+| Violet|| - |||
+||| - |||
+||| - |||
+||| - |||
+||| - |||
+||| - |||
+||| - |||
+||| - |||
 
 
