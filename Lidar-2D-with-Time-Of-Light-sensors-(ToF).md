@@ -19,7 +19,7 @@ https://fr.wikipedia.org/wiki/Catadioptre
 
 | Couleur | Desc | PIN Name | Num | **USB**  | Num | PIN Name | Desc | Couleur |
 |----|----|----|---|---|----|---|----|----|
-||| | GND | - | VIN | ALIMENTATION ||
+||| | GND | - | VIN | ALIMENTATION 5V EXT||
 |Violet|FRONT | RX1 | 0 | - | GND ||||
 |gris|FRONT | TX1 | 1 | - | 3V3 | 3V3 |||
 |blanc|FRONT | | 2 | - | 23 | A9 |FRONT|rouge|
@@ -43,3 +43,13 @@ https://fr.wikipedia.org/wiki/Catadioptre
 |blanc|BACK||30| - |35|TX8|BACK_COLLISION||
 |gris|BACK||31| - |34|RX8|BACK_COLLISION||
 |violet|BACK||32| SD_CARD |33||BACK_COLLISION||
+
+* COLLISION
+
+|XSHUT|SCL|SDA|GND|VIN|
+|----|----|----|---|---|
+
+* I2C SLAVE
+
+|SCL|SDA|GND|VIN|
+|----|----|---|---|
