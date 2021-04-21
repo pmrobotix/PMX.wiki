@@ -14,6 +14,11 @@ https://fr.wikipedia.org/wiki/Catadioptre
 
 # Le but : Pour faire quoi ?
 
+# Power
+
+* VIN Pin
+
+When USB power is not used, 5V power may be applied to the VIN pin. Because VIN & VUSB are connected, power should not be applied to VIN while a USB cable is used, to prevent the possibility of power flowing back into your computer. Alternately, a pair of pads on the bottom side may be cut apart, to separate VUSB from VIN, allowing power to be safely applied while USB is in use. (TODO: VUSB-VIN pads photo, right side)
 
 # Pinout teensy 4.1
 
