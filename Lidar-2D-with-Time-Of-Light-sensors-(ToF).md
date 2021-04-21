@@ -42,4 +42,4 @@ https://fr.wikipedia.org/wiki/Catadioptre
 |noir|BACK||29| - |36||BACK_COLLISION||
 |blanc|BACK||30| - |35|TX8|BACK_COLLISION||
 |gris|BACK||31| - |34|RX8|BACK_COLLISION||
-|violet|BACK||32| - |33||BACK_COLLISION||
+|violet|BACK||32| SD_CARD |33||BACK_COLLISION||
