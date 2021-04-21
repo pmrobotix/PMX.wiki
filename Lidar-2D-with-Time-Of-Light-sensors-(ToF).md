@@ -29,17 +29,17 @@ https://fr.wikipedia.org/wiki/Catadioptre
 |jaune|BACK|| 6 | - | 19 | SCL |(I2C FRONT)|vert|
 ||NOT_USED/RESERVED|RX2| 7 | - | 18 | SDA |(I2C FRONT)|bleu|
 |Jaune | | TX2 LED_PANELS | 8 | - | 17 | SDA1 |(I2C BACK)| bleu|
-|||| 9 | - | 16 | SCL1 |(I2C BACK)|vert|
-|||CS| 10 | - | 15 | A1 |LED3||
-|||MOSI| 11 | - | 14 | A0 |LED2||
-|||MISO| 12 | - | 13 | LED| LED1||
+||NOT_USED|| 9 | - | 16 | SCL1 |(I2C BACK)|vert|
+||NOT_USED|CS| 10 | - | 15 | A1 |LED3||
+||NOT_USED|MOSI| 11 | - | 14 | A0 |LED2||
+||NOT_USED|MISO| 12 | - | 13 | LED| LED1||
 ||||3V3| - |GND||||
-|||SCL2(SLAVE)|24| - |41|A17|NOT USED||
-|||SDA2(SLAVE)|25| - |40|A16|||
-|orange|BACK||26| - |39|A15|||
-|rouge|BACK||27| - |38|A14|||
-|marron|BACK||28| - |37||||
-|noir|BACK||29| - |36||||
-|blanc|BACK||30| - |35|TX8|||
-|gris|BACK||31| - |34|RX8|||
-|violet|BACK||32| - |33||||
+|||SCL2(SLAVE)|24| - |41|A17|NOT_USED||
+|||SDA2(SLAVE)|25| - |40|A16|FRONT_COLLISION||
+|orange|BACK||26| - |39|A15|FRONT_COLLISION||
+|rouge|BACK||27| - |38|A14|FRONT_COLLISION||
+|marron|BACK||28| - |37||FRONT_COLLISION||
+|noir|BACK||29| - |36||BACK_COLLISION||
+|blanc|BACK||30| - |35|TX8|BACK_COLLISION||
+|gris|BACK||31| - |34|RX8|BACK_COLLISION||
+|violet|BACK||32| - |33||BACK_COLLISION||
