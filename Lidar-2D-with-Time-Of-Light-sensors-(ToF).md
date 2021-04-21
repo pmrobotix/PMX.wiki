@@ -15,3 +15,13 @@ https://fr.wikipedia.org/wiki/Catadioptre
 # Le but : Pour faire quoi ?
 
 
+# Pinout teensy 4.1
+
+|-|-|USB|-|-|
+||GND|-|VIN|ALIMENTATION|
+
+|Violet|||||
+
+
+
+
