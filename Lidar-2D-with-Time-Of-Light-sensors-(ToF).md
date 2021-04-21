@@ -17,29 +17,29 @@ https://fr.wikipedia.org/wiki/Catadioptre
 
 # Pinout teensy 4.1
 
-| Couleur | PIN Name | Num | **USB**  | Num | PIN Name | Couleur |
-|----|----|---|---|----|---|----|
-|| | GND | - | VIN | ALIMENTATION ||
-| Violet| RX1 | 0 | - | GND |||
-|| TX1 | 1 | - | 3V3 | 3V3 ||
-|| | 2 | - | 23 | A9 ||
-||| 3 | - | 22 | A8 ||
-||| 4 | - | 21 | A7 RX5 ||
-||| 5 | - | 20 | A6 TX5 ||
-||| 6 | - | 19 | SCL (FRONT)||
-|NOT_USED/RESERVED|RX2| 7 | - | 18 | SDA (FRONT)||
-| Jaune | TX2 LED_PANELS | 8 | - | 17 | SDA1 (BACK)||
-||| 9 | - | 16 | SCL1 (BACK) ||
-||CS| 10 | - | 15 | A1 |LED3|
-||MOSI| 11 | - | 14 | A0 |LED2|
-||MISO| 12 | - | 13 | LED| LED1|
-|||3V3| - |GND|||
-||SCL2(SLAVE)|24| - |41|A17|NOT USED|
-||SDA2(SLAVE)|25| - |40|A16||
-|orange||26| - |39|A15||
-|||27| - |38|A14||
-|||28| - |37|||
-|||29| - |36|||
-|||30| - |35|TX8||
-|||31| - |34|RX8||
-|violet||32| - |33|||
+| Couleur | Desc | PIN Name | Num | **USB**  | Num | PIN Name | Desc | Couleur |
+|----|----|----|---|---|----|---|----|----|
+||| | GND | - | VIN | ALIMENTATION ||
+|| Violet| RX1 | 0 | - | GND ||||
+||| TX1 | 1 | - | 3V3 | 3V3 |||
+||| | 2 | - | 23 | A9 |||
+|||| 3 | - | 22 | A8 |||
+|||| 4 | - | 21 | A7 RX5 |||
+|||| 5 | - | 20 | A6 TX5 |||
+|||| 6 | - | 19 | SCL (FRONT)|||
+||NOT_USED/RESERVED|RX2| 7 | - | 18 | SDA (FRONT)|||
+|Jaune | | TX2 LED_PANELS | 8 | - | 17 | SDA1 (BACK)|||
+|||| 9 | - | 16 | SCL1 (BACK) |||
+|||CS| 10 | - | 15 | A1 |LED3||
+|||MOSI| 11 | - | 14 | A0 |LED2||
+|||MISO| 12 | - | 13 | LED| LED1||
+||||3V3| - |GND||||
+|||SCL2(SLAVE)|24| - |41|A17|NOT USED||
+|||SDA2(SLAVE)|25| - |40|A16|||
+|orange|||26| - |39|A15|||
+||||27| - |38|A14|||
+||||28| - |37||||
+||||29| - |36||||
+||||30| - |35|TX8|||
+||||31| - |34|RX8|||
+|violet|||32| - |33||||
