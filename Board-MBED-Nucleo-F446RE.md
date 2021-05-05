@@ -24,7 +24,7 @@ Arduino*
 |--|NC|9|10|1|NC|--|-----|--|GND (*GND)|7|9|10|NC|--|
 |--|NC|11|12|2|IOREF|--|-----|TIMER2 chan1 (**codeur2**) AF1|PA5 (*D13)|6|11|12|PA12|USB D+ LOG|
 |--|PA13|13|14|3|RESET|--|-----|LED D12 |PA6 (*D12)|5|13|14|PA11|USB D- LOG|
-|--|PA14|15|16|4|+3V3|--|-----|--|PA7 (*D11)|4|15|16|PB12|TIMER3 chan2 (**codeur1**) AF2|
+|--|PA14|15|16|4|+3V3|--|-----|TIMER3 chan2 (**codeur1**) AF2|PA7 (*D11)|4|15|16|PB12|--|
 |--|PA15|17|18|5|+5V|--|-----|I2C1 SCL (**md22**) |PB6 (*D10)|3|17|18|NC|--|
 |--|GND|19|20|6|GND|--|-----|--|PC7 (*D9)|2|19|20|GND|USB GND|
 |I2C1 SDA (**md22**)|PB7|21|22|7|GND|--|-----|--|PA9 (*D8)|1|21|22|PB2|--|
@@ -42,33 +42,34 @@ SDA => JAUNE / BLEU
 SCL => BLANC / VERT
 
 
-(CN10 14) PA11: USB D-
-(CN10 12) PA12: USB D+(CN10 20) GND 
+* (CN10 14) PA11: USB D-
+* (CN10 12) PA12: USB D+
+* 1(CN10 20) GND 
 
-(CN5 4) PA7: TIMER 3 chan2 (codeur 1) AF2
-(CN10 4) PC6: TIMER 3 chan1 (codeur 1) AF2
+* (CN5 4) PA7: TIMER 3 chan2 (codeur 1) AF2
+* (CN10 4) PC6: TIMER 3 chan1 (codeur 1) AF2
 
-(D13 CN5 6) PA5 AF1: TIMER 2 chan1 (codeur 2) => esial par  PA0
-(D14 CN5 9) PB9 AF1: TIMER 2 chan2 (codeur 2) => esial par  PA1 
+* (D13 CN5 6) PA5 AF1: TIMER 2 chan1 (codeur 2) => esial par  PA0
+* (D14 CN5 9) PB9 AF1: TIMER 2 chan2 (codeur 2) => esial par  PA1 
 
-(D10 CN5 3) PB6: I2C1 SCL (md22) 
-(CN7 21)  PB7: I2C1 SDA (md22) 
+* (D10 CN5 3) PB6: I2C1 SCL (md22) 
+* (CN7 21)  PB7: I2C1 SDA (md22) 
 
-E5V: du 5V pour alimenter la carte. 
+* E5V: du 5V pour alimenter la carte. 
+* SERIAL2 (celui par défaut en USB)
 
-SERIAL2 (celui par défaut en USB)
+* (D6 CN9 7) PB10: I2C2 SCL (Mag ENCODERS)
+* (D3 CN9 4) PB3: I2C2 SDA (Mag ENCODERS)
 
-(D6 CN9 7) PB10: I2C2 SCL (Mag ENCODERS)
-(D3 CN9 4) PB3: I2C2 SDA (Mag ENCODERS)
+SERIAL4 (Serial Carte linux):
 
-SERIAL4 (Serial CArte linux)
-(A1 CN8 2) PA1 RX SERIAL4
-(A0 CN8 1) PA0 TX SERIAL4
+* (A1 CN8 2) PA1 RX SERIAL4
+* (A0 CN8 1) PA0 TX SERIAL4
 
-Resterait I2C3 disponible 
-(D7 CN9 8) PA8  I2C3 SCL  AF4 
-ou (CN10 1) PC9 I2C3 SDA  AF4
-ou PB4 I2C3 SDAAF4 
+Resterait I2C3 disponible :
+* (D7 CN9 8) PA8  I2C3 SCL  AF4 
+* ou (CN10 1) PC9 I2C3 SDA  AF4
+* ou PB4 I2C3 SDAAF4 
 
 LED D12 CN5 5 PA6 (a la place de D13 par default) ?? 
 et éventuellement le shield qu'il faudra mettre à la masse... ).
