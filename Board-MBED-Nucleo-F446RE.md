@@ -10,7 +10,7 @@
 
 # PINOUT
 
-|PMX|NAME|CN7|CN7|CN6|NAME|-----|NAME|CN5|CN10|CN10|NAME|PMX|
+|PMX|NAME|CN7|CN7|CN6|NAME| NUCLEO-F446RE |NAME|CN5|CN10|CN10|NAME|PMX|
 |--|--|--|--|--|--|-----|--|--|--|--|--|--|
 |--|PC10|1|2|/|PC11|-----|PC9|/|1|2|PC8|--|
 |--|PC12|3|4|/|PD2|-----|D15 PB8|10|3|4|PC6|--|
