@@ -18,8 +18,8 @@ Arduino*
 |PMX|-|CN7|CN7|CN6|-|PMX|--|PMX|-|CN5|CN10|CN10|-|PMX|
 |--|--|--|--|--|--|--|-----|--|--|--|--|--|--|--|
 |--|PC10|1|2|/|PC11|--|-----|I2C3 SDA  AF4 (**Disponible**)|PC9|/|1|2|PC8|--|
-|--|PC12|3|4|/|PD2|--|-----|--|PB8 (*D15)|10|3|4|PC6|TIMER3 chan1 (**codeur1**) AF2|
-|ALIM E5V|VDD|5|6|/|E5V|--|-----|TIMER2 chan2 (**codeur2**) AF1|PB9 (*D14)|9|5|6|PC5|--|
+|--|PC12|3|4|/|PD2|--|-----|--|PB8|10|3|4|PC6|TIMER3 chan1 (**codeur1**) AF2|
+|ALIM E5V|VDD|5|6|/|E5V|--|-----|TIMER2 chan2 (**codeur2**) AF1|PB9|9|5|6|PC5|--|
 |--|BOOT0|7|8|/|GND|--|-----|--|AVDD (*AVDD)|8|7|8|U5V|--|
 |--|NC|9|10|1|NC|--|-----|--|GND (*GND)|7|9|10|NC|--|
 |--|NC|11|12|2|IOREF|--|-----|TIMER2 chan1 (**codeur2**) AF1|PA5 (*D13)|6|11|12|PA12|USB D+ LOG|
