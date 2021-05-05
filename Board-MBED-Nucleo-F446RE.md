@@ -10,7 +10,7 @@
 
 # PINOUT
 
-|PMX|NAME|CN7|CN7|CN6 (Arduino*) |NAME| NUCLEO-F446RE |NAME|CN5 (Arduino*) |CN10|CN10|NAME|PMX|
+|PMX|NAME|CN7|CN7|CN6 (Arduino*)|NAME| NUCLEO-F446RE |NAME|CN5 \n (Arduino*)|CN10|CN10|NAME|PMX|
 |--|--|--|--|--|--|-----|--|--|--|--|--|--|
 |--|PC10|1|2|/|PC11|-----|PC9|/|1|2|PC8|--|
 |--|PC12|3|4|/|PD2|-----|PB8 (*D15) |10|3|4|PC6|--|
