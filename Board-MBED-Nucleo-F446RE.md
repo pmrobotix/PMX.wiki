@@ -10,6 +10,11 @@
 
 # PINOUT
 
+|NAME|CN7|CN7|CN6|NAME|-----|NAME|CN5|CN10|CN10|NAME|
+|--|--|--|--|--|-----|--|--|--|--|--|
+|PC10|1|2|/|PC11|-----|PC9|/|1|2|PC8|
+
+
 SDA => JAUNE / BLEU
 SCL => BLANC / VERT
 
