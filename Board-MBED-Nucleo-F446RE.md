@@ -17,7 +17,7 @@ Arduino*
 
 |PMX|-|CN7|CN7|CN6|-|PMX|--|PMX|-|CN5|CN10|CN10|-|PMX|
 |--|--|--|--|--|--|--|-----|--|--|--|--|--|--|--|
-|--|PC10|1|2|/|PC11|--|-----|I2C3 SDA  AF4 (**Disponible**)|PC9|/|1|2|PC8|--|
+|--|PC10|1|2|/|PC11|--|-----|--|PC9|/|1|2|PC8|--|
 |--|PC12|3|4|/|PD2|--|-----|--|PB8|10|3|4|PC6|TIMER3 chan1 (**codeur1**) AF2|
 |ALIM E5V MD22|VDD|5|6|/|E5V|--|-----|TIMER2 chan2 (**codeur2**) AF1|PB9|9|5|6|PC5|--|
 |--|BOOT0|7|8|/|GND|--|-----|--|AVDD (*AVDD)|8|7|8|U5V|--|
@@ -28,9 +28,9 @@ Arduino*
 |--|PA15|17|18|5|+5V|--|-----|I2C1 SCL (**md22**) |PB6 (*D10)|3|17|18|NC|--|
 |--|GND|19|20|6|GND|--|-----|--|PC7 (*D9)|2|19|20|GND|USB GND|
 |I2C1 SDA (**md22**)|PB7|21|22|7|GND|--|-----|LED D2 shield|PA9 (*D8)|1|21|22|PB2|--|
-|--|PC13|23|24|8|VIN| **ALIM BAT 7V-12V** |-----|I2C3 SCL AF4 (**Disponible**)|PA8 (*D7)|8|23|24|PB1|--|
+|--|PC13|23|24|8|VIN| **ALIM BAT 7V-12V** |-----|I2C3 SCL AF4 (carte linux i2c 3V3)|PA8 (*D7)|8|23|24|PB1|--|
 |--|PC14|25|26|/|NC|--|-----|I2C2 SCL (**Mag ENCODERS**)|PB10 (*D6)|7|25|26|PB15|--|
-|--|PC15|27|28|1|PA0 (*A0)|TX SERIAL4 (**carte Linux**)|-----|I2C3 SDA AF4 (**Disponible**)|PB4 (*D5)|6|27|28|PB14|--|
+|--|PC15|27|28|1|PA0 (*A0)|TX SERIAL4 (**carte Linux**)|-----|I2C3 SDA AF4 (carte linux i2c 3V3)|PB4 (*D5)|6|27|28|PB14|--|
 |--|PH0|29|30|2|PA1 (*A1)|RX SERIAL4 (**carte Linux**)|-----|--|PB5 (*D4)|5|29|30|PB13|--|
 |--|PH1|31|32|3|PA4 (*A2)|--|-----|I2C2 SDA (**Mag ENCODERS**)|PB3 (*D3)|5|31|32|AGND|--|
 |--|VBAT|33|34|4|PB0 (*A3)|--|-----|--|PA10 (*D2)|3|33|34|PC4|--|
@@ -69,7 +69,7 @@ SERIAL4 (Serial Carte linux):
 Resterait I2C3 disponible :
 * (D7 CN9 8) PA8  I2C3 SCL  AF4 
 * ou (CN10 1) PC9 I2C3 SDA  AF4
-* ou PB4 I2C3 SDAAF4 
+* ou (D5 CN9 6) PB4 I2C3 SDA AF4 
 
 LED D12 CN5 5 PA6 (a la place de D13 par default) ?? 
 et éventuellement le shield qu'il faudra mettre à la masse... ).
