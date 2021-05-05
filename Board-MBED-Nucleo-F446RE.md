@@ -23,11 +23,11 @@ Arduino*
 |--|BOOT0|7|8|/|GND|--|-----|--|AVDD (*AVDD)|8|7|8|U5V|--|
 |--|NC|9|10|1|NC|--|-----|--|GND (*GND)|7|9|10|NC|--|
 |--|NC|11|12|2|IOREF|--|-----|TIMER2 chan1 (**codeur2**) AF1|PA5 (*D13)|6|11|12|PA12|USB D+ LOG|
-|--|PA13|13|14|3|RESET|--|-----|LED D12 |PA6 (*D12)|5|13|14|PA11|USB D- LOG|
+|--|PA13|13|14|3|RESET|--|-----|LED D1 shield |PA6 (*D12)|5|13|14|PA11|USB D- LOG|
 |--|PA14|15|16|4|+3V3|--|-----|TIMER3 chan2 (**codeur1**) AF2|PA7 (*D11)|4|15|16|PB12|--|
 |--|PA15|17|18|5|+5V|--|-----|I2C1 SCL (**md22**) |PB6 (*D10)|3|17|18|NC|--|
 |--|GND|19|20|6|GND|--|-----|--|PC7 (*D9)|2|19|20|GND|USB GND|
-|I2C1 SDA (**md22**)|PB7|21|22|7|GND|--|-----|--|PA9 (*D8)|1|21|22|PB2|--|
+|I2C1 SDA (**md22**)|PB7|21|22|7|GND|--|-----|LED D2 shield|PA9 (*D8)|1|21|22|PB2|--|
 |--|PC13|23|24|8|VIN| **ALIM BAT 7V-12V** |-----|I2C3 SCL AF4 (**Disponible**)|PA8 (*D7)|8|23|24|PB1|--|
 |--|PC14|25|26|/|NC|--|-----|I2C2 SCL (**Mag ENCODERS**)|PB10 (*D6)|7|25|26|PB15|--|
 |--|PC15|27|28|1|PA0 (*A0)|TX SERIAL4 (**carte Linux**)|-----|I2C3 SDA AF4 (**Disponible**)|PB4 (*D5)|6|27|28|PB14|--|
