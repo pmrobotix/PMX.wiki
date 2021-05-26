@@ -17,7 +17,10 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 [http://www.ev3dev.org/](http://www.ev3dev.org/)
 
 ## Installer l'environnement ev3dev sur une SDCard
-[Installation et configuration ev3dev](DevEnv-EV3-Configuration)
+
+**[Installation et configuration ev3dev](DevEnv-EV3-Configuration)**
+
+**[dernière version Stretch](DevEnv-ev3dev-stretch-ev3-generic-2020-04-10)**
 
 ## Références
 
@@ -111,3 +114,7 @@ Frame buffer device information:
 * Environnement de développement en C
 
 http://www.robotc.net/
+
+
+
+
