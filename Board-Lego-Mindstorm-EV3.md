@@ -20,7 +20,7 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 
 **[Installation et configuration ev3dev](DevEnv-EV3-Configuration)**
 
-**[dernière version Stretch](DevEnv-ev3dev-stretch-ev3-generic-2020-04-10)**
+**[DevEnv Dernière version de l'environnement Stretch](DevEnv-ev3dev-stretch-ev3-generic-2020-04-10)**
 
 ## Références
 
