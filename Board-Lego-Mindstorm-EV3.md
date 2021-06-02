@@ -18,9 +18,9 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 
 ## Installer l'environnement ev3dev sur une SDCard
 
-**[Installation et configuration ev3dev](DevEnv-EV3-Configuration)**
+=> **[Installation et configuration ev3dev](DevEnv-EV3-Configuration)**
 
-**[DevEnv Dernière version de l'environnement Stretch](DevEnv-ev3dev-stretch-ev3-generic-2020-04-10)**
+=> **[DevEnv Dernière version de l'environnement Stretch](DevEnv-ev3dev-stretch-ev3-generic-2020-04-10)**
 
 ## Références
 
@@ -30,8 +30,6 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 
 
 # Autre Brique Lego : Lego Mindstorm NXT
-
-![](https://pmrobotix.github.io/wiki-images/nxt.jpg)
 
 * Environnement de développement en C
 
