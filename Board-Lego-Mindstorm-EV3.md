@@ -32,6 +32,9 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 La tension fonctionne de 7.2 à 10.5V maximum, voir le [site de philohome.com](https://www.philohome.com/nxtsupply/nxtsupply.htm)
 [TODO PHOTO]
 
+ * Alimentation du mode de servomoteur
+
+[TODO PHOTO]
 
 ## Références
 
