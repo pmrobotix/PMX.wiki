@@ -40,6 +40,71 @@ Last version : **Linux ev3dev 4.14.117-ev3dev-2.3.5-ev3**
 
 # Optimisations
 
+
+## Changement de l'écran TFT par un écran couleur Adafruit 18" déporté de la brique
+
+ * [Voir la vidéo ici](https://www.ev3dev.org/news/2015/07/24/Color-LCD-on-the-EV3/)
+ * [PIN configuration](https://github.com/ev3dev/ev3dev/issues/938)
+
+From AdaFruit | To flex pin | 
+--------------|-------------|
+LITE          | 6           | 
+SCK           | 2           | 
+MOSI          | 3           | 
+TFT_CS + Gnd  | 10 + 11     | 
+D/C           | 4           | 
+RESET         | 5           | 
+VCC           | 8 + 12      | 
+
+|LEGO FPC | LEGO NB|  ADdafruit NB |AdaFruit
+|---|---|---|---
+|CSDIS     |6       |   1 |BackLight
+|N/C       |       |   2 |MISO
+|SCKDISR   |2       |   3 |SCK
+|MOSIDISR  |3       |   4 |MOSI
+|GND      |10,11    |   5 |TFT_CS
+|N/C       |        |   6 |CARD_CS
+|MISODIS   |4       |   7 |D/C
+|RSTDIS    |5       |   8 |RESET
+|VCC3V3    |8,12    |   9 |VCC
+|GND      |10,11    |  10 |GND
+
+
+ * Editer le fichier uEnv.txt pour activer l'écran TFT et son sens
+
+```
+# écran TFT non inversé
+fdtfile=da850-lego-ev3-color.dtb
+# écran TFT inversé
+fdtfile=da850-lego-ev3-adafruit18.dtb
+```
+
+ * FrameBuffer pour l'écran couleur
+```
+robot@ev3dev:~/pmx$ fbset -i
+
+mode "160x128"
+    geometry 160 128 160 128 16
+    timings 0 0 0 0 0 0 0
+    accel true
+    rgba 5/11,6/5,5/0,0/0
+endmode
+
+Frame buffer device information:
+    Name        : 
+    Address     : 0xc4882000
+    Size        : 40960
+    Type        : PACKED PIXELS
+    Visual      : TRUECOLOR
+    XPanStep    : 1
+    YPanStep    : 1
+    YWrapStep   : 0
+    LineLength  : 320
+    Accelerator : No
+
+```
+
+
 ## [How to stop the process bluetoothd?](https://github.com/ev3dev/ev3dev/issues/886)
 
 ```
