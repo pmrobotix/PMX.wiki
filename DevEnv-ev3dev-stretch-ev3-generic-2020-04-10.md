@@ -15,13 +15,6 @@
  * Upgrading Ev3dev (https://www.ev3dev.org/docs/tutorials/upgrading-ev3dev/)
 
 ```
-
-# Compilation du noyau linux avec ev3dev-kpkg
-
-* Changement de la fréquence i2c de 10 à 100kHz
-* 
-
-
 sudo apt update
 sudo apt upgrade
 sudo apt install linux-image-ev3dev-ev3
@@ -67,4 +60,10 @@ sudo lsblk -o NAME,FSTYPE,SIZE,MOUNTPOINT,LABEL
 sudo apt-get install gdb
 
 ```
+
+
+# Compilation du noyau linux avec ev3dev-kpkg
+
+* Changement de la fréquence i2c de 10 à 100kHz
+
 
