@@ -22,6 +22,17 @@ Rather than use custom language bindings that use direct access to mmap’ed fil
 
 => **[DevEnv Dernière version de l'environnement Stretch](DevEnv-ev3dev-stretch-ev3-generic-2020-04-10)**
 
+
+## Alimentation électrique
+
+ * Utilisation de l'emplacement des piles pour insérer 2 DC-DC, l'un pour la Brique EV3, l'autre pour les servomoteurs.
+
+ * Alimentation de la brique EV3
+
+La tension fonctionne de 7.2 à 10.5V maximum, voir le [site de philohome.com](https://www.philohome.com/nxtsupply/nxtsupply.htm)
+[TODO PHOTO]
+
+
 ## Références
 
  * [http://www.ev3dev.org/](http://www.ev3dev.org/)
