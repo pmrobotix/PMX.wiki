@@ -61,12 +61,16 @@ vm.swappiness = 5
 
 * Make VM only use physical memory
 
-Solution: Click "Edit" in menu and find Preference.
-In "Memory" tab:
-Select “Fit virtual machine memory into reserved host RAM"
-In "Priority" tab:
-Select "High" in “Input grabbed"
-Tick "Disable memory page trimming"
+ * Solution: Click "Edit" in menu and find Preference.
+ * In "Memory" tab:
+ * Select “Fit virtual machine memory into reserved host RAM"
+ * In "Priority" tab:
+ * Select "High" in “Input grabbed"
+ * Tick "Disable memory page trimming"
+
+## Backup VM to protect the data !!
+
+Ne pas oublier le backup de la vm !!
 
 ## installation VMware Tools
 
