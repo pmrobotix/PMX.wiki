@@ -78,9 +78,7 @@ echo never > /sys/kernel/mm/transparent_hugepage/defrag
 ```
 That will only disable it for the current session.
 
-To have it persistant across reboots I suggest adding this to your rc.local:
-
-# Fix for VMware Workstation 11+ khugepaged.
+To have it persistant across reboots I suggest adding this to your /etc/rc.local:
 ```
 echo never > /sys/kernel/mm/transparent_hugepage/enabled
 echo never > /sys/kernel/mm/transparent_hugepage/defrag
