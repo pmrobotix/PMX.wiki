@@ -42,12 +42,12 @@
 
 ![](https://content.arduino.cc/assets/Pinout-NANO_latest.png)
 
-## [Teensy 4.0](https://www.pjrc.com/store/teensy40.html)
+## [Teensy 4.0 et Teensy 4.1](https://www.pjrc.com/store/teensy40.html)
 
  * Processor : **ARM Cortex-M7 processor at 600 MHz**
  * The Pinout
 
-![](https://forum.pjrc.com/teensy40_pinout1.png)
+![](https://forum.pjrc.com/teensy40_pinout1.png)             
 ![](https://forum.pjrc.com/teensy40_pinout2.png)
 
  * [installation sous linux](https://www.pjrc.com/teensy/loader_linux.html)
@@ -63,5 +63,9 @@
 
  * Petits yeux
 [Arduino Board Pro Micro 5v](https://www.sparkfun.com/products/12640) + [Adafruit 8x16 LED Matrix FeatherWing](https://learn.adafruit.com/adafruit-8x16-led-matrix-featherwing?view=all)
+
+
+
+
 
 
