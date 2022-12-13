@@ -147,7 +147,8 @@ sudo apt-get install lrzsz
 sudo apt-get install expect
 ```
 
-## gtest https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/
+## google gtest 
+Référence: (https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/)
 
 ```
 sudo apt-get install libgtest-dev
