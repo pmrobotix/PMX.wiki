@@ -247,18 +247,12 @@ chmod +x qt-unified-linux-<arch>-<version>-online.run then ./qt-unified-linux-<a
  * Installation 
 ```
 sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake mercurial
-
 sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
-sudo apt-get install libqt5svg5-dev
 sudo apt install libqwt-qt5-dev qtdeclarative5-dev qtquickcontrols2-5-dev  libqt5websockets5-dev
 sudo apt-get install binutils-dev
-
 sudo apt-get install libqt5svg5-dev qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins
-
 sudo apt install libqt5serialport5-dev 
-
 sudo apt-get install libqt5x11extras5-dev
-
 ```
 
 * Créer un projet 
@@ -438,8 +432,8 @@ sudo apt-cache search sdl2
 sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-mixer-2.0-0 libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev xorg-dev libsdl2-ttf-2.0-0 libsdl2-ttf-dev
 sudo apt-get install libsdl2-gfx-dev
 ```
-* installation version 2.0.4
-Aller dans le rep SDL2 2.0.4
+* installation version 2.0.9
+Aller dans le rep SDL2 2.0.9
 ```
 ./configure
 make all
@@ -449,26 +443,19 @@ sudo make install
 
  * (https://easycloudsupport.zendesk.com/hc/en-us/articles/360006586972-Install-Sublime-Text-3-in-Ubuntu-16-04-Higher-The-Official-Way)
 
+Check updates and install sublime-text via your system package manager: or by running commands:
 ```
-#1. Open terminal via Ctrl+Alt+T or by searching for “Terminal” from desktop app launcher. When it opens, run command to install the key:
-
-wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
-
-#2. Then add the apt repository via command:
-
-echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list
-
-#3. Finally check updates and install sublime-text via your system package manager: or by running commands:
-
 sudo apt-get update
 sudo apt-get install sublime-text
 ```
+
+
 
 # Rappel - Les chemins à utiliser
 ## Emplacement sur la VM hôte
 * compilation SDL2
 
-        /install/SDL2-2.0.4
+        /install/SDL2-2.0.9
 
 * sources et compilation armadeus (attention 10 Go d'espace libre sont nécessaires)
 
