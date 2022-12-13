@@ -2,7 +2,9 @@
 
 Le principe de l'asservissement est un système bouclé, c'est à dire qu'à chaque itération nous avons besoin d'un feedback sur certaines grandeurs. Dans notre cas, il s'agit de la variation de la distance, et la variation du cap, qui nous permettent de contrôler avec précision les déplacements linéaires et angulaires du robot.
 
-Nous utilisons un asservissement polaire, via une carte dédiée Mbed connectée au codeurs et à la carte de puissance moteur MD25, elle s'occupe de faire tous les calculs.
+[Voir les explications dans notre article **Asservissement et pilotage de robot autonome** ici](https://www.pm-robotix.eu/2022/02/02/asservissement-et-pilotage-de-robot-autonome/)
+
+Nous utilisons un asservissement polaire, via une carte dédiée connectée au codeurs et à la carte de puissance moteur MD25, elle s'occupe de faire tous les calculs.
 
 L'asservissement est composée de plusieurs parties :
 
@@ -20,6 +22,10 @@ La réponse est oui, mais uniquement dans le pays des Bisounours ! En réalité,
 
 
 ## Les calculs
+
+[Voir les explications dans notre article **Asservissement et architecture pour notre robot autonome** ici](https://www.pm-robotix.eu/2022/12/07/asservissement-et-architecture-pour-notre-robot-autonome/)
+
+Références:
 
  * [Aversive](https://wiki.droids-corp.org/articles/a/v/e/Aversive.html)
  * [QuadRamp](https://wiki.droids-corp.org/articles/a/v/e/Aversive/Modules/Control_system/Filters/Quadramp_derivate.html)
