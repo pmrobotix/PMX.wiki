@@ -459,7 +459,6 @@ sudo apt-get install sublime-text
 ```
 
 
-
 # Rappel - Les chemins à utiliser sur notre instance
 
 ## Emplacement sur la VM hôte
