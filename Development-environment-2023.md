@@ -189,11 +189,17 @@ version qui permet d'utiliser les icones dans Eclipse en taille non zoomée en r
 GDK_DPI_SCALE=0.5 GDK_SCALE=2 /home/pmx/APROGRAMS/eclipse-cpp-2022-12-R-linux-gtk-x86_64/eclipse
 ```
 
-* Les plugins
- * [eGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
- * [Tuto installation Egit](https://openclassrooms.com/courses/egit-quand-git-s-invite-dans-eclipse)
-* Les plugins spécifiques
- * [Arduino pour Eclipse ](http://marketplace.eclipse.org/content/arduino-eclipse-ide)
+# Les plugins Eclipse
+ * Sloeber pour Arduino
+
+L'objectif est ici d'avoir un environnement complet pour tout le robot, que ce soit le code C++ sous une carte linux, mbed ou meme sur Arduino ou une Teensy.
+En essayant d'installer le tout avec les dernières versions, Eclipse 2022-12 et Sloeber V4.4.1 pour Arduino, il a fallu insister un peu.
+Voici la démarche utilisée et il faut redemarrer  presque à chaque fois:
+
+
+TODO
+
+
 
 
 # Créer un montage additionnel dans la VM
