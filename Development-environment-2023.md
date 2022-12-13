@@ -11,9 +11,7 @@ https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_works
 
 ## Optimisations ubuntu pour accélérer Ubuntu 22.04
  
- * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
  * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
- * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
  * Removing Mitigations
 
 [How to disable the mitigations?](https://www.ceondo.com/ecte/2022/01/vmware-slow/)
