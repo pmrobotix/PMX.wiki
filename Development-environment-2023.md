@@ -3,7 +3,23 @@ Voici ce que nous avons choisi comme environnement de développement.
 # Utiliser un environnement virtuel VMWare Player
 
 Nous utilisons actuellement le Player VMWare
-https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0
+https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/17_0
+
+
+
+## Optimisations pour accélérer Ubuntu 16/18
+ 
+ * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
+ * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
+ * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
+
+# Utiliser un environnement virtuel VirtualBox (deprecated)
+Nous avions utilisé VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
+Cependant il y a un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
+
+
+# Version Ubuntu utilisée
+*  (new) [Kubuntu 22.04.1 LTS (Jammy Jellyfish)](https://cdimage.ubuntu.com/kubuntu/releases/22.04/release/)
 
 ## installation VMware Tools
 
@@ -19,44 +35,6 @@ $ sudo apt-get install g++ automake
 ```
 * répondez aux questions
 
-## Optimisations pour accélérer Ubuntu 16/18
- 
- * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
- * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
- * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
-
-# Utiliser un environnement virtuel VirtualBox (deprecated)
-Nous avions utilisé VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
-Cependant il y a un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
-
-## Virtualbox tools - VBOXADDITIONS
-* Install g++
-
-        $ sudo apt-get install g++ automake
-
-* The virtualbox-additions package and CD are apparently missing some pieces
-
-        $ sudo apt-get install virtualbox-guest-dkms
-
-* mount the media and execute
-
-        $ sudo ./VBoxLinuxAdditions.run
-
-## Virtualbox shared folder
-* add user permission
-
-        $ sudo adduser pmx vboxsf
-
-* reconfigure dash
-
-        $ sudo dpkg-reconfigure -plow dash
-
-
-
-# Version Ubuntu utilisée
-*  (new) [Ubuntu 18.04.4 LTS ](http://releases.ubuntu.com/18.04/)
-*  (old) Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
-*  (old) Ubuntu-Mate 14.04.2
 
 # Installation des packages
 
