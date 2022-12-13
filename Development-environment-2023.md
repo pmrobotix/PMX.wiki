@@ -235,8 +235,8 @@ TODO
 
 
 
-## Qt5
- * Installation web
+## Qt
+ * Installation web Qt6.4
 
 Install it with [online installer](https://www.qt.io/download-qt-installer).
 Once downloaded, 
@@ -244,7 +244,7 @@ Once downloaded,
 chmod +x qt-unified-linux-<arch>-<version>-online.run then ./qt-unified-linux-<arch>-<version>-online.run
 ```
 
- * Installation 
+ * Installation Qt5
 ```
 sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake mercurial
 sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
