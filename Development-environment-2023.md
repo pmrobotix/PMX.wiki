@@ -1,0 +1,400 @@
+Voici ce que nous avons choisi comme environnement de développement.
+
+# Utiliser un environnement virtuel VMWare Player
+
+Nous utilisons actuellement le Player VMWare
+https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0
+
+## installation VMware Tools
+
+* Install g++
+```
+$ sudo apt-get install g++ automake
+```
+* copier VMwareTools-xxxx.tar.gz
+* dezipper le
+*  executer la commande suivante
+```
+./vmware-install.pl
+```
+* répondez aux questions
+
+## Optimisations pour accélérer Ubuntu 16/18
+ 
+ * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
+ * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
+ * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
+
+# Utiliser un environnement virtuel VirtualBox (deprecated)
+Nous avions utilisé VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
+Cependant il y a un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
+
+## Virtualbox tools - VBOXADDITIONS
+* Install g++
+
+        $ sudo apt-get install g++ automake
+
+* The virtualbox-additions package and CD are apparently missing some pieces
+
+        $ sudo apt-get install virtualbox-guest-dkms
+
+* mount the media and execute
+
+        $ sudo ./VBoxLinuxAdditions.run
+
+## Virtualbox shared folder
+* add user permission
+
+        $ sudo adduser pmx vboxsf
+
+* reconfigure dash
+
+        $ sudo dpkg-reconfigure -plow dash
+
+
+
+# Version Ubuntu utilisée
+*  (new) [Ubuntu 18.04.4 LTS ](http://releases.ubuntu.com/18.04/)
+*  (old) Ubuntu + MATE + CINNAMON = [cubuntu 14.04](http://www.cubuntu.fr/)
+*  (old) Ubuntu-Mate 14.04.2
+
+# Installation des packages
+
+## Installation des packages nécessaires
+
+```sh
+$ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext     
+$ sudo apt-get install patch subversion texinfo wget git-core
+$ sudo apt-get install libncurses5 libncurses5-dev
+$ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
+$ sudo apt-get install libacl1 libacl1-dev
+$ sudo apt-get install uuid-dev
+$ sudo apt-get install ckermit
+$ sudo apt-get install tftpd xinetd
+$ sudo apt-get install lrzsz
+$ sudo apt-get install expect
+```
+
+## gtest https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/
+
+```
+sudo apt-get install libgtest-dev
+```
+
+```
+sudo apt-get install cmake # install cmake
+cd /usr/src/gtest
+sudo cmake CMakeLists.txt
+sudo make
+ 
+# copy or symlink libgtest.a and libgtest_main.a to your /usr/lib folder
+sudo cp *.a /usr/lib
+```
+
+## Autres
+```
+$ sudo apt-get install nemo
+```
+
+* TODO Installer les packages doxygen et graphviz pour permettre la génération de la documentation.
+
+## Java
+* Version Java - jre
+[https://computingforgeeks.com/install-oracle-java-openjdk-14-on-ubuntu-debian-linux/]
+
+```sh
+$ sudo apt-get install default-jre
+
+```
+## Eclipse
+* [Eclipse IDE for C/C++ Developers (2018-09 (4.9.0))](http://www.eclipse.org/downloads/packages/)
+
+(version qui permet d'utiliser les icones dans Eclipse en taille non zoomée en résolution > 3k)
+
+* Les plugins
+ * [eGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
+ * [Tuto installation Egit](https://openclassrooms.com/courses/egit-quand-git-s-invite-dans-eclipse)
+* Les plugins spécifiques
+ * [Arduino pour Eclipse ](http://marketplace.eclipse.org/content/arduino-eclipse-ide)
+
+
+# Créer un montage additionnel dans la VM
+## Lister les disques
+
+    $ sudo fdisk -l
+
+## Ajout d'un disque dur dans la machine virtuelle
+
+    $ sudo fdisk /dev/sdb
+
+* then type o press enter # creates a new table
+* then type n press enter # creates a new partition
+* then type p press enter # makes a primary partition.
+* then type 1 press enter # creates it as the 1st partition
+* finally type w #this will right any changes to disk.
+
+        $ sudo mkfs.ext4 /dev/sdb1
+        $ sudo mkdir /install
+        $ sudo chmod 777 /install
+
+* accès à la partition de compilation armadeus (ancienne VM):
+
+        $ sudo mount -t ext4 /dev/sdb1 /install
+
+* Then edit /etc/fstab
+
+        #device      mountpoint  fstype  options     dump   fsck
+        /dev/sdb1    /install    ext4    defaults    0      1
+
+#Simulateur - 2D/3D engine
+
+## Qt5
+ * Installation 
+```
+sudo apt install qt5-default
+sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
+sudo apt-get install libqt5svg5-dev
+sudo apt install libqwt-qt5-dev qtdeclarative5-dev qtquickcontrols2-5-dev  libqt5websockets5-dev
+sudo apt-get install binutils-dev
+
+sudo apt-get install qtcreator
+
+sudo apt-get install qtbase5-dev libqt5svg5-dev qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins
+
+sudo apt install qtbase5-dev libqt5serialport5-dev cmake mercurial
+
+sudo apt-get install libqt5x11extras5-dev
+
+```
+
+* Créer un projet 
+
+(https://vitux.com/compiling-your-first-qt-program-in-ubuntu/)
+
+## Cocos2d-x
+
+### Installation sous linux Ubuntu
+
+ * Suivre le tuto [Linux_Installation_and_Setup](http://www.cocos2d-x.org/wiki/Linux_Installation_and_Setup)
+
+ * Changement de permission +x pour les fichiers *.sh et *.py
+```
+find ./ -name "*.sh" -exec chmod +x {} \;
+find ./ -name "*.py" -exec chmod +x {} \;
+```
+
+ * Si vous avez un problème de fichier libfmod.so.6 non trouvés lors de l’exécution des tests, faite une copie dans usr/local/lib comme indiqué ici : [error-while-building-for-linux-libfmod-so-6](http://discuss.cocos2d-x.org/t/error-while-building-for-linux-libfmod-so-6/26553/12)
+
+
+ * Si vous avez un problème avec cmake : installer la dernière version
+```
+sudo add-apt-repository ppa:george-edison55/cmake-3.x --yes
+sudo apt-get update
+sudo apt-get install cmake
+```
+
+### Intégration au code PMX en C++ / configuration dans Eclipse C++
+
+ * (http://www.cocos2d-x.org/wiki/How_to_Start_A_New_Cocos2D-X_Game)[Création de la structure SimuCocos] à la racine de PMX
+```
+cocos new SimuCocos -p pmx.SimuCocos -l cpp -d ~/git/PMX
+```
+
+ * Création du projet Eclipse dans le répertoire SimuCocos/proj.linux avec "Makefile Project with Existing Code"
+```
+Choose "Makefile Project with existing code"
+Existing code location :/home/pmx/git/PMX/SimuCocos/proj.linux
+Toolchain : Cross GCC
+```
+
+ * C++ Build configuration
+```
+Buid command : cocos compile -s ${workspace_loc:/SimuCocos}/linux-build -p linux
+Build directory : ${workspace_loc:/SimuCocos}/linux-build
+```
+
+ * Environment configuration : Ajouter le PATH de la bibliothèque Cocos: 
+```
+PATH : /install/cocos2d-x-3.13.1/tools/cocos2d-console/bin/:...
+```
+
+ * C/C++ General configuration / Paths and Symbols
+
+  ** Add following includes:
+```
+${ProjDirPath}/../cocos2d
+${ProjDirPath}/../cocos2d/cocos/2d
+${ProjDirPath}/../cocos2d/cocos
+${ProjDirPath}/../cocos2d/cocos/physics
+${ProjDirPath}/../cocos2d/cocos/base
+${ProjDirPath}/../cocos2d/cocos/math/kazmath
+${ProjDirPath}/../cocos2d/cocos/ui
+${ProjDirPath}/../cocos2d/cocos/network
+${ProjDirPath}/../cocos2d/cocos/audio/include
+${ProjDirPath}/../cocos2d/cocos/editor-support
+${ProjDirPath}/../cocos2d/extensions
+${ProjDirPath}/../cocos2d/external
+${ProjDirPath}/../cocos2d/external/chipmunk/include/chipmunk
+```
+
+   ** Add following Symbols (permet d'importer les includes pour linux):
+```
+Symbol     |      Value
+LINUX      |      1
+```
+
+   ** Add following source location:
+```
+/project
+/project/Classes
+/project/cocos2d
+```
+
+   ** Résoudre les problèmes d'indexation dans Eclipse lié à C++11
+
+At this point you should be able to rebuild your project and get it to run. But CDT still may show errors for C++11 includes. Here's how you can resolve that:
+
+Right click your project and click Properties
+Under C/C++ General click "Preprocessor Include Paths, Macros"
+Select the Providers tab
+There should be an item in the list that says something like "GCC Built in Compiler Settings". Select this entry.
+Uncheck the "Use global provider..." option
+Under the list there's an box that says "Command to get compiler specs." Append "-std=c++0x" or c++11 to this.
+Move the "GCC Built in Compiler Settings" provider at the top of the list using the 'Move Up' button on the right.
+Click Apply and then OK.
+Back in your Eclipse workspace, select the Project Menu, C/C++ Index, and click "Re-resolve unresolved includes."
+
+ * Run / Run Configurations
+```
+Project: SimuCocos
+C/C++ Application: ${workspace_loc:/SimuCocos}/../linux-build/bin/SimuLauncherCocos
+Arguments: Use default
+```
+
+ * Création des liens symboliques 
+Dans le répertoire Classes, il faut amener les répertoires virtuels suivant pour la simulation
+```
+ln -sfn ../../src/Thread Thread
+ln -sfn ../../src/Log Log
+ln -sfn ../../src/Common Common
+ln -sfn ../../src/Driver.SIMUCOCOS Driver.SIMUCOCOS
+ln -sfn ../../src/Bot-APF9328 Bot-APF9328
+ln -sfn ../../src/Bot-LegoEV3 Bot-LegoEV3
+```
+
+ * Créer le fichier LoggerInitialize.cpp dans le répertoire Classes
+
+```
+#include "Log/Appender/ConsoleAppender.hpp"
+#include "Log/Level.hpp"
+#include "Log/LoggerFactory.hpp"
+
+void logs::LoggerFactory::initialize()
+{
+	add("console", new ConsoleAppender());
+	add(logs::Level::ERROR, "", "console");
+	add(logs::Level::DEBUG, "HelloWorld", "console");
+}
+```
+
+ * Modifier le fichier CMakeLists.txt  et remplacer GAME_SRC et GAME_HEADERS par:
+```
+#set(GAME_SRC
+#  Classes/AppDelegate.cpp
+#  Classes/HelloWorldScene.cpp
+#  ${PLATFORM_SPECIFIC_SRC}
+#)
+
+#set(GAME_HEADERS
+#  Classes/AppDelegate.h
+#  Classes/HelloWorldScene.h
+#  ${PLATFORM_SPECIFIC_HEADERS}
+#)
+
+file(GLOB_RECURSE GAME_SRC 
+	Classes/*.cpp
+	Classes/Log/*.cpp
+	Classes/Thread/*.cpp
+	Classes/Common/*.cpp
+	Classes/Driver.SIMUCOCOS/*.cpp
+	Classes/Bot-LegoEV3/*.cpp
+	Classes/Bot-APF9328/*.cpp
+	${PLATFORM_SPECIFIC_SRC}
+)
+file(GLOB_RECURSE GAME_HEADERS 
+	Classes/*.h 
+	Classes/*.hpp
+	Classes/Log/*.hpp
+	Classes/Thread/*.hpp
+	Classes/Common/*.hpp
+	Classes/Driver.SIMUCOCOS/*.hpp
+	Classes/Bot-LegoEV3/*.hpp
+	Classes/Bot-APF9328/*.hpp
+	${PLATFORM_SPECIFIC_HEADERS}
+)
+```
+
+## Installation package SDL2 
+* les packages disponibles
+```
+sudo apt-cache search sdl2
+```
+* les packages à installer
+```
+sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-mixer-2.0-0 libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev xorg-dev libsdl2-ttf-2.0-0 libsdl2-ttf-dev
+sudo apt-get install libsdl2-gfx-dev
+```
+* installation version 2.0.4
+Aller dans le rep SDL2 2.0.4
+```
+./configure
+make all
+sudo make install
+```
+# installation de sublime-text
+
+ * (https://easycloudsupport.zendesk.com/hc/en-us/articles/360006586972-Install-Sublime-Text-3-in-Ubuntu-16-04-Higher-The-Official-Way)
+
+```
+#1. Open terminal via Ctrl+Alt+T or by searching for “Terminal” from desktop app launcher. When it opens, run command to install the key:
+
+wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
+
+#2. Then add the apt repository via command:
+
+echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list
+
+#3. Finally check updates and install sublime-text via your system package manager: or by running commands:
+
+sudo apt-get update
+sudo apt-get install sublime-text
+```
+
+# Rappel - Les chemins à utiliser
+## Emplacement sur la VM hôte
+* compilation SDL2
+
+        /install/SDL2-2.0.4
+
+* sources et compilation armadeus (attention 10 Go d'espace libre sont nécessaires)
+
+        /install/armadeus-7.0/
+
+* fichiers compilés pouvant être uploadé dans la carte Armadeus
+
+        /home/pmx/tftpboot/
+
+## Sur la carte linux Armadeus embarquée:
+* emplacement SDcard où se situe le programme PMX.
+
+        /pmx
+
+
+***
+
+
+Vous pouvez maintenant accéder aux informations plus spécifiques:
+* [Configuration pour Armadeus](Board-Armadeus-OPOS6UL)
+* [Configuration pour Arduino](DevEnv-Arduino-Configuration)
+* [Configuration pour Lego EV3](DevEnv-EV3-Configuration)
+* [Configuration pour Lego NXT](DevEnv-NXT-Configuration)
