@@ -6,16 +6,11 @@ Nous utilisons actuellement le Player VMWare
 https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/17_0
 
 
-
-## Optimisations pour accélérer Ubuntu 16/18
+## Optimisations pour accélérer Ubuntu 22.04
  
  * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
  * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
  * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
-
-# Utiliser un environnement virtuel VirtualBox (deprecated)
-Nous avions utilisé VirtualBox https://www.virtualbox.org/ qui est gratuit et qui fonctionne sur différents environnements (Windows, Linux, ...).
-Cependant il y a un bug concernant l'option "Hardware 3D acceleration" qui ne fonctionne pas, même en l'activant. 
 
 
 # Version Ubuntu utilisée
@@ -23,17 +18,18 @@ Cependant il y a un bug concernant l'option "Hardware 3D acceleration" qui ne fo
 
 ## installation VMware Tools
 
-* Install g++
+* Install
 ```
-$ sudo apt-get install g++ automake
+# Updating the package repositories
+ sudo apt update 
+
+# Installing the open-VM-tools package for the ubuntu server
+ sudo apt install open-vm-tools 
+
+# Installing the open-VM-tools package for ubuntu-desktop
+ sudo apt install open-vm-tools-desktop
 ```
-* copier VMwareTools-xxxx.tar.gz
-* dezipper le
-*  executer la commande suivante
-```
-./vmware-install.pl
-```
-* répondez aux questions
+
 
 
 # Installation des packages
@@ -41,16 +37,17 @@ $ sudo apt-get install g++ automake
 ## Installation des packages nécessaires
 
 ```sh
-$ sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext     
-$ sudo apt-get install patch subversion texinfo wget git-core
-$ sudo apt-get install libncurses5 libncurses5-dev
-$ sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
-$ sudo apt-get install libacl1 libacl1-dev
-$ sudo apt-get install uuid-dev
-$ sudo apt-get install ckermit
-$ sudo apt-get install tftpd xinetd
-$ sudo apt-get install lrzsz
-$ sudo apt-get install expect
+sudo apt-get install g++ automake
+sudo apt-get install build-essential gcc  g++ autoconf  automake libtool bison flex gettext     
+sudo apt-get install patch subversion texinfo wget git-core
+sudo apt-get install libncurses5 libncurses5-dev
+sudo apt-get install zlib1g-dev liblzo2-2 liblzo2-dev
+sudo apt-get install libacl1 libacl1-dev
+sudo apt-get install uuid-dev
+sudo apt-get install ckermit
+sudo apt-get install tftpd xinetd
+sudo apt-get install lrzsz
+sudo apt-get install expect
 ```
 
 ## gtest https://www.eriksmistad.no/getting-started-with-google-test-on-ubuntu/
