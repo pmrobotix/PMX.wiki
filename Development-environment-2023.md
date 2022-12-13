@@ -57,6 +57,45 @@ vm.compaction_proactiveness=0
 ```
 vm.swappiness = 5 
 ```
+
+* high CPU usage from process khugepaged
+
+If you run VMware and you may encounter high CPU usage from process khugepaged on Ubuntu 15.04+
+The fix is to disable transparent hugepages. It seems Ubuntu has it enabled by default.
+You can check the current status on your system by running:
+```
+cat /sys/kernel/mm/transparent_hugepage/enabled
+cat /sys/kernel/mm/transparent_hugepage/defrag
+```
+outputs: always [madvise] never
+
+
+So I suggest not using madvise and just disable it totally.
+To disable it run the following commands as root:
+```
+echo never > /sys/kernel/mm/transparent_hugepage/enabled
+echo never > /sys/kernel/mm/transparent_hugepage/defrag
+```
+That will only disable it for the current session.
+
+To have it persistant across reboots I suggest adding this to your rc.local:
+
+# Fix for VMware Workstation 11+ khugepaged.
+```
+echo never > /sys/kernel/mm/transparent_hugepage/enabled
+echo never > /sys/kernel/mm/transparent_hugepage/defrag
+```
+Ensure this goes above the line:
+```
+exit 0
+```
+More info and references:
+https://communities.vmware.com/thread/505923
+https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/
+
+
+
+
 ## Optimisations vmware
 
 * Make VM only use physical memory
@@ -68,9 +107,15 @@ vm.swappiness = 5
  * Select "High" in “Input grabbed"
  * Tick "Disable memory page trimming"
 
+
+
+
+
 ## Backup VM to protect the data !!
 
 Ne pas oublier le backup de la vm !!
+
+
 
 ## installation VMware Tools
 
