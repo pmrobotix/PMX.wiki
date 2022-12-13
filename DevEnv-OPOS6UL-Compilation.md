@@ -13,8 +13,14 @@
  sudo apt-get install -y bc
  # for Linaro external toolchain of APF6 on 64bits Host
  sudo apt-get install -y lib32stdc++6 lib32z1
- # to use recover tool if board is bricked
- sudo apt-get install -y python-serial python-usb libusb-1.0-0-dev
+
+ # python sur ubuntu 22.04
+
+ sudo add-apt-repository ppa:deadsnakes/ppa
+ sudo apt install python3.9
+
+ #sur ubuntu 18.04
+ #sudo apt-get install -y python-serial python-usb libusb-1.0-0-dev
 
  $ sudo dpkg-reconfigure locales
 
