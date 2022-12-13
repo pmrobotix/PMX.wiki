@@ -12,8 +12,9 @@ https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_works
  * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
  * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
  * Removing Mitigations
-At the end, I remembered that with the newer kernels, the mitigations against all the security issues in the Intel CPU were enabled by default. I disabled them to regain a normally efficient laptop. My next laptop will not run with an Intel CPU.
-How to disable the mitigations?
+
+[How to disable the mitigations?](https://www.ceondo.com/ecte/2022/01/vmware-slow/)
+
 Very simple, edit as administrator the file /etc/default/grub. Find the line with:
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
