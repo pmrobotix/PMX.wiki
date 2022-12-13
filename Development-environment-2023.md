@@ -6,7 +6,10 @@ Nous utilisons actuellement le Player VMWare
 https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/17_0
 
 
-## Optimisations pour accélérer Ubuntu 22.04
+# Version Ubuntu utilisée
+*  (new) [Kubuntu 22.04.1 LTS (Jammy Jellyfish)](https://cdimage.ubuntu.com/kubuntu/releases/22.04/release/)
+
+## Optimisations ubuntu pour accélérer Ubuntu 22.04
  
  * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
  * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
@@ -54,9 +57,16 @@ vm.compaction_proactiveness=0
 ```
 vm.swappiness = 5 
 ```
+## Optimisations vmware
 
-# Version Ubuntu utilisée
-*  (new) [Kubuntu 22.04.1 LTS (Jammy Jellyfish)](https://cdimage.ubuntu.com/kubuntu/releases/22.04/release/)
+* Make VM only use physical memory
+
+Solution: Click "Edit" in menu and find Preference.
+In "Memory" tab:
+Select “Fit virtual machine memory into reserved host RAM"
+In "Priority" tab:
+Select "High" in “Input grabbed"
+Tick "Disable memory page trimming"
 
 ## installation VMware Tools
 
