@@ -40,17 +40,19 @@ As root, execute the following command:
 echo 0 > /proc/sys/vm/compaction_proactiveness
 ```
 So far, this fix seems to completely disable kcompactd0.  There may be side effects, but so far I haven't noticed any.  After 12 hours, on Ubuntu 20.04 with VMware Workstation 16.2.1 build-18811642 running a Windows 10 vm, kcompactd0 has accumulated zero cpu time:
-
+```
 # ps -ef | grep kcompactd0
 root         165       2  0 Dec04 ?        00:00:00 [kcompactd0]
 gene       24364   20919  0 10:05 pts/0    00:00:00 grep kcompactd0
-
+```
 If you would like to apply the fix every time you boot, add the following line to **/etc/sysctl.conf** : Disable kcompactd0 to work around a conflict with VMWare Workstation by adding:
+```
 vm.compaction_proactiveness=0
-
+```
 * [Swappiness ou comment utiliser au maximum sa Ram](https://geekeries.de-labrusse.fr/?p=1806); edit **/etc/sysctl.conf** and add:
+```
 vm.swappiness = 5 
-
+```
 
 # Version Ubuntu utilisée
 *  (new) [Kubuntu 22.04.1 LTS (Jammy Jellyfish)](https://cdimage.ubuntu.com/kubuntu/releases/22.04/release/)
