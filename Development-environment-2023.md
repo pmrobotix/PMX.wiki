@@ -11,6 +11,45 @@ https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_works
  * [https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04](https://askubuntu.com/questions/1119167/slow-boot-issue-due-to-plymouth-quit-wait-service-ubuntu-18-04)
  * [https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04](https://www.linuxbabe.com/ubuntu/4-tips-speed-up-ubuntu-16-04) 
  * Tweak ubuntu : [https://itsfoss.com/gnome-tricks-ubuntu/](https://itsfoss.com/gnome-tricks-ubuntu/)
+ * Removing Mitigations
+At the end, I remembered that with the newer kernels, the mitigations against all the security issues in the Intel CPU were enabled by default. I disabled them to regain a normally efficient laptop. My next laptop will not run with an Intel CPU.
+How to disable the mitigations?
+Very simple, edit as administrator the file /etc/default/grub. Find the line with:
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+```
+and replace it with:
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash mitigations=off"
+```
+Then run in the console/terminal:
+```
+$ sudo update-grub
+```
+And reboot your system.
+
+You now have an unsecure system with respect to the Spectre class of attacks (and some more), but in my case a bit more usable system.
+This is not recommended if you run untrusted code on your system. In my case, the less trusted code is running in a virtual machine, it means the code could use side channel attacks to gain knowledge of the main host software, but this is acceptable for my workload.
+
+
+* compaction_proactiveness
+I received a solution on another thread, and it's working for me.  [All credit to neves-0 on Github.] 
+See: (https://gist.github.com/2E0PGS/2560d054819843d1e6da76ae57378989)
+As root, execute the following command:
+```
+echo 0 > /proc/sys/vm/compaction_proactiveness
+```
+So far, this fix seems to completely disable kcompactd0.  There may be side effects, but so far I haven't noticed any.  After 12 hours, on Ubuntu 20.04 with VMware Workstation 16.2.1 build-18811642 running a Windows 10 vm, kcompactd0 has accumulated zero cpu time:
+
+# ps -ef | grep kcompactd0
+root         165       2  0 Dec04 ?        00:00:00 [kcompactd0]
+gene       24364   20919  0 10:05 pts/0    00:00:00 grep kcompactd0
+
+If you would like to apply the fix every time you boot, add the following line to **/etc/sysctl.conf** : Disable kcompactd0 to work around a conflict with VMWare Workstation by adding:
+vm.compaction_proactiveness=0
+
+* [Swappiness ou comment utiliser au maximum sa Ram](https://geekeries.de-labrusse.fr/?p=1806); edit **/etc/sysctl.conf** and add:
+vm.swappiness = 5 
 
 
 # Version Ubuntu utilisée
