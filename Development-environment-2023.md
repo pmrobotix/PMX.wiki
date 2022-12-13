@@ -235,17 +235,16 @@ TODO
 ## Qt5
  * Installation 
 ```
-sudo apt install qt5-default
+sudo apt install -y qtcreator qtbase5-dev qt5-qmake cmake mercurial
+
 sudo apt-get install qt5-doc qtbase5-examples qtbase5-doc-html
 sudo apt-get install libqt5svg5-dev
 sudo apt install libqwt-qt5-dev qtdeclarative5-dev qtquickcontrols2-5-dev  libqt5websockets5-dev
 sudo apt-get install binutils-dev
 
-sudo apt-get install qtcreator
+sudo apt-get install libqt5svg5-dev qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins
 
-sudo apt-get install qtbase5-dev libqt5svg5-dev qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins
-
-sudo apt install qtbase5-dev libqt5serialport5-dev cmake mercurial
+sudo apt install libqt5serialport5-dev 
 
 sudo apt-get install libqt5x11extras5-dev
 
