@@ -458,6 +458,10 @@ sudo apt update -y
 sudo apt-get install sublime-text
 ```
 
+#Installation de minicom
+```
+sudo apt install minicom
+```
 
 # Rappel - Les chemins à utiliser sur notre instance
 
