@@ -25,6 +25,11 @@ La réponse est oui, mais uniquement dans le pays des Bisounours ! En réalité,
 
 [Voir les explications dans notre article **Asservissement et architecture pour notre robot autonome** ici](https://www.pm-robotix.eu/2022/12/07/asservissement-et-architecture-pour-notre-robot-autonome/)
 
+(et la 2ème partie **Instancier et régler l’asservissement de son robot autonome**](https://www.pm-robotix.eu/2022/01/19/ameliorer-vos-regulateurs-pid/)
+
+[Voir les explications dans notre article **Améliorer vos régulateurs PID** ici](https://www.pm-robotix.eu/2022/01/19/ameliorer-vos-regulateurs-pid/)
+
+
 Références:
 
  * [Aversive](https://wiki.droids-corp.org/articles/a/v/e/Aversive.html)
