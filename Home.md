@@ -11,6 +11,8 @@
 
 ## Pour en savoir plus...
 
+[Getting-Started  ==> Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
+
 ### Sur notre site :
 * [Le règlement](https://www.pm-robotix.eu/accueil/les-tables-de-jeux/cdr2023-thecherryonthecake/)
 * [Agenda des rencontres](https://www.pm-robotix.eu/agenda-des-coupes/)
