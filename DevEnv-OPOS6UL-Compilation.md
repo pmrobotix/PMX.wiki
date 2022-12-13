@@ -11,6 +11,8 @@
  sudo apt-get install -y uuid-dev mercurial unzip
  sudo apt-get install -y libftdi-dev
  sudo apt-get install -y bc
+ sudo apt-get install -y  xfsprogs #for mkfs
+
  # for Linaro external toolchain of APF6 on 64bits Host
  sudo apt-get install -y lib32stdc++6 lib32z1
 
