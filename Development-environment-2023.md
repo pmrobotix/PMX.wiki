@@ -179,10 +179,15 @@ $ sudo apt-get install nemo
 $ sudo apt-get install default-jre
 
 ```
-## Eclipse
-* [Eclipse IDE for C/C++ Developers (2018-09 (4.9.0))](http://www.eclipse.org/downloads/packages/)
+## Eclipse - le problème de 4k
 
-(version qui permet d'utiliser les icones dans Eclipse en taille non zoomée en résolution > 3k)
+* Utiliser la version de 2018-09 [Eclipse IDE for C/C++ Developers (2018-09 (4.9.0))](http://www.eclipse.org/downloads/packages/)
+version qui permet d'utiliser les icones dans Eclipse en taille non zoomée en résolution > 3k
+
+* Utiliser la dernière version avec la commande suivante (sans toucher au eclipse.ini) ou créer un raccourci:
+```
+GDK_DPI_SCALE=0.5 GDK_SCALE=2 /home/pmx/APROGRAMS/eclipse-cpp-2022-12-R-linux-gtk-x86_64/eclipse
+```
 
 * Les plugins
  * [eGit](http://marketplace.eclipse.org/content/egit-git-team-provider)
