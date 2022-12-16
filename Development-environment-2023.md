@@ -253,6 +253,10 @@ sudo apt install binutils-dev
 sudo apt install libqt5svg5-dev qtdeclarative5-dev qtmultimedia5-dev libqt5multimedia5-plugins
 sudo apt install libqt5serialport5-dev 
 sudo apt install libqt5x11extras5-dev
+
+sudo apt install libelf-dev libdwarf-dev
+sudo apt-get install mosquitto
+
 ```
 
 * Créer un projet 
