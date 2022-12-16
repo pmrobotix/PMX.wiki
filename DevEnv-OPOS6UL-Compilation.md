@@ -17,9 +17,11 @@
  sudo apt-get install -y lib32stdc++6 lib32z1
 
  # python sur ubuntu 22.04
+ sudo apt install python-is-python3 #to put sym link
 
- sudo add-apt-repository ppa:deadsnakes/ppa
- sudo apt install python3.9
+ #sudo add-apt-repository ppa:deadsnakes/ppa
+ #sudo apt install python3.9
+
 
  #sur ubuntu 18.04
  #sudo apt-get install -y python-serial python-usb libusb-1.0-0-dev
