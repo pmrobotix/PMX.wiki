@@ -256,7 +256,7 @@ sudo apt install libqt5x11extras5-dev
 
 sudo apt install libelf-dev libdwarf-dev
 sudo apt-get install mosquitto
-
+sudo apt install libqtav-dev
 ```
 
 * Créer un projet 
