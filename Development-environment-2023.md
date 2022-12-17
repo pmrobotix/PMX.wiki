@@ -257,6 +257,11 @@ sudo apt install libqt5x11extras5-dev
 sudo apt install libelf-dev libdwarf-dev
 sudo apt-get install mosquitto
 sudo apt install libqtav-dev
+
+sudo apt -y install libqt5svg5-dev libqt5websockets5-dev libqt5opengl5-dev libqt5x11extras5-dev libprotoc-dev 
+
+#libzmq-dev n'existe plus, utiliser libzmq3-dev
+sudo apt -y install libzmq3-dev
 ```
 
 * Créer un projet 
