@@ -20,6 +20,12 @@
 [Github project](https://github.com/Sloeber/arduino-eclipse-plugin)
 
 
+# Configuration arduino sur Linux
+```
+sudo usermod -a -G tty pmx
+sudo usermod -a -G dialout pmx
+```
+
 # Configuration du plugin Eclipse Sloeber (V4)
 
 ## Ajouter les bibliothèques des projets PMX
