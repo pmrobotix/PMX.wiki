@@ -25,6 +25,7 @@
 sudo usermod -a -G tty pmx
 sudo usermod -a -G dialout pmx
 ```
+puis delogguer puis relogguez-vous.
 
 # Configuration du plugin Eclipse Sloeber (V4)
 
