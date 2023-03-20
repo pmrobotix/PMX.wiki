@@ -35,6 +35,10 @@ puis delogguer puis relogguez-vous.
  * Puis dans la section "Arduino"
  * Ajouter le projet PMX "[...]/git/EYES/Libraries" dans "Private Library path"
 
+## la version du core AVR
+
+Voir  ici : [https://docs.arduino.cc/learn/starting-guide/cores](https://docs.arduino.cc/learn/starting-guide/cores)
+
 
 ## Ajouter les Arduino Sparkfun
 
