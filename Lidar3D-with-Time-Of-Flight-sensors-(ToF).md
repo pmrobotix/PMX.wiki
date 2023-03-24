@@ -33,7 +33,7 @@ When USB power is not used, 5V power may be applied to the VIN pin. Because VIN 
 |----|----|----|---|---|----|---|----|----|
 ||| | GND | - | VIN | ALIMENTATION 5V EXT||
 |Violet|FRONT | RX1 | 0 | - | GND ||||
-|gris|FRONT | TX1 | 1 | - | 3V3 | 3V3 |||
+|gris|FRONT | TX1 | 1 | - | 3V3 | 3V3 |ALIM VL53L1X + LCD + TOUCHSCREEN||
 |blanc|FRONT | | 2 | - | 23 | A9 |FRONT|rouge|
 |noir|FRONT || 3 | - | 22 | A8 |FRONT|orange|
 |marron|FRONT || 4 | - | 21 | A7 RX5 |FRONT|jaune|
