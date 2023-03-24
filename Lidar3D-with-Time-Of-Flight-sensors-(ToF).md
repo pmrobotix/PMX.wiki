@@ -40,14 +40,14 @@ When USB power is not used, 5V power may be applied to the VIN pin. Because VIN 
 |violet|BACK|| 5 | - | 20 | A6 TX5 |FRONT|violet|
 |jaune|BACK|| 6 | - | 19 | SCL |(I2C FRONT)|vert|
 ||T_CS|RX2| 7 | - | 18 | SDA |(I2C FRONT)|bleu|
-|Jaune | | TX2 LED_PANELS | 8 | - | 17 | SDA1 |(I2C BACK)| bleu|
+|Jaune |LED_PANELS NEOMATRIX| TX2 | 8 | - | 17 | SDA1 |(I2C BACK)| bleu|
 ||LCD_D/C|| 9 | - | 16 | SCL1 |(I2C BACK)|vert|
 ||LCD_CS|CS| 10 | - | 15 | A1 RX3 |LED3  => RX CAM||
 ||LCD_SDI / T_DIN|MOSI| 11 | - | 14 | A0 TX3 |LED2 => TX CAM||
 ||LCD_SDO / T_DO|MISO| 12 | - | 13 | LED| LED1 => LCD_SCK / T_SCK||
 ||||3V3| - |GND||||
-|||SCL2(SLAVE)|24| - |41|A17|NOT_USED||
-|||SDA2(SLAVE)|25| - |40|A16|FRONT_COLLISION||
+||TRANSMIT DATA|SCL2(SLAVE)|24| - |41|A17|NOT_USED||
+||TRANSMIT DATA|SDA2(SLAVE)|25| - |40|A16|FRONT_COLLISION||
 |orange|BACK||26| - |39|A15|FRONT_COLLISION||
 |rouge|BACK||27| - |38|A14|FRONT_COLLISION||
 |marron|BACK||28| - |37||FRONT_COLLISION||
