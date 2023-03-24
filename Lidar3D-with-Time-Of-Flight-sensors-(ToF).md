@@ -2,6 +2,8 @@
 
 Cliquer ici pour voir notre artice [L'idée, le problème, l'histoire, et le fonctionnement](https://www.pm-robotix.eu/2021/12/28/balise-lidar-3d-timeofflight-tof/)
 
+> Détecter en 3D, la position à 360° et la hauteur de ce qui entoure un robot, sur une portée de moins de 3 mètres sans avoir à faire aucun réglage compliqué. L’objectif est de fiabiliser la détection des robots avec une installation simplifiée pour tout le monde et de le rendre compatible Lego Mindstorm ([ev3dev](http://ev3dev.org/)).
+
 ![image](https://user-images.githubusercontent.com/6328976/227621413-11b96f37-e601-4b59-af1c-d3507c9be2fd.png)
 
 
