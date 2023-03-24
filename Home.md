@@ -1,6 +1,6 @@
 # Bienvenue sur l'espace wiki de PM-ROBOTIX !
 ## Découvrez...
-... l'électronique utilisée dans nos robots, les cartes et les technologies, les cartes shield et autres composants, l'environnement de développement, les techniques utilisées en robotique, l'impression 3D, etc.
+... l'électronique utilisée dans nos robots, nos innovations, les cartes et les technologies, les cartes shield et autres composants, l'environnement de développement, les techniques utilisées en robotique, l'impression 3D, etc.
 
 [Getting-Started  ==> Pour accéder aux différents sujets robotique...cliquer ici !](Getting-Started)
 
