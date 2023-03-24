@@ -42,9 +42,9 @@ When USB power is not used, 5V power may be applied to the VIN pin. Because VIN 
 ||NOT_USED/RESERVED|RX2| 7 | - | 18 | SDA |(I2C FRONT)|bleu|
 |Jaune | | TX2 LED_PANELS | 8 | - | 17 | SDA1 |(I2C BACK)| bleu|
 ||NOT_USED|| 9 | - | 16 | SCL1 |(I2C BACK)|vert|
-||NOT_USED|CS| 10 | - | 15 | A1 |LED3||
-||NOT_USED|MOSI| 11 | - | 14 | A0 |LED2||
-||NOT_USED|MISO| 12 | - | 13 | LED| LED1||
+||LCD_CS|CS| 10 | - | 15 | A1 |LED3||
+||LCD_SDI|MOSI| 11 | - | 14 | A0 |LED2||
+||LCD_SDO|MISO| 12 | - | 13 | LED| LED1||
 ||||3V3| - |GND||||
 |||SCL2(SLAVE)|24| - |41|A17|NOT_USED||
 |||SDA2(SLAVE)|25| - |40|A16|FRONT_COLLISION||
