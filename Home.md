@@ -2,7 +2,7 @@
 ## Découvrez...
 ... l'électronique utilisée dans nos robots, les cartes et les technologies, les cartes shield et autres composants, l'environnement de développement, les techniques utilisées en robotique, l'impression 3D, etc.
 
-[Getting-Started  ==> Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
+[Getting-Started  ==> Pour accéder aux différents sujets robotique...cliquer ici !](Getting-Started)
 
 # Coupe de Robotique 2023 - The Cherry on the Cake
 
@@ -11,7 +11,7 @@
 
 ## Pour en savoir plus...
 
-[Getting-Started  ==> Pour accéder aux différents sujets...cliquer ici !](Getting-Started)
+[Getting-Started  ==> Pour accéder aux différents sujets robotique...cliquer ici !](Getting-Started)
 
 ### Sur notre site :
 * [Le règlement](https://www.pm-robotix.eu/accueil/les-tables-de-jeux/cdr2023-thecherryonthecake/)
