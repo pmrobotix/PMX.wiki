@@ -1,4 +1,6 @@
-TODO
+# Notre article sur le pourquoi du comment ?
+
+[L'idée, le problème, l'histoire, et le fonctionnement](https://www.pm-robotix.eu/2021/12/28/balise-lidar-3d-timeofflight-tof/)
 
 # Documentation Technique VL53L1X
 
