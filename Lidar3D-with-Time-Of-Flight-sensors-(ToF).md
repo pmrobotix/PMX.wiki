@@ -6,7 +6,15 @@ Cliquer ici pour voir notre artice [L'idée, le problème, l'histoire, et le fon
 
 ![image](https://user-images.githubusercontent.com/6328976/227621413-11b96f37-e601-4b59-af1c-d3507c9be2fd.png)
 
-# Le but : Pour faire quoi ?
+# Le problème et le but : Pour faire quoi ?
+
+Recevoir les positions détectées tout autour d’un robot (x,y) ou (angle, distance) avec une période de rafraichissement de moins de 250 ms est un défi. Il est facile d’avoir la distance ou l’angle de l’objet détecté, mais les 2 en même temps sont plus difficiles à obtenir et aussi à miniaturiser, encore plus si on rajoute une dimension de hauteur (3D).
+
+L’installation dans le robot ne doit pas être compliquée et ainsi que le réglage du dispositif. Les systèmes embarquant un moteur, un miroir, un laser professionnel, sont aussi très encombrants et difficile à fabriquer, surtout en DIY (Do It Yourself).
+
+L’objectif est de détecter, soit ce qui s’approche du robot, soit un objet particulier, tel qu’une balise posée sur un autre robot. On doit savoir si ca marche bien ou non très facilement via un retour d’information instantanée (et non pas uniquement du log en mode développeur).
+
+Cliquer ici pour continuer à lire notre artice [L'idée, le problème, l'histoire, et le fonctionnement](https://www.pm-robotix.eu/2021/12/28/balise-lidar-3d-timeofflight-tof/)
 
 # Documentation Technique 
 
