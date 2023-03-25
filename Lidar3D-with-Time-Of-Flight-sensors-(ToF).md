@@ -6,6 +6,7 @@ Cliquer ici pour voir notre artice [L'idée, le problème, l'histoire, et le fon
 
 ![image](https://user-images.githubusercontent.com/6328976/227621413-11b96f37-e601-4b59-af1c-d3507c9be2fd.png)
 
+# Le but : Pour faire quoi ?
 
 # Documentation Technique 
 
@@ -21,15 +22,16 @@ Cliquer ici pour voir notre artice [L'idée, le problème, l'histoire, et le fon
 
 [Long distance ranging Time-of-Flight sensor based on ST's FlightSense technology](https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html#resource)
 
-# Balise reflecteurs en catadioptre microcubes réfléchissant
+ * Balise reflecteurs en catadioptre microcubes réfléchissant
 
 https://fr.wikipedia.org/wiki/Catadioptre
 
-# Differentes dispositions
 
-# les drivers, lesquels ?
+# Differentes dispositions, le pourquoi ?
 
-# Le but : Pour faire quoi ?
+# les drivers et librairies, lesquels ?
+
+
 
 # Power
 
