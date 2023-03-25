@@ -9,9 +9,12 @@ Cliquer ici pour voir notre artice [L'idée, le problème, l'histoire, et le fon
 
 # Documentation Technique 
 
- * Teensy 4x
+ * Teensy 4.1
 
-https://github.com/KurtE/TeensyDocuments
+[A larger, more detailed pinout chart can be found by KurtE github](https://github.com/KurtE/TeensyDocuments) 
+
+![image](https://user-images.githubusercontent.com/6328976/227704660-5234fa62-b6d4-4dc8-b33c-9188c5b9d7c6.png)
+![image](https://user-images.githubusercontent.com/6328976/227704666-7dfb05a7-bca8-4492-94cf-a95088182d65.png)
 
 
  * VL53L1X
