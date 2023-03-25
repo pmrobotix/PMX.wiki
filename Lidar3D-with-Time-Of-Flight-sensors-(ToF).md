@@ -61,8 +61,8 @@ When USB power is not used, 5V power may be applied to the VIN pin. Because VIN 
 |jaune|BACK|| 6 | - | 19 | SCL |(I2C FRONT)|vert|
 ||T_CS|RX2| 7 | - | 18 | SDA |(I2C FRONT)|bleu|
 |Jaune |LED_PANELS NEOMATRIX| TX2 | 8 | - | 17 | SDA1 |(I2C BACK)| bleu|
-||LCD_D/C|| 9 | - | 16 | SCL1 |(I2C BACK)|vert|
-||LCD_CS|CS| 10 | - | 15 | A1 RX3 |LED3  => RX CAM||
+||LCD_CS|| 9 | - | 16 | SCL1 |(I2C BACK)|vert|
+||LCD_D/C (as recommended for ILI9341_T4)|CS| 10 | - | 15 | A1 RX3 |LED3  => RX CAM||
 ||LCD_SDI / T_DIN|MOSI| 11 | - | 14 | A0 TX3 |LED2 => TX CAM||
 ||LCD_SDO / T_DO|MISO| 12 | - | 13 | LED| LED1 => LCD_SCK / T_SCK||
 ||||3V3| - |GND||||
