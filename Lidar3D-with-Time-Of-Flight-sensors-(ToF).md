@@ -14,7 +14,7 @@ L’installation dans le robot ne doit pas être compliquée et ainsi que le ré
 
 L’objectif est de détecter, soit ce qui s’approche du robot, soit un objet particulier, tel qu’une balise posée sur un autre robot. On doit savoir si ca marche bien ou non très facilement via un retour d’information instantanée (et non pas uniquement du log en mode développeur).
 
-Cliquer ici pour continuer à lire notre artice [L'idée, le problème, l'histoire, et le fonctionnement](https://www.pm-robotix.eu/2021/12/28/balise-lidar-3d-timeofflight-tof/)
+Cliquer ici pour continuer à lire notre artice [Balise LIDAR 3D TimeOfFlight (ToF)](https://www.pm-robotix.eu/2021/12/28/balise-lidar-3d-timeofflight-tof/)
 
 # Documentation Technique 
 
