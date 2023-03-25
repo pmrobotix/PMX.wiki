@@ -7,7 +7,14 @@ Cliquer ici pour voir notre artice [L'idée, le problème, l'histoire, et le fon
 ![image](https://user-images.githubusercontent.com/6328976/227621413-11b96f37-e601-4b59-af1c-d3507c9be2fd.png)
 
 
-# Documentation Technique VL53L1X
+# Documentation Technique 
+
+ * Teensy 4x
+
+https://github.com/KurtE/TeensyDocuments
+
+
+ * VL53L1X
 
 [Long distance ranging Time-of-Flight sensor based on ST's FlightSense technology](https://www.st.com/en/imaging-and-photonics-solutions/vl53l1x.html#resource)
 
