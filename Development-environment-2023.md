@@ -104,7 +104,9 @@ https://docs.mongodb.com/manual/tutorial/transparent-huge-pages/
  * Tick "Disable memory page trimming"
 
 
-# Disabling power throttling could help resolve the problem. You can disable power throttling for VMware Workstation by running a PowerShell command.
+# Disabling power throttling 
+
+Disabling power throttling could help resolve the problem freezes randomly or reboot unexpectively. You can disable power throttling for VMware Workstation by running a PowerShell command.
 
 ```
 powercfg /powerthrottling disable /path "C:\Program Files (x86)\VMware\VMware Workstation\vmware.exe"
