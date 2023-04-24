@@ -15,7 +15,7 @@
 
 # Alimentation
 
-**Input voltage: 12Vdc 0.5A max**
+**Input voltage: 7V-12V dc 0.5A max**
 
 ![](http://www.armadeus.com/wiki/images/7/7a/DevFull_Power_Supply_Connector.jpg)
 
