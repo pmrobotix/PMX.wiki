@@ -25,6 +25,27 @@
 
  * Connexion avec [kermit](http://www.armadeus.org/wiki/index.php?title=Kermit)
 
+To avoid using sudo or root, add your user (here mylogin) in dialout group:
+```
+$ sudo adduser mylogin dialout
+```
+
+Edit/Create .kermrc file in your $HOME/ directory (ex: /home/james/.kermrc) and fill it with:
+```
+#set line /dev/ttyS0
+set line /dev/ttyUSB0
+set speed 115200
+set carrier-watch off
+set handshake none
+set flow-control none
+robust
+set file type bin
+set file name lit
+set rec pack 1000
+set send pack 1000
+set window 5
+set transmit linefeed on
+```
 # Pinouts PMX 
 
 ## Raspberry Pi Extension (J3) compatible connector
