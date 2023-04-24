@@ -37,6 +37,7 @@
 
  * 2023 Dernier Snapshot GIT (8.0-devt-git)
 ```
+
 Your Armadeus BSP (version 8.0-devt-git for opos6ul) was successfully built !
     Buildroot: 2022.02.8
     gcc: 10.3.1
