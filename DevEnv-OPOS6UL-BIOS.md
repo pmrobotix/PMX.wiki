@@ -11,6 +11,15 @@ BIOS> dhcp
 
 ## Configuration :
 
+```
+BIOS> 
+setenv ipaddr 192.168.3.120
+setenv netmask 255.255.255.0
+setenv serverip 192.168.3.106
+setenv gatewayip 192.168.3.1
+setenv bootdelay 3
+saveenv 
+```
 
 ```
 BIOS> 
