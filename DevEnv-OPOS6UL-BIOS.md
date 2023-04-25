@@ -36,7 +36,7 @@ saveenv
 )
 ## Installation et configuration tftp sur Ubuntu
 
-[Installation et configuration tftp sur Ubuntu](http://www.linuxhomenetworking.com/wiki/index.php/Quick_HOWTO_:_Ch16_:_Telnet,_TFTP,_and_xinetd#Debian_.2F_Ubuntu_2)
+[Installation et configuration tftp](http://www.armadeus.org/wiki/index.php?title=Communicate_with_your_board_from_a_Linux_Host_(Basics)#TFTP_server)
 
  * Editer /etc/default/tftpd-hpa
 ```
