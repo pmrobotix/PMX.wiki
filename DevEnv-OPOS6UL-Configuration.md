@@ -191,7 +191,8 @@ network={
 Then,
 ```
 ifconfig wlan0 up
-wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant.conf -B
+#wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant.conf -B
+wpa_supplicant -i wlan0 -c /etc/wpa_supplicant.conf -B
 dhclient wlan0
 ifconfig
 ```
