@@ -83,7 +83,7 @@ iwconfig
 ifconfig wlan0 up
 #lister les reseaux disponible
 #iwlist wlan0 s 
-wpa_supplicant -Dwext -i wlan0 -c /etc/wpa_supplicant.conf -B
+wpa_supplicant -i wlan0 -c /etc/wpa_supplicant.conf -B
 #pour eviter une connexion à internet.. les DNS sont ajoutés après l'activation du wifi...
 echo "nameserver 127.0.0.1" > /etc/resolv.conf
 #dhcp
