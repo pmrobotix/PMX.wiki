@@ -35,6 +35,47 @@
 
 # La version Armadeus utilisée
 
+ * 2024
+'''
+U-Boot SPL 2018.05 (Apr 29 2023 - 19:59:34 +0200)
+Trying to boot from MMC1
+
+
+U-Boot 2018.05 (Apr 29 2023 - 19:59:34 +0200)
+
+CPU:   Freescale i.MX6ULL rev1.1 900 MHz (running at 396 MHz)
+CPU:   Commercial temperature grade (0C to 95C) at 48C
+Reset cause: POR
+Model: Armadeus Systems OPOS6UL SoM on OPOS6ULDev board
+DRAM:  256 MiB
+MMC:   FSL_SDHC: 0, FSL_SDHC: 1
+Loading Environment from MMC... OK
+Video: 800x480x18
+In:    serial
+Out:   serial
+Err:   serial
+Net:   FEC [PRIME]
+Hit any key to stop autoboot:  0 
+6666416 bytes read in 227 ms (28 MiB/s)
+30737 bytes read in 65 ms (460.9 KiB/s)
+## Flattened Device Tree blob at 88000000
+   Booting using the fdt blob at 0x88000000
+   Using Device Tree in place at 88000000, end 8800a810
+
+Starting kernel ...
+
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 5.10.167 (pmx@pmx-kubuntu) (arm-none-linux-gnueabihf-gcc (GNU Toolchain for the A-profile Architecture 10.3-2021.07 (arm-10.29)) 10.3.1 20210621, GNU ld (GNU Toolchain for the A-profile Architecture 10.3-2021.07 (arm-10.29)) 2.36.1.20210621) #2 Sat Apr 29 20:30:02 CEST 2023
+[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c53c7d
+[    0.000000] CPU: div instructions available: patching division code
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] OF: fdt: Machine model: Armadeus Systems OPOS6UL SoM (i.MX6ULL) on OPOS6ULDev board
+[    0.000000] Memory policy: Data cache writeback
+[    0.000000] cma: Reserved 64 MiB at 0x8c000000
+'''
+
+
+
  * 2023 Dernier Snapshot GIT (8.0-devt-git)
 ```
 
